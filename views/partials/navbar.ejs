@@ -1,0 +1,26 @@
+<nav class="main-navbar">
+    <div class="nav-container">
+        <a href="/" class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-layer-group"></i>
+            </div>
+            <span class="logo-text">Deutsch<span class="highlight">Portal</span></span>
+        </a>
+
+        <div class="nav-links">
+            <a href="/" class="nav-link <%= typeof page !== 'undefined' && page === 'home' ? 'active' : '' %>">
+                <i class="fas fa-home"></i> Startseite
+            </a>
+            <a href="/about" class="nav-link">
+                <i class="fas fa-info-circle"></i> Über uns
+            </a>
+            <a href="/contact" class="nav-link">
+                <i class="fas fa-envelope"></i> Kontakt
+            </a>
+        </div>
+
+        <div class="nav-actions">
+            <a href="#" class="cta-button">Kurs starten</a>
+        </div>
+    </div>
+</nav>
