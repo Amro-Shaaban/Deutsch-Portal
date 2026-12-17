@@ -39,9 +39,7 @@ test.describe("DeutschPortal mobile journeys", () => {
       btn.click();
       return btn.getAttribute("aria-expanded");
     });
-    console.log(
-      `after dispatched click: aria=${dispatched} clicks=${await page.evaluate(() => window.__menuClicks)}`,
-    );
+    console.log(`after dispatched click: aria=${dispatched} clicks=${await page.evaluate(() => window.__menuClicks)}`);
     await expect(menu).toHaveAttribute("aria-expanded", "true");
     await expect(page.locator("#navLinks")).toHaveClass(/open/);
     await expect(page.locator("#navLinks a", { hasText: "Lernen" })).toBeVisible();
