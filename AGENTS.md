@@ -45,6 +45,8 @@ npm start         # run the Express app locally
 
 CI runs install, Biome lint, tests, build, html-validate, Playwright e2e, and
 fails if committed `docs/` or `public/js/search-data.js` is stale.
+Lighthouse budgets are warn-first; the learn page has a lower SEO budget
+because learning-mode pages are intentionally `noindex` app screens.
 html-validate disables two recommended rules on purpose: `no-inline-style`
 (the section heading sets a dynamic `--page-color` custom property inline)
 and `prefer-native-element` (the search box is a custom combobox/listbox
