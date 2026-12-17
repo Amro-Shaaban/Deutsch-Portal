@@ -16,6 +16,7 @@
       "public/manifest.webmanifest",
       "playwright.config.js",
       "e2e/**/*.js",
+      ".htmlvalidate.json",
       "!public/js/search-data.js",
       "!docs"
     ]

@@ -6,8 +6,7 @@
         <%- include('partials/navbar') %>
 
             <div class="container page-content">
-                <header class="hero"
-                    style="min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
+                <header class="hero hero-center">
                     <h1><%= typeof heading !== 'undefined' ? heading : '404 – Seite nicht gefunden' %></h1>
                     <p><%= typeof text !== 'undefined' ? text : 'Die gesuchte Seite existiert nicht oder wurde verschoben.' %></p>
                     <p><a href="/" class="cta-button">Zur Startseite</a></p>

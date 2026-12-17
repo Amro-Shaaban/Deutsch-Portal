@@ -7,6 +7,7 @@
     "start": "node app.js",
     "lint": "biome check .",
     "format": "biome check --write .",
+    "validate:html": "html-validate \"docs/**/*.html\"",
     "test": "node --test",
     "test:e2e": "playwright test",
     "build": "node scripts/build-static.mjs",
@@ -33,6 +34,7 @@
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
     "@biomejs/biome": "2.6.11",
-    "@playwright/test": "1.66.0"
+    "@playwright/test": "1.66.0",
+    "html-validate": "11.29.0"
   }
 }

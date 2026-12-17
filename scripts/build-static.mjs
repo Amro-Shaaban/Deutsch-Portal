@@ -61,7 +61,9 @@ async function render(template, data, outFile) {
   const html = await ejs.renderFile(path.join(root, "views", template), data, {
     views: [path.join(root, "views")],
   });
-  writeFileSync(path.join(docs, outFile), relativize(html));
+  // Strip trailing whitespace from generated HTML (html-validate gate).
+  const clean = relativize(html).replace(/[ \t]+$/gm, "");
+  writeFileSync(path.join(docs, outFile), clean);
   console.log("docs/" + outFile);
 }
 

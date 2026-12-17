@@ -37,12 +37,17 @@ npm run lint      # Biome check (JS/CSS/JSON; EJS and generated files excluded)
 npm run format    # Biome check with safe fixes and formatting
 npm test          # node --test
 npm run test:e2e  # Playwright mobile journeys + axe-core WCAG scans (Chromium)
+npm run validate:html # html-validate on generated docs/ (recommended preset)
 npm run build     # regenerate docs/ and search data
 npm start         # run the Express app locally
 ```
 
-CI runs install, Biome lint, tests, build, and fails if committed `docs/` or
-`public/js/search-data.js` is stale. After changing content, templates, or
+CI runs install, Biome lint, tests, build, html-validate, Playwright e2e, and
+fails if committed `docs/` or `public/js/search-data.js` is stale.
+html-validate disables two recommended rules on purpose: `no-inline-style`
+(the section heading sets a dynamic `--page-color` custom property inline)
+and `prefer-native-element` (the search box is a custom combobox/listbox
+autocomplete, not a native select). After changing content, templates, or
 assets, run `npm run build` and commit the regenerated output.
 
 ## Working rules

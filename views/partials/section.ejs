@@ -1,13 +1,13 @@
 <% // Generated from data/verbs.json via lib/site.js — edit the JSON, not this table. %>
 <div id="<%= slug %>" class="section active">
     <h3 class="section-heading" style="--page-color:<%= page.color %>"><%= page.heading %></h3>
-    <div class="table-wrapper"<% if (slug === 'danger') { %> style="border-color:#ef4444"<% } %>>
+    <div class="table-wrapper<% if (slug === 'danger') { %> danger-border<% } %>">
         <table class="data-table">
             <thead>
                 <tr>
                     <th class="col-audio"><span aria-hidden="true">🔊</span><span class="visually-hidden">Audio und Favorit</span></th>
                     <% if (page.kind === 'contrast') { %>
-                    <th>Verb 1</th><th style="text-align:center">VS</th><th>Verb 2</th>
+                    <th>Verb 1</th><th class="vs-head">VS</th><th>Verb 2</th>
                     <% } else if (page.kind === 'form') { %>
                     <th>Verb</th><th>Form</th><th>Bedeutung</th>
                     <% } else if (page.kind === 'noun') { %>
@@ -25,7 +25,7 @@
                     <td class="col-audio"></td>
                     <% if (page.kind === 'contrast') { %>
                     <td class="verb" lang="de" dir="ltr"><%= e.verb %> <%= e.preposition %><% if (e.principalParts) { %><span class="principal-parts" lang="de" dir="ltr"><%= e.principalParts.praeteritum %> · <%= e.principalParts.auxiliary === 'sein' ? 'ist' : 'hat' %> <%= e.principalParts.partizipII %></span><% } %></td>
-                    <td style="text-align:center;color:#ef4444;font-weight:bold;">⚡</td>
+                    <td class="vs-cell" aria-hidden="true">⚡</td>
                     <td class="verb" lang="de" dir="ltr"><%= e.contrastVerb %></td>
                     <% } else if (page.kind === 'form') { %>
                     <td class="verb" lang="de" dir="ltr"><%= e.verb %><% if (e.principalParts) { %><span class="principal-parts" lang="de" dir="ltr"><%= e.principalParts.praeteritum %> · <%= e.principalParts.auxiliary === 'sein' ? 'ist' : 'hat' %> <%= e.principalParts.partizipII %></span><% } %></td>
@@ -41,7 +41,7 @@
                     <td class="meaning"><span class="example" lang="de" dir="ltr"><%= e.exampleDe %></span></td>
                     <% } else { %>
                     <td class="verb" lang="de" dir="ltr"><%= e.verb %><% if (e.principalParts) { %><span class="principal-parts" lang="de" dir="ltr"><%= e.principalParts.praeteritum %> · <%= e.principalParts.auxiliary === 'sein' ? 'ist' : 'hat' %> <%= e.principalParts.partizipII %></span><% } %></td>
-                    <td class="prep" lang="de" dir="ltr"><%= e.preposition || 'ohne Präposition' %> <span class="badge <%= e.case === 'Dativ' ? 'dat' : e.case === 'Genitiv' ? 'gen' : 'akk' %>" aria-label="Kasus: <%= e.case %>"><%= e.case %></span><% if (e.personCase) { %> <span class="person-case">Person: <%= e.personCase %></span><% } %></td>
+                    <td class="prep" lang="de" dir="ltr"><%= e.preposition || 'ohne Präposition' %> <span class="badge <%= e.case === 'Dativ' ? 'dat' : e.case === 'Genitiv' ? 'gen' : 'akk' %>"><span class="visually-hidden">Kasus: </span><%= e.case %></span><% if (e.personCase) { %> <span class="person-case">Person: <%= e.personCase %></span><% } %></td>
                     <td class="meaning"><span class="meaning-ar" lang="ar" dir="rtl"><%= e.meaningAr %></span><% if (e.exampleDe) { %><span class="example" lang="de" dir="ltr"><%= e.exampleDe %></span><% } %></td>
                     <% } %>
                 </tr>
