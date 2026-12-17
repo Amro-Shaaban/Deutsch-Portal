@@ -56,7 +56,16 @@ app.post("/contact", (req, res) => {
   const name = String(req.body.name || "").trim();
   const email = String(req.body.email || "").trim();
   const message = String(req.body.message || "").trim();
-  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  const [localPart, domain, ...rest] = email.split("@");
+  const emailOk =
+    email.length <= 254 &&
+    rest.length === 0 &&
+    Boolean(localPart) &&
+    Boolean(domain) &&
+    !/\s/.test(email) &&
+    domain.includes(".") &&
+    !domain.startsWith(".") &&
+    !domain.endsWith(".");
 
   if (!name || !emailOk || message.length < 10) {
     return res.status(400).render("contact", {
