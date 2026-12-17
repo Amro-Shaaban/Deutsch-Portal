@@ -33,12 +33,14 @@ GitHub Pages at https://amro-shaaban.github.io/Deutsch-Portal/
 
 ```bash
 npm ci            # install exactly what the lockfile says
+npm run lint      # Biome check (JS/CSS/JSON; EJS and generated files excluded)
+npm run format    # Biome check with safe fixes and formatting
 npm test          # node --test
 npm run build     # regenerate docs/ and search data
 npm start         # run the Express app locally
 ```
 
-CI runs install, tests, build, and fails if committed `docs/` or
+CI runs install, Biome lint, tests, build, and fails if committed `docs/` or
 `public/js/search-data.js` is stale. After changing content, templates, or
 assets, run `npm run build` and commit the regenerated output.
 

@@ -5,6 +5,8 @@
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
+    "lint": "biome check .",
+    "format": "biome check --write .",
     "test": "node --test",
     "build": "node scripts/build-static.mjs",
     "build:data": "node scripts/build-search-data.mjs"
@@ -26,5 +28,8 @@
   "engines": {
     "node": ">=18"
   },
-  "homepage": "https://amro-shaaban.github.io/Deutsch-Portal/"
+  "homepage": "https://amro-shaaban.github.io/Deutsch-Portal/",
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11"
+  }
 }
