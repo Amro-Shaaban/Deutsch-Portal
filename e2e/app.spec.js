@@ -14,32 +14,11 @@ test.describe("DeutschPortal mobile journeys", () => {
     const menu = page.locator("#menuToggle");
     await expect(menu).toBeVisible();
     await page.waitForLoadState("networkidle");
+    // Tap the exact centre of the button, where the SVG icon sits:
+    // regression test for the menu closing itself on icon taps.
     const box = await menu.boundingBox();
     expect(box).toBeTruthy();
-    const hit = await page.evaluate(
-      ({ x, y }) => {
-        const el = document.elementFromPoint(x, y);
-        return el ? `${el.tagName}#${el.id}.${el.className}` : "none";
-      },
-      { x: box.x + box.width / 2, y: box.y + box.height / 2 },
-    );
-    console.log(`menu hit test: ${hit} box=${JSON.stringify(box)}`);
-    await page.evaluate(() => {
-      window.__menuClicks = 0;
-      document.getElementById("menuToggle").addEventListener("click", () => {
-        window.__menuClicks += 1;
-      });
-    });
     await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2);
-    console.log(
-      `after tap: aria=${await menu.getAttribute("aria-expanded")} class=${await page.locator("#navLinks").getAttribute("class")}`,
-    );
-    const dispatched = await page.evaluate(() => {
-      const btn = document.getElementById("menuToggle");
-      btn.click();
-      return btn.getAttribute("aria-expanded");
-    });
-    console.log(`after dispatched click: aria=${dispatched} clicks=${await page.evaluate(() => window.__menuClicks)}`);
     await expect(menu).toHaveAttribute("aria-expanded", "true");
     await expect(page.locator("#navLinks")).toHaveClass(/open/);
     await expect(page.locator("#navLinks a", { hasText: "Lernen" })).toBeVisible();

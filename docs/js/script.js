@@ -227,12 +227,18 @@ function initMenu() {
     toggle.setAttribute("aria-label", open ? "Menü schließen" : "Menü öffnen");
     setButtonIcon(toggle, open ? "times" : "bars");
   };
-  toggle.addEventListener("click", () => setOpen(!links.classList.contains("open")));
+  toggle.addEventListener("click", (e) => {
+    // setOpen replaces the button icon, detaching the clicked SVG node;
+    // without stopPropagation the document handler below would see a
+    // detached target, treat the tap as "outside", and close the menu.
+    e.stopPropagation();
+    setOpen(!links.classList.contains("open"));
+  });
   links.addEventListener("click", (e) => {
     if (e.target.closest("a")) setOpen(false);
   });
   document.addEventListener("click", (e) => {
-    if (!e.target.closest(".main-navbar")) setOpen(false);
+    if (!e.composedPath().some((node) => node.classList?.contains("main-navbar"))) setOpen(false);
   });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") setOpen(false);
