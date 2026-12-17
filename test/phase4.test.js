@@ -51,7 +51,8 @@ function loadClient() {
 function seededRng(seed) {
   let a = seed;
   return () => {
-    a |= 0; a = (a + 0x6d2b79f5) | 0;
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
     let t = Math.imul(a ^ (a >>> 15), 1 | a);
     t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
@@ -60,10 +61,7 @@ function seededRng(seed) {
 
 test("dictation compare: case/punctuation ignored, umlauts count, alignment", () => {
   const { context } = loadClient();
-  const exact = context.compareDictation(
-    "Ich freue mich auf den Urlaub.",
-    "ich freue mich auf den urlaub",
-  );
+  const exact = context.compareDictation("Ich freue mich auf den Urlaub.", "ich freue mich auf den urlaub");
   assert.equal(exact.exact, true, "case + final punctuation ignored");
   assert.equal(exact.percent, 100);
 
@@ -81,17 +79,11 @@ test("dictation compare: case/punctuation ignored, umlauts count, alignment", ()
   );
   assert.equal(missing.correct, 6);
   assert.equal(missing.total, 7);
-  assert.deepEqual(
-    [...missing.parts.filter((p) => p.status === "missing").map((p) => p.word)],
-    ["mit"],
-  );
+  assert.deepEqual([...missing.parts.filter((p) => p.status === "missing").map((p) => p.word)], ["mit"]);
 
   const extra = context.compareDictation("Das hängt vom Wetter ab.", "Das hängt sehr vom Wetter ab");
   assert.equal(extra.correct, 5);
-  assert.deepEqual(
-    [...extra.parts.filter((p) => p.status === "extra").map((p) => p.word)],
-    ["sehr"],
-  );
+  assert.deepEqual([...extra.parts.filter((p) => p.status === "extra").map((p) => p.word)], ["sehr"]);
   assert.equal(extra.exact, false);
 
   const empty = context.compareDictation("Ich warte auf dich.", "");
@@ -111,19 +103,17 @@ test("sentence building: shuffle is a permutation, never pre-solved, check+hints
       [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
       "every word exactly once",
     );
-    assert.ok(mixed.some((t, i) => t.index !== i), "not handed back solved");
-    assert.deepEqual(
-      [...mixed.map((t) => t.word)].sort(),
-      [...context.sentenceTokens(sentence)].sort(),
+    assert.ok(
+      mixed.some((t, i) => t.index !== i),
+      "not handed back solved",
     );
+    assert.deepEqual([...mixed.map((t) => t.word)].sort(), [...context.sentenceTokens(sentence)].sort());
   }
   // Duplicate words stay distinct tokens.
   const dup = context.shuffleSentence("Sie freut sich und er freut sich.", seededRng(5));
   assert.equal(new Set(dup.map((t) => t.index)).size, dup.length);
 
-  const solved = context.checkSentenceOrder(
-    context.sentenceTokens(sentence), sentence,
-  );
+  const solved = context.checkSentenceOrder(context.sentenceTokens(sentence), sentence);
   assert.equal(solved.exact, true);
   assert.equal(solved.hintIndex, -1);
 
@@ -148,7 +138,10 @@ test("practice rounds: scope/favorites filters, example sentences only", () => {
 
   const favs = [data[0].id, data[10].id];
   const favRound = context.makePracticeRound(data, {
-    scope: "favorites", favorites: favs, count: 5, rng: seededRng(2),
+    scope: "favorites",
+    favorites: favs,
+    count: 5,
+    rng: seededRng(2),
   });
   assert.ok(favRound.length <= 2 && favRound.every((e) => favs.includes(e.id)));
   assert.equal(
@@ -185,7 +178,10 @@ test("mock exam: 20 stratified mixed questions, grading, honest estimate", () =>
   }
 
   const exam = context.makeExam(data, { count: 20, rng: seededRng(9) });
-  const perfect = context.gradeExam(exam, exam.map((q) => q.answer));
+  const perfect = context.gradeExam(
+    exam,
+    exam.map((q) => q.answer),
+  );
   assert.equal(perfect.score, 20);
   assert.equal(perfect.percent, 100);
   assert.equal(perfect.estimate, "C1-Training");
@@ -209,17 +205,11 @@ test("mock exam: 20 stratified mixed questions, grading, honest estimate", () =>
 test("exam best: local storage, only improves, corrupt data, merge", () => {
   const { context, storage } = loadClient();
   assert.equal(context.loadExamBest(), null);
-  const first = context.recordExamBest(
-    { score: 14, total: 20, percent: 70, estimate: "B2-Training" }, 1000,
-  );
+  const first = context.recordExamBest({ score: 14, total: 20, percent: 70, estimate: "B2-Training" }, 1000);
   assert.equal(first.percent, 70);
-  const worse = context.recordExamBest(
-    { score: 10, total: 20, percent: 50, estimate: "B1-Training" }, 2000,
-  );
+  const worse = context.recordExamBest({ score: 10, total: 20, percent: 50, estimate: "B1-Training" }, 2000);
   assert.equal(worse.percent, 70, "worse result never overwrites the best");
-  const better = context.recordExamBest(
-    { score: 18, total: 20, percent: 90, estimate: "C1-Training" }, 3000,
-  );
+  const better = context.recordExamBest({ score: 18, total: 20, percent: 90, estimate: "C1-Training" }, 3000);
   assert.equal(better.percent, 90);
   assert.equal(context.loadExamBest().score, 18);
 

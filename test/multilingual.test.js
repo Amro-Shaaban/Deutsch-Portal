@@ -12,11 +12,19 @@ const LANGS = ["ar", "en", "tr", "uk"];
 function loadClient() {
   const storage = new Map();
   const context = {
-    console, URLSearchParams,
-    CustomEvent: class { constructor(type, init) { this.type = type; this.detail = init?.detail; } },
+    console,
+    URLSearchParams,
+    CustomEvent: class {
+      constructor(type, init) {
+        this.type = type;
+        this.detail = init?.detail;
+      }
+    },
     document: {
-      addEventListener() {}, dispatchEvent() {},
-      querySelectorAll: () => [], querySelector: () => null,
+      addEventListener() {},
+      dispatchEvent() {},
+      querySelectorAll: () => [],
+      querySelector: () => null,
       getElementById: () => null,
       createElement: () => ({ style: {}, setAttribute() {}, append() {}, appendChild() {} }),
       body: { appendChild() {} },
@@ -26,8 +34,11 @@ function loadClient() {
       getItem: (k) => storage.get(k) ?? null,
       setItem: (k, v) => storage.set(k, String(v)),
     },
-    navigator: {}, location: { pathname: "/", search: "" },
-    matchMedia: () => ({ matches: false }), setTimeout, clearTimeout,
+    navigator: {},
+    location: { pathname: "/", search: "" },
+    matchMedia: () => ({ matches: false }),
+    setTimeout,
+    clearTimeout,
   };
   context.window = context;
   context.window.SEARCH_DATA = JSON.parse(
@@ -41,7 +52,8 @@ function loadClient() {
 function seededRng(seed) {
   let a = seed;
   return () => {
-    a |= 0; a = (a + 0x6d2b79f5) | 0;
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
     let t = Math.imul(a ^ (a >>> 15), 1 | a);
     t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
@@ -54,8 +66,7 @@ test("every entry has complete ar/en/tr/uk meanings, ar matches legacy", () => {
   for (const e of data.entries) {
     assert.deepEqual(Object.keys(e.meanings).sort(), [...LANGS].sort(), e.id);
     for (const lang of LANGS) {
-      assert.ok(typeof e.meanings[lang] === "string" && e.meanings[lang].trim().length >= 2,
-        `${e.id} ${lang}`);
+      assert.ok(typeof e.meanings[lang] === "string" && e.meanings[lang].trim().length >= 2, `${e.id} ${lang}`);
     }
     assert.equal(e.meanings.ar, e.meaningAr, e.id);
   }

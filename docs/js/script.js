@@ -30,9 +30,10 @@ function announce(message) {
   toast.textContent = message;
   toast.hidden = false;
   clearTimeout(announce.timer);
-  announce.timer = setTimeout(() => { toast.hidden = true; }, 4500);
+  announce.timer = setTimeout(() => {
+    toast.hidden = true;
+  }, 4500);
 }
-
 
 // === Interface + meaning language (ar/en/tr/uk, extensible) =============
 // German stays the target language; the chosen language only changes the
@@ -41,30 +42,117 @@ function announce(message) {
 const DP_LANGS = ["ar", "en", "tr", "uk"];
 const DP_LANG_KEY = "dp-lang";
 const DP_UI = {
-  ar: { learnTitle:"تعلّم", quizTitle:"اختبار قصير", diktatTitle:"إملاء واستماع", satzbauTitle:"بناء جملة", pruefungTitle:"امتحان تدريبي", home:"Startseite · الرئيسية", learn:"Lernen · تعلّم", quiz:"Quiz · اختبار", diktat:"Diktat · إملاء", satzbau:"Satzbau · بناء جملة", pruefung:"Prüfung · امتحان", favorites:"Favoriten · المفضلة", install:"App installieren · ثبّت التطبيق", about:"Über uns · عن المشروع", contact:"Kontakt · تواصل", start:"Kurs starten · ابدأ", meaning:"المعنى العربي", view:"Ansehen · عرض", language:"اللغة" },
-  en: { learnTitle:"Learn", quizTitle:"Quiz", diktatTitle:"Dictation", satzbauTitle:"Sentence building", pruefungTitle:"Mock exam", home:"Startseite · Home", learn:"Lernen · Learn", quiz:"Quiz · Quiz", diktat:"Diktat · Dictation", satzbau:"Satzbau · Sentence building", pruefung:"Prüfung · Mock exam", favorites:"Favoriten · Favorites", install:"App installieren · Install app", about:"Über uns · About", contact:"Kontakt · Contact", start:"Kurs starten · Start course", meaning:"English meaning", view:"Ansehen · View", language:"Language" },
-  tr: { learnTitle:"Öğren", quizTitle:"Test", diktatTitle:"Dikte", satzbauTitle:"Cümle kurma", pruefungTitle:"Deneme sınavı", home:"Startseite · Ana sayfa", learn:"Lernen · Öğren", quiz:"Quiz · Test", diktat:"Diktat · Dikte", satzbau:"Satzbau · Cümle kurma", pruefung:"Prüfung · Deneme sınavı", favorites:"Favoriten · Favoriler", install:"App installieren · Uygulamayı yükle", about:"Über uns · Hakkında", contact:"Kontakt · İletişim", start:"Kurs starten · Kursa başla", meaning:"Türkçe anlam", view:"Ansehen · Görüntüle", language:"Dil" },
-  uk: { learnTitle:"Навчання", quizTitle:"Тест", diktatTitle:"Диктант", satzbauTitle:"Побудова речень", pruefungTitle:"Пробний іспит", home:"Startseite · Головна", learn:"Lernen · Навчання", quiz:"Quiz · Тест", diktat:"Diktat · Диктант", satzbau:"Satzbau · Побудова речень", pruefung:"Prüfung · Пробний іспит", favorites:"Favoriten · Обране", install:"App installieren · Встановити застосунок", about:"Über uns · Про проєкт", contact:"Kontakt · Контакт", start:"Kurs starten · Почати курс", meaning:"Українське значення", view:"Ansehen · Переглянути", language:"Мова" },
+  ar: {
+    learnTitle: "تعلّم",
+    quizTitle: "اختبار قصير",
+    diktatTitle: "إملاء واستماع",
+    satzbauTitle: "بناء جملة",
+    pruefungTitle: "امتحان تدريبي",
+    home: "Startseite · الرئيسية",
+    learn: "Lernen · تعلّم",
+    quiz: "Quiz · اختبار",
+    diktat: "Diktat · إملاء",
+    satzbau: "Satzbau · بناء جملة",
+    pruefung: "Prüfung · امتحان",
+    favorites: "Favoriten · المفضلة",
+    install: "App installieren · ثبّت التطبيق",
+    about: "Über uns · عن المشروع",
+    contact: "Kontakt · تواصل",
+    start: "Kurs starten · ابدأ",
+    meaning: "المعنى العربي",
+    view: "Ansehen · عرض",
+    language: "اللغة",
+  },
+  en: {
+    learnTitle: "Learn",
+    quizTitle: "Quiz",
+    diktatTitle: "Dictation",
+    satzbauTitle: "Sentence building",
+    pruefungTitle: "Mock exam",
+    home: "Startseite · Home",
+    learn: "Lernen · Learn",
+    quiz: "Quiz · Quiz",
+    diktat: "Diktat · Dictation",
+    satzbau: "Satzbau · Sentence building",
+    pruefung: "Prüfung · Mock exam",
+    favorites: "Favoriten · Favorites",
+    install: "App installieren · Install app",
+    about: "Über uns · About",
+    contact: "Kontakt · Contact",
+    start: "Kurs starten · Start course",
+    meaning: "English meaning",
+    view: "Ansehen · View",
+    language: "Language",
+  },
+  tr: {
+    learnTitle: "Öğren",
+    quizTitle: "Test",
+    diktatTitle: "Dikte",
+    satzbauTitle: "Cümle kurma",
+    pruefungTitle: "Deneme sınavı",
+    home: "Startseite · Ana sayfa",
+    learn: "Lernen · Öğren",
+    quiz: "Quiz · Test",
+    diktat: "Diktat · Dikte",
+    satzbau: "Satzbau · Cümle kurma",
+    pruefung: "Prüfung · Deneme sınavı",
+    favorites: "Favoriten · Favoriler",
+    install: "App installieren · Uygulamayı yükle",
+    about: "Über uns · Hakkında",
+    contact: "Kontakt · İletişim",
+    start: "Kurs starten · Kursa başla",
+    meaning: "Türkçe anlam",
+    view: "Ansehen · Görüntüle",
+    language: "Dil",
+  },
+  uk: {
+    learnTitle: "Навчання",
+    quizTitle: "Тест",
+    diktatTitle: "Диктант",
+    satzbauTitle: "Побудова речень",
+    pruefungTitle: "Пробний іспит",
+    home: "Startseite · Головна",
+    learn: "Lernen · Навчання",
+    quiz: "Quiz · Тест",
+    diktat: "Diktat · Диктант",
+    satzbau: "Satzbau · Побудова речень",
+    pruefung: "Prüfung · Пробний іспит",
+    favorites: "Favoriten · Обране",
+    install: "App installieren · Встановити застосунок",
+    about: "Über uns · Про проєкт",
+    contact: "Kontakt · Контакт",
+    start: "Kurs starten · Почати курс",
+    meaning: "Українське значення",
+    view: "Ansehen · Переглянути",
+    language: "Мова",
+  },
 };
 function getLang() {
   try {
     const saved = localStorage.getItem(DP_LANG_KEY);
     if (DP_LANGS.includes(saved)) return saved;
-  } catch { /* storage unavailable */ }
+  } catch {
+    /* storage unavailable */
+  }
   return "ar";
 }
-function langDir(lang) { return lang === "ar" ? "rtl" : "ltr"; }
+function langDir(lang) {
+  return lang === "ar" ? "rtl" : "ltr";
+}
 function meaningOf(entry, lang = getLang()) {
   if (!entry) return "";
-  return (entry.meanings && entry.meanings[lang]) || entry.meaning || entry.meaningAr || "";
+  return entry.meanings?.[lang] || entry.meaning || entry.meaningAr || "";
 }
 function allMeanings(entry) {
-  return entry && entry.meanings ? Object.values(entry.meanings) : [entry?.meaning || ""];
+  return entry?.meanings ? Object.values(entry.meanings) : [entry?.meaning || ""];
 }
 function applyLanguage(lang = getLang()) {
   document.documentElement.dataset.uiLang = lang;
   const select = document.getElementById("langSelect");
-  if (select) { select.value = lang; select.setAttribute("aria-label", DP_UI[lang].language); }
+  if (select) {
+    select.value = lang;
+    select.setAttribute("aria-label", DP_UI[lang].language);
+  }
   document.querySelectorAll("[data-i18n]").forEach((node) => {
     const text = DP_UI[lang][node.dataset.i18n];
     if (text) node.textContent = text;
@@ -86,7 +174,11 @@ function initLanguage() {
   applyLanguage();
   select?.addEventListener("change", () => {
     const lang = DP_LANGS.includes(select.value) ? select.value : "ar";
-    try { localStorage.setItem(DP_LANG_KEY, lang); } catch { /* ignore */ }
+    try {
+      localStorage.setItem(DP_LANG_KEY, lang);
+    } catch {
+      /* ignore */
+    }
     applyLanguage(lang);
     document.dispatchEvent(new CustomEvent("dp-lang-changed", { detail: { lang } }));
   });
@@ -135,9 +227,7 @@ function initMenu() {
     toggle.setAttribute("aria-label", open ? "Menü schließen" : "Menü öffnen");
     setButtonIcon(toggle, open ? "times" : "bars");
   };
-  toggle.addEventListener("click", () =>
-    setOpen(!links.classList.contains("open")),
-  );
+  toggle.addEventListener("click", () => setOpen(!links.classList.contains("open")));
   links.addEventListener("click", (e) => {
     if (e.target.closest("a")) setOpen(false);
   });
@@ -152,9 +242,7 @@ function initMenu() {
 // === Verb tables: row colours, speak buttons, mobile labels ===
 function setupTableFeatures() {
   document.querySelectorAll("table.data-table").forEach((table) => {
-    const headers = [...table.querySelectorAll("thead th")].map((th) =>
-      th.textContent.trim(),
-    );
+    const headers = [...table.querySelectorAll("thead th")].map((th) => th.textContent.trim());
     table.querySelectorAll("tbody tr").forEach((row) => {
       if (row.querySelector(".badge.akk")) row.classList.add("row-akk");
       else if (row.querySelector(".badge.dat")) row.classList.add("row-dat");
@@ -173,9 +261,7 @@ function setupTableFeatures() {
         button.title = `„${verbText}“ anhören`;
         button.setAttribute("aria-label", `Pronounce ${verbText}`);
         button.innerHTML = iconSvg("volume");
-        button.addEventListener("click", () =>
-          speakText(row.dataset.speak || verbText, exampleText),
-        );
+        button.addEventListener("click", () => speakText(row.dataset.speak || verbText, exampleText));
         const actions = document.createElement("div");
         actions.className = "card-actions";
         actions.appendChild(button);
@@ -199,16 +285,13 @@ function speakText(verb, example, rate) {
   }
   const synth = window.speechSynthesis;
   synth.cancel();
-  const germanVoice = synth
-    .getVoices()
-    .find((v) => v.lang && v.lang.toLowerCase().startsWith("de"));
+  const germanVoice = synth.getVoices().find((v) => v.lang?.toLowerCase().startsWith("de"));
   const speak = (text, r) => {
     const utter = new SpeechSynthesisUtterance(text);
     utter.lang = "de-DE";
     if (germanVoice) utter.voice = germanVoice;
     utter.rate = r;
-    utter.onerror = () =>
-      announce("Sprachausgabe fehlgeschlagen. · تعذّر تشغيل النطق.");
+    utter.onerror = () => announce("Sprachausgabe fehlgeschlagen. · تعذّر تشغيل النطق.");
     synth.speak(utter);
   };
   if (example) {
@@ -246,7 +329,7 @@ function normalizeText(text) {
 
 // "ging · ist gegangen" from an entry's principalParts (Stammformen).
 function formatPrincipalParts(entry) {
-  const pp = entry && entry.principalParts;
+  const pp = entry?.principalParts;
   if (!pp) return "";
   return `${pp.praeteritum} · ${pp.auxiliary === "sein" ? "ist" : "hat"} ${pp.partizipII}`;
 }
@@ -269,13 +352,13 @@ function searchEntries(data, rawQuery, limit = 8) {
     else if (verb.startsWith(query)) score = 90;
     else if (verb.split(/\s+/).some((w) => w.startsWith(query))) score = 80;
     else if (verb.includes(query)) score = 70;
-    else if (principal && principal.split(/[^a-z0-9]+/).some((w) => w === query)) score = 65;
-    else if (principal && principal.includes(query)) score = 62;
+    else if (principal?.split(/[^a-z0-9]+/).some((w) => w === query)) score = 65;
+    else if (principal?.includes(query)) score = 62;
     else if (prep && prep === query) score = 60;
     else if (caseName && (caseName === query || caseName[0] === query)) score = 55;
     else if (meanings.some((m) => m.startsWith(query))) score = 50;
     else if (meaning.includes(query)) score = 45;
-    else if (prep && prep.includes(query)) score = 40;
+    else if (prep?.includes(query)) score = 40;
     else if (meta.includes(query)) score = 30;
     else if (example.includes(query)) score = 20;
     if (score >= 0) scored.push({ item, score });
@@ -308,8 +391,8 @@ function highlighted(text, query) {
   return fragment;
 }
 
-const isStaticPage = () => /\.html$/.test(window.location.pathname) ||
-  window.location.pathname.includes("/Deutsch-Portal");
+const isStaticPage = () =>
+  /\.html$/.test(window.location.pathname) || window.location.pathname.includes("/Deutsch-Portal");
 
 function targetUrl(entry) {
   const q = `?id=${encodeURIComponent(entry.id)}`;
@@ -404,10 +487,7 @@ function initSearch() {
       speak.innerHTML = iconSvg("volume");
       speak.addEventListener("click", (e) => {
         e.stopPropagation();
-        speakText(
-          [entry.verb, entry.preposition, entry.case].filter(Boolean).join(" "),
-          entry.example,
-        );
+        speakText([entry.verb, entry.preposition, entry.case].filter(Boolean).join(" "), entry.example);
       });
       li.append(main, speak);
       list.appendChild(li);
@@ -420,8 +500,7 @@ function initSearch() {
     if (e.key === "Escape") return close();
     if (!items.length) return;
     if (e.key === "ArrowDown") selected = (selected + 1) % items.length;
-    else if (e.key === "ArrowUp")
-      selected = (selected - 1 + items.length) % items.length;
+    else if (e.key === "ArrowUp") selected = (selected - 1 + items.length) % items.length;
     else if (e.key === "Enter") {
       e.preventDefault();
       if (selected >= 0 && current[selected]) go(current[selected]);
@@ -449,13 +528,10 @@ function highlightFromQuery() {
   const params = new URLSearchParams(window.location.search);
   const id = params.get("id");
   const q = params.get("q");
-  let row = id
-    ? document.querySelector(`tbody tr[data-entry-id="${CSS.escape(id)}"]`)
-    : null;
+  let row = id ? document.querySelector(`tbody tr[data-entry-id="${CSS.escape(id)}"]`) : null;
   if (!row && q) {
     row = [...document.querySelectorAll("tbody tr")].find(
-      (tr) =>
-        tr.querySelector(".verb")?.textContent.trim().toLowerCase() === q.toLowerCase(),
+      (tr) => tr.querySelector(".verb")?.textContent.trim().toLowerCase() === q.toLowerCase(),
     );
   }
   if (row) setTimeout(() => scrollToRow(row), 150);
@@ -487,9 +563,9 @@ function initContact() {
 
 // Kept for compatibility with any inline handlers in content partials.
 function showSection(id) {
-  document.querySelectorAll(".section").forEach((div) =>
-    div.classList.toggle("active", div.id === id),
-  );
+  document.querySelectorAll(".section").forEach((div) => {
+    div.classList.toggle("active", div.id === id);
+  });
 }
 window.showSection = showSection;
 
@@ -535,9 +611,7 @@ function favButton(entryId, label) {
   };
   button.addEventListener("click", () => {
     const ids = loadFavorites();
-    saveFavorites(
-      ids.includes(entryId) ? ids.filter((id) => id !== entryId) : [...ids, entryId],
-    );
+    saveFavorites(ids.includes(entryId) ? ids.filter((id) => id !== entryId) : [...ids, entryId]);
     paint();
     document.dispatchEvent(new CustomEvent("dp-favorites-changed"));
   });
@@ -556,7 +630,9 @@ function initFavoritesPage() {
 
   const render = () => {
     const query = normalizeText(search?.value || "");
-    const all = loadFavorites().map((id) => byId.get(id)).filter(Boolean);
+    const all = loadFavorites()
+      .map((id) => byId.get(id))
+      .filter(Boolean);
     const favorites = all.filter(
       (e) =>
         !query ||
@@ -603,10 +679,7 @@ function initFavoritesPage() {
       speak.setAttribute("aria-label", `Pronounce ${entry.verb}`);
       speak.innerHTML = iconSvg("volume");
       speak.addEventListener("click", () =>
-        speakText(
-          [entry.verb, entry.preposition, entry.case].filter(Boolean).join(" "),
-          entry.example,
-        ),
+        speakText([entry.verb, entry.preposition, entry.case].filter(Boolean).join(" "), entry.example),
       );
       const open = document.createElement("a");
       open.href = targetUrl(entry);
@@ -625,10 +698,9 @@ function initFavoritesPage() {
   // this page), so one file backs up favorites + learning state together.
   document.getElementById("favExport")?.addEventListener("click", () => {
     if (typeof exportProgressFile === "function") return exportProgressFile();
-    const blob = new Blob(
-      [JSON.stringify({ app: "DeutschPortal", favorites: loadFavorites() }, null, 2)],
-      { type: "application/json" },
-    );
+    const blob = new Blob([JSON.stringify({ app: "DeutschPortal", favorites: loadFavorites() }, null, 2)], {
+      type: "application/json",
+    });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = "deutschportal-favoriten.json";
@@ -642,15 +714,15 @@ function initFavoritesPage() {
     try {
       if (typeof importProgressFile === "function") {
         const result = await importProgressFile(file);
-        announce(`Importiert: ${result.favorites} Favoriten, ${result.cards} Lernkarten. · تم استيراد المفضلة والتقدم.`);
+        announce(
+          `Importiert: ${result.favorites} Favoriten, ${result.cards} Lernkarten. · تم استيراد المفضلة والتقدم.`,
+        );
       } else {
         const parsed = JSON.parse(await file.text());
         const ids = Array.isArray(parsed) ? parsed : parsed.favorites;
         if (!Array.isArray(ids)) throw new Error("bad format");
         const known = knownIds();
-        const valid = ids.filter(
-          (id) => typeof id === "string" && (!known || known.has(id)),
-        );
+        const valid = ids.filter((id) => typeof id === "string" && (!known || known.has(id)));
         saveFavorites([...new Set([...loadFavorites(), ...valid])]);
         announce(`Favoriten importiert: ${valid.length}. · تم استيراد المفضلة.`);
       }
@@ -676,7 +748,9 @@ function initPwa() {
       try {
         if (sessionStorage.getItem("dp-sw-reloaded")) return;
         sessionStorage.setItem("dp-sw-reloaded", "1");
-      } catch { /* storage unavailable: still reload once below */ }
+      } catch {
+        /* storage unavailable: still reload once below */
+      }
       window.location.reload();
     });
     navigator.serviceWorker
@@ -701,11 +775,10 @@ function initPwa() {
   const installBtn = document.getElementById("installBtn");
   const iosBtn = document.getElementById("iosInstallBtn");
   const iosHelp = document.getElementById("iosInstallHelp");
-  const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+  const isIos =
+    /iphone|ipad|ipod/i.test(navigator.userAgent) ||
     (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  const standalone =
-    window.matchMedia?.("(display-mode: standalone)").matches ||
-    window.navigator.standalone === true;
+  const standalone = window.matchMedia?.("(display-mode: standalone)").matches || window.navigator.standalone === true;
   if (isIos && !standalone && iosBtn) {
     iosBtn.hidden = false;
     iosBtn.addEventListener("click", () => {

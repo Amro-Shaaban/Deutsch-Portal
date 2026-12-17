@@ -88,8 +88,10 @@ test("search behaviour: umlaut-free, Arabic hamza, preposition, case, ranking", 
   assert.ok(context.searchEntries(data, "mit").length > 0, "preposition search");
   assert.ok(context.searchEntries(data, "dativ").every((e) => e.case === "Dativ"));
   const sorgen = context.searchEntries(data, "sorgen");
-  assert.ok(sorgen[0].verb.startsWith("sorgen") || sorgen[0].verb === "sich sorgen",
-    `sorgen ranks first, got ${sorgen[0]?.verb}`);
+  assert.ok(
+    sorgen[0].verb.startsWith("sorgen") || sorgen[0].verb === "sich sorgen",
+    `sorgen ranks first, got ${sorgen[0]?.verb}`,
+  );
   assert.equal(context.normalizeText("Für"), "fur");
   assert.equal(context.normalizeText("يبدأ"), context.normalizeText("يبدا"));
 });
@@ -115,7 +117,8 @@ test("contact page warns publicly and collects no email", () => {
 test("contrast: case badges meet 4.5:1 against white text", () => {
   const css = read("public/css/style.css");
   const lum = (hex) => {
-    const rgb = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
+    const rgb = [1, 3, 5]
+      .map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
       .map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
     return 0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2];
   };
@@ -130,8 +133,10 @@ test("theme init inline, CSP meta, og image, noindex, reduced motion", () => {
   const home = read("docs/index.html");
   assert.match(home, /Content-Security-Policy/);
   assert.match(home, /localStorage\.getItem\('theme'\)/);
-  assert.ok(home.indexOf("localStorage.getItem('theme')") < home.indexOf("css/style.css"),
-    "theme init before CSS (no flash)");
+  assert.ok(
+    home.indexOf("localStorage.getItem('theme')") < home.indexOf("css/style.css"),
+    "theme init before CSS (no flash)",
+  );
   assert.match(home, /property="og:image" content="https:[^"]*og-image\.png"/);
   assert.match(read("docs/favorites.html"), /name="robots" content="noindex"/);
   assert.doesNotMatch(read("docs/sitemap.xml"), /favorites\.html/);

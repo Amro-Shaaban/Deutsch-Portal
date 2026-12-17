@@ -25,7 +25,10 @@ cpSync(path.join(root, "public"), docs, { recursive: true });
 // ?v=<hash>, so new HTML can never be paired with stale cached CSS/JS
 // (the mixed-version display bug seen on Amr's phone).
 const assetVersion = (rel) =>
-  createHash("sha256").update(readFileSync(path.join(docs, rel))).digest("hex").slice(0, 12);
+  createHash("sha256")
+    .update(readFileSync(path.join(docs, rel)))
+    .digest("hex")
+    .slice(0, 12);
 const ASSET_VERSIONS = {
   "css/style.css": assetVersion("css/style.css"),
   "js/script.js": assetVersion("js/script.js"),
@@ -41,15 +44,17 @@ function versionAssets(html) {
 
 // Rewrite server-absolute URLs to relative static ones.
 function relativize(html) {
-  return versionAssets(html
-    .replaceAll('href="/css/', 'href="css/')
-    .replaceAll('src="/js/', 'src="js/')
-    .replaceAll('href="/favicon.svg"', 'href="favicon.svg"')
-    .replaceAll('href="/manifest.webmanifest"', 'href="manifest.webmanifest"')
-    .replaceAll('href="/icons/', 'href="icons/')
-    .replaceAll('href="/"', 'href="index.html"')
-    .replace(/href="\/([a-z0-9-]+)"/g, 'href="$1.html"')
-    .replaceAll('action="/contact"', 'action="contact.html" data-static-contact="1"'));
+  return versionAssets(
+    html
+      .replaceAll('href="/css/', 'href="css/')
+      .replaceAll('src="/js/', 'src="js/')
+      .replaceAll('href="/favicon.svg"', 'href="favicon.svg"')
+      .replaceAll('href="/manifest.webmanifest"', 'href="manifest.webmanifest"')
+      .replaceAll('href="/icons/', 'href="icons/')
+      .replaceAll('href="/"', 'href="index.html"')
+      .replace(/href="\/([a-z0-9-]+)"/g, 'href="$1.html"')
+      .replaceAll('action="/contact"', 'action="contact.html" data-static-contact="1"'),
+  );
 }
 
 async function render(template, data, outFile) {

@@ -14,7 +14,13 @@ test("content expanded: 244 entries, A1/A2 and B1 strengthened, no duplicates", 
   assert.equal(entriesFor("level-b1").length, 39);
   const keys = entries.map((e) => `${e.verb}|${e.preposition}|${e.meaningAr}`);
   assert.equal(keys.length - new Set(keys).size, 0, "no exact duplicates");
-  for (const e of entries.filter((x) => x.id.startsWith("level-a-1") || x.id.startsWith("level-a-2") || x.id.startsWith("level-b1-2") || x.id.startsWith("level-b1-3"))) {
+  for (const e of entries.filter(
+    (x) =>
+      x.id.startsWith("level-a-1") ||
+      x.id.startsWith("level-a-2") ||
+      x.id.startsWith("level-b1-2") ||
+      x.id.startsWith("level-b1-3"),
+  )) {
     assert.ok(e.preposition && e.case && e.meaningAr && e.exampleDe, e.id);
   }
 });
@@ -48,7 +54,6 @@ test("service worker: versioned cache, offline fallback, old-cache cleanup", () 
   assert.match(sw, /caches\.delete/);
   assert.match(sw, /skipWaiting/);
   assert.ok(!sw.includes('"/Deutsch-Portal'), "no hard-coded subpath");
-  
 });
 
 test("favorites: star buttons, localStorage, favorites page with empty state", () => {

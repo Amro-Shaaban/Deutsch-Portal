@@ -8,11 +8,21 @@ import { entries } from "../lib/site.js";
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 const DA_FORMS = {
-  an: "daran/woran", auf: "darauf/worauf", aus: "daraus/woraus",
-  bei: "dabei/wobei", für: "dafür/wofür", gegen: "dagegen/wogegen",
-  in: "darin/worin", mit: "damit/womit", nach: "danach/wonach",
-  über: "darüber/worüber", um: "darum/worum", unter: "darunter/worunter",
-  von: "davon/wovon", vor: "davor/wovor", zu: "dazu/wozu",
+  an: "daran/woran",
+  auf: "darauf/worauf",
+  aus: "daraus/woraus",
+  bei: "dabei/wobei",
+  für: "dafür/wofür",
+  gegen: "dagegen/wogegen",
+  in: "darin/worin",
+  mit: "damit/womit",
+  nach: "danach/wonach",
+  über: "darüber/worüber",
+  um: "darum/worum",
+  unter: "darunter/worunter",
+  von: "davon/wovon",
+  vor: "davor/wovor",
+  zu: "dazu/wozu",
 };
 const index = entries.map((e) => ({
   id: e.id,

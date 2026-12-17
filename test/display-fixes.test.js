@@ -41,7 +41,10 @@ test("footer has no decorative wave that could overlap content", () => {
 
 test("every built page links content-hash versioned css/js (no mixed versions)", () => {
   const hashOf = (rel) =>
-    createHash("sha256").update(readFileSync(path.join(root, "docs", rel))).digest("hex").slice(0, 12);
+    createHash("sha256")
+      .update(readFileSync(path.join(root, "docs", rel)))
+      .digest("hex")
+      .slice(0, 12);
   const expected = {
     "css/style.css": hashOf("css/style.css"),
     "js/script.js": hashOf("js/script.js"),

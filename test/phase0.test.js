@@ -21,16 +21,10 @@ test("data/verbs.json is the complete structured content source", () => {
     assert.ok(detailPages[e.tags[0]], `${e.id} tag must be a known page`);
   }
   // Every page renders exactly its entries; nothing lost in migration.
-  const rendered = Object.keys(detailPages).reduce(
-    (sum, slug) => sum + entriesFor(slug).length,
-    0,
-  );
+  const rendered = Object.keys(detailPages).reduce((sum, slug) => sum + entriesFor(slug).length, 0);
   assert.equal(rendered, 244);
   const anfangen = entries.find((e) => e.verb === "anfangen");
-  assert.deepEqual(
-    [anfangen.preposition, anfangen.case, anfangen.level],
-    ["mit", "Dativ", "A1/A2"],
-  );
+  assert.deepEqual([anfangen.preposition, anfangen.case, anfangen.level], ["mit", "Dativ", "A1/A2"]);
 });
 
 test("search index is generated from verbs.json with all entries", () => {
@@ -40,9 +34,7 @@ test("search index is generated from verbs.json with all entries", () => {
 });
 
 test("SEO: unique titles, OG, canonical, sitemap, robots, favicon", () => {
-  const pages = readdirSync(path.join(root, "docs")).filter((f) =>
-    f.endsWith(".html"),
-  );
+  const pages = readdirSync(path.join(root, "docs")).filter((f) => f.endsWith(".html"));
   assert.equal(pages.length, 27); // + learn/quiz, + diktat/satzbau/pruefung
   const titles = new Set();
   for (const page of pages) {
@@ -53,11 +45,7 @@ test("SEO: unique titles, OG, canonical, sitemap, robots, favicon", () => {
     titles.add(title);
     assert.match(html, /property="og:title"/, page);
     assert.match(html, /property="og:description"/, page);
-    assert.match(
-      html,
-      /rel="canonical" href="https:\/\/amro-shaaban\.github\.io\/Deutsch-Portal\//,
-      page,
-    );
+    assert.match(html, /rel="canonical" href="https:\/\/amro-shaaban\.github\.io\/Deutsch-Portal\//, page);
     assert.match(html, /name="description" content="[^"]{30,}"/, page);
   }
   const sitemap = read("docs/sitemap.xml");
@@ -68,9 +56,7 @@ test("SEO: unique titles, OG, canonical, sitemap, robots, favicon", () => {
 });
 
 test("no external resource requests in generated pages (DSGVO)", () => {
-  for (const page of readdirSync(path.join(root, "docs")).filter((f) =>
-    f.endsWith(".html"),
-  )) {
+  for (const page of readdirSync(path.join(root, "docs")).filter((f) => f.endsWith(".html"))) {
     const html = read(`docs/${page}`);
     assert.doesNotMatch(html, /cdnjs|googleapis|gstatic|font-awesome/i, page);
     for (const m of html.matchAll(/<(?:link|script|img)[^>]+(?:href|src)="(https?:\/\/[^"]+)"/g)) {

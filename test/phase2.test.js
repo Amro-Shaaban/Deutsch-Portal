@@ -51,7 +51,8 @@ function loadClient() {
 function seededRng(seed) {
   let a = seed;
   return () => {
-    a |= 0; a = (a + 0x6d2b79f5) | 0;
+    a |= 0;
+    a = (a + 0x6d2b79f5) | 0;
     let t = Math.imul(a ^ (a >>> 15), 1 | a);
     t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
@@ -92,11 +93,14 @@ test("SRS progress: corrupt storage, dead ids, merge keeps newest", () => {
   const id = context.window.SEARCH_DATA[0].id;
   storage.set("dp-srs", "{broken");
   assert.deepEqual({ ...context.loadProgress() }, {});
-  storage.set("dp-srs", JSON.stringify({
-    [id]: { ease: 9, interval: -3, reps: 2.7, due: 5, last: 4 },
-    "gone-1": { ease: 2.5, interval: 1, reps: 1, due: 1, last: 1 },
-    bad: "nope",
-  }));
+  storage.set(
+    "dp-srs",
+    JSON.stringify({
+      [id]: { ease: 9, interval: -3, reps: 2.7, due: 5, last: 4 },
+      "gone-1": { ease: 2.5, interval: 1, reps: 1, due: 1, last: 1 },
+      bad: "nope",
+    }),
+  );
   const loaded = context.loadProgress();
   assert.deepEqual(Object.keys(loaded), [id], "dead/invalid cards pruned");
   assert.equal(loaded[id].ease, 2.8, "ease clamped");
@@ -152,8 +156,11 @@ test("quiz generation: unique options, answer included, level/type filters", () 
     for (const q of quiz) {
       const entry = byId.get(q.entryId);
       assert.ok(q.options.includes(q.answer), "answer among options");
-      assert.equal(new Set(q.options.map((o) => context.normalizeText(o))).size, q.options.length,
-        "options unique after normalisation");
+      assert.equal(
+        new Set(q.options.map((o) => context.normalizeText(o))).size,
+        q.options.length,
+        "options unique after normalisation",
+      );
       if (q.type === "preposition") assert.equal(q.answer, entry.preposition);
       if (q.type === "case") {
         assert.equal(q.answer, entry.case);
@@ -167,7 +174,13 @@ test("quiz generation: unique options, answer included, level/type filters", () 
   assert.ok(b2Prep.length > 0 && b2Prep.every((q) => byId.get(q.entryId).level === "B2" && q.type === "preposition"));
 
   const favs = [data[0].id, data[1].id, data[2].id];
-  const favQuiz = context.makeQuiz(data, { scope: "favorites", type: "meaning", count: 10, favorites: favs, rng: seededRng(5) });
+  const favQuiz = context.makeQuiz(data, {
+    scope: "favorites",
+    type: "meaning",
+    count: 10,
+    favorites: favs,
+    rng: seededRng(5),
+  });
   assert.equal(favQuiz.length, 3, "quiz capped by favourites pool");
   assert.ok(favQuiz.every((q) => favs.includes(q.entryId)));
 

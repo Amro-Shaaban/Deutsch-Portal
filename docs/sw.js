@@ -3,7 +3,7 @@
 // (scripts/build-static.mjs), so every publish invalidates old caches
 // automatically — installed users can never get stuck on stale JS/CSS.
 // All URLs are relative to the SW scope (GitHub Pages subpath + localhost).
-const CACHE_VERSION = "d23679787b2f";
+const CACHE_VERSION = "91ce2d9dbe7a";
 const CACHE = `deutschportal-${CACHE_VERSION}`;
 
 const PAGES = [
@@ -18,8 +18,8 @@ const PAGES = [
 // the versioned links in every HTML page, so a new publish can never be
 // paired with stale CSS/JS from an older cache (the mixed-version bug).
 const ASSETS = [
-  "css/style.css?v=5ff0e8988c67", "js/script.js?v=9b4d7e9afb80",
-  "js/search-data.js?v=1898386981b9", "js/learn.js?v=2d85e1a654dd", "favicon.svg",
+  "css/style.css?v=5ff0e8988c67", "js/script.js?v=3e381a5ce35e",
+  "js/search-data.js?v=1898386981b9", "js/learn.js?v=63f2b6d0c78e", "favicon.svg",
   "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
   "icons/icon-maskable-512.png",
 ];

@@ -31,12 +31,8 @@ app.use(express.static(path.join(__dirname, "public")));
 app.use(express.urlencoded({ extended: false, limit: "10kb" }));
 
 // --- Main pages ---
-app.get("/", (req, res) =>
-  res.render("index", { page: "home", meta: metaFor(staticPages.home, "home") }),
-);
-app.get("/about", (req, res) =>
-  res.render("about", { meta: metaFor(staticPages.about, "about") }),
-);
+app.get("/", (req, res) => res.render("index", { page: "home", meta: metaFor(staticPages.home, "home") }));
+app.get("/about", (req, res) => res.render("about", { meta: metaFor(staticPages.about, "about") }));
 app.get("/contact", (req, res) =>
   res.render("contact", {
     status: null,
@@ -44,30 +40,14 @@ app.get("/contact", (req, res) =>
     meta: metaFor(staticPages.contact, "contact"),
   }),
 );
-app.get("/favorites", (req, res) =>
-  res.render("favorites", { meta: metaFor(staticPages.favorites, "favorites") }),
-);
-app.get("/learn", (req, res) =>
-  res.render("learn", { meta: metaFor(staticPages.learn, "learn") }),
-);
-app.get("/quiz", (req, res) =>
-  res.render("quiz", { meta: metaFor(staticPages.quiz, "quiz") }),
-);
-app.get("/diktat", (req, res) =>
-  res.render("diktat", { meta: metaFor(staticPages.diktat, "diktat") }),
-);
-app.get("/satzbau", (req, res) =>
-  res.render("satzbau", { meta: metaFor(staticPages.satzbau, "satzbau") }),
-);
-app.get("/pruefung", (req, res) =>
-  res.render("pruefung", { meta: metaFor(staticPages.pruefung, "pruefung") }),
-);
-app.get("/offline", (req, res) =>
-  res.render("offline", { meta: metaFor(staticPages.offline, "offline") }),
-);
-app.get("/impressum", (req, res) =>
-  res.render("impressum", { meta: metaFor(staticPages.impressum, "impressum") }),
-);
+app.get("/favorites", (req, res) => res.render("favorites", { meta: metaFor(staticPages.favorites, "favorites") }));
+app.get("/learn", (req, res) => res.render("learn", { meta: metaFor(staticPages.learn, "learn") }));
+app.get("/quiz", (req, res) => res.render("quiz", { meta: metaFor(staticPages.quiz, "quiz") }));
+app.get("/diktat", (req, res) => res.render("diktat", { meta: metaFor(staticPages.diktat, "diktat") }));
+app.get("/satzbau", (req, res) => res.render("satzbau", { meta: metaFor(staticPages.satzbau, "satzbau") }));
+app.get("/pruefung", (req, res) => res.render("pruefung", { meta: metaFor(staticPages.pruefung, "pruefung") }));
+app.get("/offline", (req, res) => res.render("offline", { meta: metaFor(staticPages.offline, "offline") }));
+app.get("/impressum", (req, res) => res.render("impressum", { meta: metaFor(staticPages.impressum, "impressum") }));
 app.get("/datenschutz", (req, res) =>
   res.render("datenschutz", {
     meta: metaFor(staticPages.datenschutz, "datenschutz"),
@@ -91,7 +71,9 @@ app.post("/contact", (req, res) => {
   hits.push(now);
   contactHits.set(req.ip, hits);
 
-  const name = String(req.body.name || "").trim().slice(0, 100);
+  const name = String(req.body.name || "")
+    .trim()
+    .slice(0, 100);
   const message = String(req.body.message || "").trim();
   if (message.length < 10 || message.length > 2000) {
     return res.status(400).render("contact", {
@@ -105,10 +87,7 @@ app.post("/contact", (req, res) => {
   }
   const title = encodeURIComponent(`Kontakt von ${name || "Besucher"}`);
   const body = encodeURIComponent(`${message}\n\n— ${name || "Besucher"}`);
-  return res.redirect(
-    303,
-    `https://github.com/Amro-Shaaban/Deutsch-Portal/issues/new?title=${title}&body=${body}`,
-  );
+  return res.redirect(303, `https://github.com/Amro-Shaaban/Deutsch-Portal/issues/new?title=${title}&body=${body}`);
 });
 
 // --- Level and topic pages: generated from data/verbs.json (lib/site.js) ---
@@ -124,9 +103,7 @@ for (const [slug, page] of Object.entries(detailPages)) {
 }
 
 // --- 404 + error handling ---
-app.use((req, res) =>
-  res.status(404).render("404", { meta: metaFor(staticPages.notFound, "404") }),
-);
+app.use((req, res) => res.status(404).render("404", { meta: metaFor(staticPages.notFound, "404") }));
 
 // eslint-disable-next-line no-unused-vars
 app.use((err, req, res, next) => {
