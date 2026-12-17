@@ -1,6 +1,6 @@
 {
-  "$schema-note": "entries: id, verb, preposition, case, meaningAr, exampleDe, level/topic, tags; optional: form, noun, contrastVerb, transitive, personCase. Validated by test/review-fixes.test.js.",
-  "count": 164,
+  "$schema-note": "entries: id, verb, preposition, case, meaningAr, exampleDe, level/topic, tags, principalParts {praeteritum, partizipII, auxiliary}; optional: form, noun, contrastVerb, transitive, personCase. Validated by test/review-fixes.test.js and test/phase3.test.js.",
+  "count": 244,
   "entries": [
     {
       "id": "level-a-01",
@@ -13,7 +13,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "fing an",
+        "partizipII": "angefangen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-02",
@@ -26,7 +31,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "antwortete",
+        "partizipII": "geantwortet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-03",
@@ -39,7 +49,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "arbeitete",
+        "partizipII": "gearbeitet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-04",
@@ -53,7 +68,12 @@
       "tags": [
         "level-a"
       ],
-      "personCase": "Dativ"
+      "personCase": "Dativ",
+      "principalParts": {
+        "praeteritum": "dankte",
+        "partizipII": "gedankt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-05",
@@ -66,7 +86,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "dachte",
+        "partizipII": "gedacht",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-06",
@@ -79,7 +104,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "lud ein",
+        "partizipII": "eingeladen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-07",
@@ -92,7 +122,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "erzählte",
+        "partizipII": "erzählt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-08",
@@ -105,7 +140,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "fragte",
+        "partizipII": "gefragt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-09",
@@ -118,7 +158,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "glaubte",
+        "partizipII": "geglaubt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-10",
@@ -132,7 +177,12 @@
       "tags": [
         "level-a"
       ],
-      "personCase": "Dativ"
+      "personCase": "Dativ",
+      "principalParts": {
+        "praeteritum": "half",
+        "partizipII": "geholfen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-11",
@@ -145,7 +195,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "lachte",
+        "partizipII": "gelacht",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-12",
@@ -158,7 +213,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "schrieb",
+        "partizipII": "geschrieben",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-13",
@@ -171,7 +231,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "sprach",
+        "partizipII": "gesprochen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-14",
@@ -184,7 +249,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "suchte",
+        "partizipII": "gesucht",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-15",
@@ -197,7 +267,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "telefonierte",
+        "partizipII": "telefoniert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-16",
@@ -210,7 +285,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "wartete",
+        "partizipII": "gewartet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-01",
@@ -223,7 +303,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "ärgerte sich",
+        "partizipII": "sich geärgert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-02",
@@ -236,7 +321,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "hörte auf",
+        "partizipII": "aufgehört",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-03",
@@ -249,7 +339,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "passte auf",
+        "partizipII": "aufgepasst",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-04",
@@ -262,7 +357,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "beschwerte sich",
+        "partizipII": "sich beschwert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-05",
@@ -275,7 +375,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "bewarb sich",
+        "partizipII": "sich beworben",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-06",
@@ -288,7 +393,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "bat",
+        "partizipII": "gebeten",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-07",
@@ -301,7 +411,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "diskutierte",
+        "partizipII": "diskutiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-08",
@@ -314,7 +429,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "erinnerte sich",
+        "partizipII": "sich erinnert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-09",
@@ -327,7 +447,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "freute sich",
+        "partizipII": "sich gefreut",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-10",
@@ -340,7 +465,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "freute sich",
+        "partizipII": "sich gefreut",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-11",
@@ -353,7 +483,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "gewöhnte sich",
+        "partizipII": "sich gewöhnt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-12",
@@ -366,7 +501,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "interessierte sich",
+        "partizipII": "sich interessiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-13",
@@ -379,7 +519,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "kümmerte sich",
+        "partizipII": "sich gekümmert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-14",
@@ -392,7 +537,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "dachte nach",
+        "partizipII": "nachgedacht",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-15",
@@ -405,7 +555,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "träumte",
+        "partizipII": "geträumt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-16",
@@ -418,7 +573,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "unterhielt sich",
+        "partizipII": "sich unterhalten",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-17",
@@ -431,7 +591,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "verließ sich",
+        "partizipII": "sich verlassen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-18",
@@ -444,7 +609,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "verliebte sich",
+        "partizipII": "sich verliebt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-19",
@@ -457,7 +627,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "bereitete sich vor",
+        "partizipII": "sich vorbereitet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-01",
@@ -470,7 +645,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "hing ab",
+        "partizipII": "abgehangen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-02",
@@ -483,7 +663,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "achtete",
+        "partizipII": "geachtet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-03",
@@ -496,7 +681,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "kam an",
+        "partizipII": "angekommen",
+        "auxiliary": "sein"
+      }
     },
     {
       "id": "level-b2-04",
@@ -509,7 +699,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "befasste sich",
+        "partizipII": "sich befasst",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-05",
@@ -522,7 +717,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "trug bei",
+        "partizipII": "beigetragen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-06",
@@ -535,7 +735,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "beteiligte sich",
+        "partizipII": "sich beteiligt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-07",
@@ -548,7 +753,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "bezog sich",
+        "partizipII": "sich bezogen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-08",
@@ -561,7 +771,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "eignete sich",
+        "partizipII": "sich geeignet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-09",
@@ -574,7 +789,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "setzte sich ein",
+        "partizipII": "sich eingesetzt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-10",
@@ -587,7 +807,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "entschied sich",
+        "partizipII": "sich entschieden",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-11",
@@ -600,7 +825,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "erholte sich",
+        "partizipII": "sich erholt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-12",
@@ -613,7 +843,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "erkannte",
+        "partizipII": "erkannt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-13",
@@ -626,7 +861,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "erkundigte sich",
+        "partizipII": "sich erkundigt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-14",
@@ -639,7 +879,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "gehörte",
+        "partizipII": "gehört",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-15",
@@ -652,7 +897,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "litt",
+        "partizipII": "gelitten",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-16",
@@ -665,7 +915,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "rechnete",
+        "partizipII": "gerechnet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-17",
@@ -678,7 +933,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "staunte",
+        "partizipII": "gestaunt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-18",
@@ -691,7 +951,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "nahm teil",
+        "partizipII": "teilgenommen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-19",
@@ -704,7 +969,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "überzeugte",
+        "partizipII": "überzeugt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-20",
@@ -717,7 +987,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "verfügte",
+        "partizipII": "verfügt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-21",
@@ -730,7 +1005,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "verzichtete",
+        "partizipII": "verzichtet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-22",
@@ -743,7 +1023,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "warnte",
+        "partizipII": "gewarnt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b2-23",
@@ -756,7 +1041,12 @@
       "topic": "",
       "tags": [
         "level-b2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "zweifelte",
+        "partizipII": "gezweifelt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-01",
@@ -769,7 +1059,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "sah ab",
+        "partizipII": "abgesehen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-02",
@@ -782,7 +1077,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "knüpfte an",
+        "partizipII": "angeknüpft",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-03",
@@ -795,7 +1095,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "appellierte",
+        "partizipII": "appelliert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-04",
@@ -808,7 +1113,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "basierte",
+        "partizipII": "basiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-05",
@@ -821,7 +1131,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "beharrte",
+        "partizipII": "beharrt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-06",
@@ -834,7 +1149,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "beschränkte sich",
+        "partizipII": "sich beschränkt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-07",
@@ -847,7 +1167,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "drängte",
+        "partizipII": "gedrängt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-08",
@@ -860,7 +1185,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "ging ein",
+        "partizipII": "eingegangen",
+        "auxiliary": "sein"
+      }
     },
     {
       "id": "level-c1-09",
@@ -873,7 +1203,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "folgerte",
+        "partizipII": "gefolgert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-10",
@@ -886,7 +1221,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "ging hervor",
+        "partizipII": "hervorgegangen",
+        "auxiliary": "sein"
+      }
     },
     {
       "id": "level-c1-11",
@@ -899,7 +1239,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "mangelte",
+        "partizipII": "gemangelt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-12",
@@ -912,7 +1257,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "neigte",
+        "partizipII": "geneigt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-13",
@@ -925,7 +1275,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "resultierte",
+        "partizipII": "resultiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-14",
@@ -938,7 +1293,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "richtete sich",
+        "partizipII": "sich gerichtet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-15",
@@ -951,7 +1311,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "stimmte überein",
+        "partizipII": "übereingestimmt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-16",
@@ -964,7 +1329,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "führte zurück",
+        "partizipII": "zurückgeführt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-17",
@@ -977,7 +1347,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "hing zusammen",
+        "partizipII": "zusammengehangen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-18",
@@ -990,7 +1365,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "wich ab",
+        "partizipII": "abgewichen",
+        "auxiliary": "sein"
+      }
     },
     {
       "id": "level-c1-19",
@@ -1003,7 +1383,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "wirkte sich aus",
+        "partizipII": "sich ausgewirkt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-20",
@@ -1016,7 +1401,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "deutete hin",
+        "partizipII": "hingedeutet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c1-21",
@@ -1029,7 +1419,12 @@
       "topic": "",
       "tags": [
         "level-c1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "entstand",
+        "partizipII": "entstanden",
+        "auxiliary": "sein"
+      }
     },
     {
       "id": "level-c2-01",
@@ -1043,7 +1438,12 @@
       "tags": [
         "level-c2"
       ],
-      "transitive": true
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "bejahte",
+        "partizipII": "bejaht",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c2-02",
@@ -1057,7 +1457,12 @@
       "tags": [
         "level-c2"
       ],
-      "transitive": true
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "verneinte",
+        "partizipII": "verneint",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c2-03",
@@ -1071,7 +1476,12 @@
       "tags": [
         "level-c2"
       ],
-      "transitive": true
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "nahm an",
+        "partizipII": "angenommen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "konjunktiv-01",
@@ -1085,7 +1495,12 @@
       "tags": [
         "konjunktiv"
       ],
-      "form": "Konj I: sage / Konj II: sagte"
+      "form": "Konj I: sage / Konj II: sagte",
+      "principalParts": {
+        "praeteritum": "sagte",
+        "partizipII": "gesagt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "konjunktiv-02",
@@ -1099,7 +1514,12 @@
       "tags": [
         "konjunktiv"
       ],
-      "form": "Konj I: wolle / Konj II: wollte"
+      "form": "Konj I: wolle / Konj II: wollte",
+      "principalParts": {
+        "praeteritum": "wollte",
+        "partizipII": "gewollt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "nominalisierung-01",
@@ -1113,7 +1533,12 @@
       "tags": [
         "nominalisierung"
       ],
-      "noun": "die Entscheidung"
+      "noun": "die Entscheidung",
+      "principalParts": {
+        "praeteritum": "entschied",
+        "partizipII": "entschieden",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "nominalisierung-02",
@@ -1127,7 +1552,12 @@
       "tags": [
         "nominalisierung"
       ],
-      "noun": "die Diskussion"
+      "noun": "die Diskussion",
+      "principalParts": {
+        "praeteritum": "diskutierte",
+        "partizipII": "diskutiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "nominalisierung-03",
@@ -1141,7 +1571,12 @@
       "tags": [
         "nominalisierung"
       ],
-      "noun": "die Prüfung"
+      "noun": "die Prüfung",
+      "principalParts": {
+        "praeteritum": "prüfte",
+        "partizipII": "geprüft",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "exam-01",
@@ -1154,7 +1589,12 @@
       "topic": "",
       "tags": [
         "exam"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "stellte dar",
+        "partizipII": "dargestellt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "exam-02",
@@ -1167,7 +1607,12 @@
       "topic": "",
       "tags": [
         "exam"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "bewertete",
+        "partizipII": "bewertet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "exam-03",
@@ -1180,7 +1625,12 @@
       "topic": "",
       "tags": [
         "exam"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "erörterte",
+        "partizipII": "erörtert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "med-01",
@@ -1193,7 +1643,12 @@
       "topic": "Medizin",
       "tags": [
         "med"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "behandelte",
+        "partizipII": "behandelt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "med-02",
@@ -1206,7 +1661,12 @@
       "topic": "Medizin",
       "tags": [
         "med"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "erkrankte",
+        "partizipII": "erkrankt",
+        "auxiliary": "sein"
+      }
     },
     {
       "id": "med-03",
@@ -1219,7 +1679,12 @@
       "topic": "Medizin",
       "tags": [
         "med"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "litt",
+        "partizipII": "gelitten",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "med-04",
@@ -1232,7 +1697,12 @@
       "topic": "Medizin",
       "tags": [
         "med"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "impfte",
+        "partizipII": "geimpft",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "med-05",
@@ -1245,7 +1715,12 @@
       "topic": "Medizin",
       "tags": [
         "med"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "operierte",
+        "partizipII": "operiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "med-06",
@@ -1258,7 +1733,12 @@
       "topic": "Medizin",
       "tags": [
         "med"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "untersuchte",
+        "partizipII": "untersucht",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "med-07",
@@ -1271,7 +1751,12 @@
       "topic": "Medizin",
       "tags": [
         "med"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "wirkte",
+        "partizipII": "gewirkt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "med-08",
@@ -1284,7 +1769,12 @@
       "topic": "Medizin",
       "tags": [
         "med"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "stimmte ab",
+        "partizipII": "abgestimmt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "med-09",
@@ -1297,7 +1787,12 @@
       "topic": "Medizin",
       "tags": [
         "med"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "versorgte",
+        "partizipII": "versorgt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "med-10",
@@ -1310,7 +1805,12 @@
       "topic": "Medizin",
       "tags": [
         "med"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "übertrug",
+        "partizipII": "übertragen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "it-01",
@@ -1323,7 +1823,12 @@
       "topic": "IT",
       "tags": [
         "it"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "klickte",
+        "partizipII": "geklickt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "it-02",
@@ -1336,7 +1841,12 @@
       "topic": "IT",
       "tags": [
         "it"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "griff zu",
+        "partizipII": "zugegriffen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "it-03",
@@ -1349,7 +1859,12 @@
       "topic": "IT",
       "tags": [
         "it"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "speicherte",
+        "partizipII": "gespeichert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "it-04",
@@ -1362,7 +1877,12 @@
       "topic": "IT",
       "tags": [
         "it"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "verlinkte",
+        "partizipII": "verlinkt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "it-05",
@@ -1375,7 +1895,12 @@
       "topic": "IT",
       "tags": [
         "it"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "programmierte",
+        "partizipII": "programmiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "it-06",
@@ -1388,7 +1913,12 @@
       "topic": "IT",
       "tags": [
         "it"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "loggte sich ein",
+        "partizipII": "sich eingeloggt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "it-07",
@@ -1401,7 +1931,12 @@
       "topic": "IT",
       "tags": [
         "it"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "sandte",
+        "partizipII": "gesandt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "it-08",
@@ -1414,7 +1949,12 @@
       "topic": "IT",
       "tags": [
         "it"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "integrierte",
+        "partizipII": "integriert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "it-09",
@@ -1427,7 +1967,12 @@
       "topic": "IT",
       "tags": [
         "it"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "konfigurierte",
+        "partizipII": "konfiguriert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "it-10",
@@ -1440,7 +1985,12 @@
       "topic": "IT",
       "tags": [
         "it"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "rief ab",
+        "partizipII": "abgerufen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "eng-01",
@@ -1453,7 +2003,12 @@
       "topic": "Ingenieur",
       "tags": [
         "eng"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "bestand",
+        "partizipII": "bestanden",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "eng-02",
@@ -1466,7 +2021,12 @@
       "topic": "Ingenieur",
       "tags": [
         "eng"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "versorgte",
+        "partizipII": "versorgt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "eng-03",
@@ -1479,7 +2039,12 @@
       "topic": "Ingenieur",
       "tags": [
         "eng"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "stellte um",
+        "partizipII": "umgestellt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "eng-04",
@@ -1492,7 +2057,12 @@
       "topic": "Ingenieur",
       "tags": [
         "eng"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "montierte",
+        "partizipII": "montiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "eng-05",
@@ -1505,7 +2075,12 @@
       "topic": "Ingenieur",
       "tags": [
         "eng"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "wandte an",
+        "partizipII": "angewandt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "eng-06",
@@ -1518,7 +2093,12 @@
       "topic": "Ingenieur",
       "tags": [
         "eng"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "wandelte um",
+        "partizipII": "umgewandelt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "eng-07",
@@ -1531,7 +2111,12 @@
       "topic": "Ingenieur",
       "tags": [
         "eng"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "konstruierte",
+        "partizipII": "konstruiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "eng-08",
@@ -1544,7 +2129,12 @@
       "topic": "Ingenieur",
       "tags": [
         "eng"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "koppelte",
+        "partizipII": "gekoppelt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "law-01",
@@ -1557,7 +2147,12 @@
       "topic": "Recht",
       "tags": [
         "law"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "investierte",
+        "partizipII": "investiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "law-02",
@@ -1570,7 +2165,12 @@
       "topic": "Recht",
       "tags": [
         "law"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "überwies",
+        "partizipII": "überwiesen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "law-03",
@@ -1583,7 +2183,12 @@
       "topic": "Recht",
       "tags": [
         "law"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "haftete",
+        "partizipII": "gehaftet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "law-04",
@@ -1596,7 +2201,12 @@
       "topic": "Recht",
       "tags": [
         "law"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "verklagte",
+        "partizipII": "verklagt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "law-05",
@@ -1609,7 +2219,12 @@
       "topic": "Recht",
       "tags": [
         "law"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "kündigte",
+        "partizipII": "gekündigt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "law-06",
@@ -1622,7 +2237,12 @@
       "topic": "Recht",
       "tags": [
         "law"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "mahnte",
+        "partizipII": "gemahnt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "law-07",
@@ -1635,7 +2255,12 @@
       "topic": "Recht",
       "tags": [
         "law"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "einigte sich",
+        "partizipII": "sich geeinigt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "law-08",
@@ -1648,7 +2273,12 @@
       "topic": "Recht",
       "tags": [
         "law"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "stieg aus",
+        "partizipII": "ausgestiegen",
+        "auxiliary": "sein"
+      }
     },
     {
       "id": "pol-01",
@@ -1661,7 +2291,12 @@
       "topic": "Politik",
       "tags": [
         "pol"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "koalierte",
+        "partizipII": "koaliert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "pol-02",
@@ -1674,7 +2309,12 @@
       "topic": "Politik",
       "tags": [
         "pol"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "rief auf",
+        "partizipII": "aufgerufen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "pol-03",
@@ -1687,7 +2327,12 @@
       "topic": "Politik",
       "tags": [
         "pol"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "engagierte sich",
+        "partizipII": "sich engagiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "pol-04",
@@ -1700,7 +2345,12 @@
       "topic": "Politik",
       "tags": [
         "pol"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "verhandelte",
+        "partizipII": "verhandelt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "pol-05",
@@ -1713,7 +2363,12 @@
       "topic": "Politik",
       "tags": [
         "pol"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "trat aus",
+        "partizipII": "ausgetreten",
+        "auxiliary": "sein"
+      }
     },
     {
       "id": "danger-01",
@@ -1727,7 +2382,12 @@
       "tags": [
         "danger"
       ],
-      "contrastVerb": "sich sorgen um"
+      "contrastVerb": "sich sorgen um",
+      "principalParts": {
+        "praeteritum": "sorgte",
+        "partizipII": "gesorgt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "danger-02",
@@ -1741,7 +2401,12 @@
       "tags": [
         "danger"
       ],
-      "contrastVerb": "bestehen auf"
+      "contrastVerb": "bestehen auf",
+      "principalParts": {
+        "praeteritum": "bestand",
+        "partizipII": "bestanden",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "danger-03",
@@ -1755,7 +2420,12 @@
       "tags": [
         "danger"
       ],
-      "contrastVerb": "schreiben über"
+      "contrastVerb": "schreiben über",
+      "principalParts": {
+        "praeteritum": "schrieb",
+        "partizipII": "geschrieben",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-17",
@@ -1768,7 +2438,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "wohnte",
+        "partizipII": "gewohnt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-18",
@@ -1781,7 +2456,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "kam",
+        "partizipII": "gekommen",
+        "auxiliary": "sein"
+      }
     },
     {
       "id": "level-a-19",
@@ -1794,7 +2474,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "fuhr",
+        "partizipII": "gefahren",
+        "auxiliary": "sein"
+      }
     },
     {
       "id": "level-a-20",
@@ -1807,7 +2492,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "sprach",
+        "partizipII": "gesprochen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-21",
@@ -1820,7 +2510,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "lernte",
+        "partizipII": "gelernt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-22",
@@ -1833,7 +2528,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "spielte",
+        "partizipII": "gespielt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-23",
@@ -1846,7 +2546,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "ging",
+        "partizipII": "gegangen",
+        "auxiliary": "sein"
+      }
     },
     {
       "id": "level-a-24",
@@ -1860,7 +2565,12 @@
       "tags": [
         "level-a"
       ],
-      "personCase": "Dativ"
+      "personCase": "Dativ",
+      "principalParts": {
+        "praeteritum": "gratulierte",
+        "partizipII": "gratuliert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-25",
@@ -1873,7 +2583,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "bedankte sich",
+        "partizipII": "sich bedankt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-26",
@@ -1886,7 +2601,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "traf sich",
+        "partizipII": "sich getroffen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-27",
@@ -1899,7 +2619,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "passte",
+        "partizipII": "gepasst",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-a-28",
@@ -1912,7 +2637,12 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "roch",
+        "partizipII": "gerochen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-20",
@@ -1925,7 +2655,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "hoffte",
+        "partizipII": "gehofft",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-21",
@@ -1938,7 +2673,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "sorgte sich",
+        "partizipII": "sich gesorgt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-22",
@@ -1951,7 +2691,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "wunderte sich",
+        "partizipII": "sich gewundert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-23",
@@ -1964,7 +2709,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "konzentrierte sich",
+        "partizipII": "sich konzentriert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-24",
@@ -1977,7 +2727,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "entschuldigte sich",
+        "partizipII": "sich entschuldigt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-25",
@@ -1990,7 +2745,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "meldete sich an",
+        "partizipII": "sich angemeldet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-26",
@@ -2003,7 +2763,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "hatte Angst",
+        "partizipII": "Angst gehabt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-27",
@@ -2016,7 +2781,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "protestierte",
+        "partizipII": "protestiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-28",
@@ -2029,7 +2799,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "verabschiedete sich",
+        "partizipII": "sich verabschiedet",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-29",
@@ -2042,7 +2817,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "bestand",
+        "partizipII": "bestanden",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-30",
@@ -2055,7 +2835,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "schützte sich",
+        "partizipII": "sich geschützt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-b1-31",
@@ -2068,7 +2853,12 @@
       "topic": "",
       "tags": [
         "level-b1"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "regte sich auf",
+        "partizipII": "sich aufgeregt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c2-04",
@@ -2081,7 +2871,12 @@
       "topic": "",
       "tags": [
         "level-c2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "fand sich ab",
+        "partizipII": "sich abgefunden",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c2-05",
@@ -2094,7 +2889,12 @@
       "topic": "",
       "tags": [
         "level-c2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "beharrte",
+        "partizipII": "beharrt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c2-06",
@@ -2107,7 +2907,12 @@
       "topic": "",
       "tags": [
         "level-c2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "berief sich",
+        "partizipII": "sich berufen",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c2-07",
@@ -2120,7 +2925,12 @@
       "topic": "",
       "tags": [
         "level-c2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "willigte ein",
+        "partizipII": "eingewilligt",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c2-08",
@@ -2133,7 +2943,12 @@
       "topic": "",
       "tags": [
         "level-c2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "plädierte",
+        "partizipII": "plädiert",
+        "auxiliary": "haben"
+      }
     },
     {
       "id": "level-c2-09",
@@ -2146,7 +2961,1462 @@
       "topic": "",
       "tags": [
         "level-c2"
-      ]
+      ],
+      "principalParts": {
+        "praeteritum": "verzichtete",
+        "partizipII": "verzichtet",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-a-29",
+      "verb": "arbeiten",
+      "preposition": "an",
+      "case": "Dativ",
+      "meaningAr": "يعمل على",
+      "exampleDe": "Wir arbeiten an einem neuen Projekt.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "arbeitete",
+        "partizipII": "gearbeitet",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-a-30",
+      "verb": "sich bedanken",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يشكر شخصًا",
+      "exampleDe": "Ich bedanke mich bei Ihnen für Ihre Hilfe.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "bedankte sich",
+        "partizipII": "sich bedankt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-a-31",
+      "verb": "sich entschuldigen",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يعتذر لشخص",
+      "exampleDe": "Er entschuldigt sich bei seiner Lehrerin für die Verspätung.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "entschuldigte sich",
+        "partizipII": "sich entschuldigt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-a-32",
+      "verb": "denken",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يرى رأيًا في / يفكر بشأن",
+      "exampleDe": "Was denkst du über den neuen Plan?",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "dachte",
+        "partizipII": "gedacht",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-a-33",
+      "verb": "wohnen",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يسكن لدى",
+      "exampleDe": "Sie wohnt noch bei ihren Eltern.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "wohnte",
+        "partizipII": "gewohnt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-a-34",
+      "verb": "sich anmelden",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يسجّل في",
+      "exampleDe": "Ich melde mich für den Deutschkurs an.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "meldete sich an",
+        "partizipII": "sich angemeldet",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b1-32",
+      "verb": "sich bewerben",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يتقدم بطلب لدى جهة",
+      "exampleDe": "Ich bewerbe mich bei einer Firma in Stuttgart.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "bewarb sich",
+        "partizipII": "sich beworben",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b1-33",
+      "verb": "sich melden",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يتواصل مع / يُبلغ لدى",
+      "exampleDe": "Bitte melden Sie sich bei der Rezeption.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "meldete sich",
+        "partizipII": "sich gemeldet",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b1-34",
+      "verb": "sich beschweren",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يشتكي لدى",
+      "exampleDe": "Ich beschwere mich bei der Firma über die falsche Rechnung.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "beschwerte sich",
+        "partizipII": "sich beschwert",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b1-35",
+      "verb": "sich streiten",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتشاجر مع",
+      "exampleDe": "Er streitet oft mit seinem Bruder.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "stritt sich",
+        "partizipII": "sich gestritten",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b1-36",
+      "verb": "sich trennen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "ينفصل عن",
+      "exampleDe": "Sie hat sich von ihrem Freund getrennt.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "trennte sich",
+        "partizipII": "sich getrennt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b1-37",
+      "verb": "sich verabreden",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتفق على لقاء مع",
+      "exampleDe": "Ich verabrede mich am Freitag mit Freunden.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "verabredete sich",
+        "partizipII": "sich verabredet",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b1-38",
+      "verb": "sich auskennen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يعرف جيدًا / متمكن من",
+      "exampleDe": "Er kennt sich gut mit Computern aus.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "kannte sich aus",
+        "partizipII": "sich ausgekannt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b1-39",
+      "verb": "sich beschäftigen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتناول / ينشغل بـ",
+      "exampleDe": "Der Kurs beschäftigt sich mit deutscher Geschichte.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "beschäftigte sich",
+        "partizipII": "sich beschäftigt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-24",
+      "verb": "sich auseinandersetzen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتناول نقديًا / يتعامل مع",
+      "exampleDe": "Im Kurs setzen wir uns mit dem Thema Klimawandel auseinander.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "setzte sich auseinander",
+        "partizipII": "sich auseinandergesetzt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-25",
+      "verb": "sich entscheiden",
+      "preposition": "gegen",
+      "case": "Akkusativ",
+      "meaningAr": "يقرر ضد",
+      "exampleDe": "Er entscheidet sich gegen das erste Angebot.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "entschied sich",
+        "partizipII": "sich entschieden",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-26",
+      "verb": "sich entschließen",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يعزم على / يقرر",
+      "exampleDe": "Sie entschließt sich zu einem Studium in Deutschland.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "entschloss sich",
+        "partizipII": "sich entschlossen",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-27",
+      "verb": "sich halten",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يلتزم بـ",
+      "exampleDe": "Bitte halten Sie sich an die Regeln.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "hielt sich",
+        "partizipII": "sich gehalten",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-28",
+      "verb": "sich wenden",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يتوجه إلى",
+      "exampleDe": "Wenden Sie sich bitte an die Personalabteilung.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "wandte sich",
+        "partizipII": "sich gewandt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-29",
+      "verb": "abraten",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "ينصح بعدم",
+      "exampleDe": "Ich rate dir von diesem Vertrag ab.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "personCase": "Dativ",
+      "principalParts": {
+        "praeteritum": "riet ab",
+        "partizipII": "abgeraten",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-30",
+      "verb": "ausgehen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "ينطلق من / يفترض",
+      "exampleDe": "Wir gehen von einem leichten Wachstum aus.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "ging aus",
+        "partizipII": "ausgegangen",
+        "auxiliary": "sein"
+      }
+    },
+    {
+      "id": "level-b2-31",
+      "verb": "berichten",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يُعدّ تقريرًا عن",
+      "exampleDe": "Die Zeitung berichtet über den Unfall.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "berichtete",
+        "partizipII": "berichtet",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-32",
+      "verb": "eintreten",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يدافع عن / يؤيد",
+      "exampleDe": "Sie tritt für mehr Klimaschutz ein.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "trat ein",
+        "partizipII": "eingetreten",
+        "auxiliary": "sein"
+      }
+    },
+    {
+      "id": "level-b2-33",
+      "verb": "führen",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يؤدي إلى",
+      "exampleDe": "Der Fehler führte zu einer langen Verzögerung.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "führte",
+        "partizipII": "geführt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-34",
+      "verb": "gelten",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يسري على",
+      "exampleDe": "Die Regel gilt für alle Teilnehmer.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "galt",
+        "partizipII": "gegolten",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-35",
+      "verb": "handeln",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يدور حول / يتناول",
+      "exampleDe": "Der Text handelt von der Digitalisierung.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "handelte",
+        "partizipII": "gehandelt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-36",
+      "verb": "profitieren",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يستفيد من",
+      "exampleDe": "Die Firma profitiert von der staatlichen Förderung.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "profitierte",
+        "partizipII": "profitiert",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-37",
+      "verb": "reagieren",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يردّ / يتفاعل مع",
+      "exampleDe": "Er reagiert schnell auf die Kritik.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "reagierte",
+        "partizipII": "reagiert",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-b2-38",
+      "verb": "umgehen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتعامل مع",
+      "exampleDe": "Sie kann gut mit Stress umgehen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "ging um",
+        "partizipII": "umgegangen",
+        "auxiliary": "sein"
+      }
+    },
+    {
+      "id": "level-b2-39",
+      "verb": "unterscheiden",
+      "preposition": "zwischen",
+      "case": "Dativ",
+      "meaningAr": "يميّز بين",
+      "exampleDe": "Man muss zwischen Ursache und Wirkung unterscheiden.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "unterschied",
+        "partizipII": "unterschieden",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c1-22",
+      "verb": "ableiten",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "يستنتج من",
+      "exampleDe": "Aus den Daten lässt sich ein klarer Trend ableiten.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "leitete ab",
+        "partizipII": "abgeleitet",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c1-23",
+      "verb": "abzielen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يستهدف",
+      "exampleDe": "Die Maßnahme zielt auf eine Senkung der Kosten ab.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "zielte ab",
+        "partizipII": "abgezielt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c1-24",
+      "verb": "anspielen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يلمّح إلى",
+      "exampleDe": "Der Autor spielt auf ein bekanntes Zitat an.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "spielte an",
+        "partizipII": "angespielt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c1-25",
+      "verb": "beruhen",
+      "preposition": "auf",
+      "case": "Dativ",
+      "meaningAr": "يقوم على / يستند إلى",
+      "exampleDe": "Der Erfolg beruht auf guter Vorbereitung.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "beruhte",
+        "partizipII": "beruht",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c1-26",
+      "verb": "bestehen",
+      "preposition": "in",
+      "case": "Dativ",
+      "meaningAr": "يكمن في",
+      "exampleDe": "Das Problem besteht in der ungleichen Verteilung.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "bestand",
+        "partizipII": "bestanden",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c1-27",
+      "verb": "einhergehen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يترافق مع",
+      "exampleDe": "Wachstum geht oft mit neuen Risiken einher.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "ging einher",
+        "partizipII": "einhergegangen",
+        "auxiliary": "sein"
+      }
+    },
+    {
+      "id": "level-c1-28",
+      "verb": "sich ergeben",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "ينتج عن",
+      "exampleDe": "Aus der Studie ergibt sich ein klares Bild.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "ergab sich",
+        "partizipII": "sich ergeben",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c1-29",
+      "verb": "konfrontieren",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يواجه بـ",
+      "exampleDe": "Der Bericht konfrontiert uns mit unbequemen Fakten.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "konfrontierte",
+        "partizipII": "konfrontiert",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c1-30",
+      "verb": "korrelieren",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يرتبط إحصائيًا بـ",
+      "exampleDe": "Das Einkommen korreliert mit dem Bildungsstand.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "korrelierte",
+        "partizipII": "korreliert",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c1-31",
+      "verb": "münden",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "ينتهي إلى",
+      "exampleDe": "Die Diskussion mündete in einen Kompromiss.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "mündete",
+        "partizipII": "gemündet",
+        "auxiliary": "sein"
+      }
+    },
+    {
+      "id": "level-c1-32",
+      "verb": "reduzieren",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يختزل إلى",
+      "exampleDe": "Man darf das Problem nicht auf einen Faktor reduzieren.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "reduzierte",
+        "partizipII": "reduziert",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c1-33",
+      "verb": "schließen",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "يستنتج من",
+      "exampleDe": "Aus seinem Schweigen schloss sie auf Zustimmung.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "schloss",
+        "partizipII": "geschlossen",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c1-34",
+      "verb": "sich stützen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يستند إلى",
+      "exampleDe": "Die Argumentation stützt sich auf aktuelle Daten.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "stützte sich",
+        "partizipII": "sich gestützt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c1-35",
+      "verb": "verweisen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يحيل إلى / يشير إلى",
+      "exampleDe": "Der Text verweist auf frühere Studien.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "verwies",
+        "partizipII": "verwiesen",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c2-10",
+      "verb": "sich abgrenzen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "ينأى بنفسه عن / يتمايز عن",
+      "exampleDe": "Der Autor grenzt sich von früheren Positionen ab.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "grenzte sich ab",
+        "partizipII": "sich abgegrenzt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c2-11",
+      "verb": "sich auslassen",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يتحدث مطولًا عن",
+      "exampleDe": "Er ließ sich ausführlich über die Reform aus.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "ließ sich aus",
+        "partizipII": "sich ausgelassen",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c2-12",
+      "verb": "sich besinnen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يعود بذاكرته إلى / يستحضر",
+      "exampleDe": "Sie besann sich auf ihre Stärken.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "besann sich",
+        "partizipII": "sich besonnen",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c2-13",
+      "verb": "einstehen",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يتحمل مسؤولية / يدافع عن",
+      "exampleDe": "Er steht für seine Entscheidungen ein.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "stand ein",
+        "partizipII": "eingestanden",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c2-14",
+      "verb": "gipfeln",
+      "preposition": "in",
+      "case": "Dativ",
+      "meaningAr": "يبلغ ذروته في",
+      "exampleDe": "Die Krise gipfelte in einem Rücktritt.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "gipfelte",
+        "partizipII": "gegipfelt",
+        "auxiliary": "sein"
+      }
+    },
+    {
+      "id": "level-c2-15",
+      "verb": "pochen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يصرّ على حقّه في",
+      "exampleDe": "Er pocht auf sein Recht.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "pochte",
+        "partizipII": "gepocht",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c2-16",
+      "verb": "rekurrieren",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يرجع إلى مرجع",
+      "exampleDe": "Der Autor rekurriert auf klassische Theorien.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "rekurrierte",
+        "partizipII": "rekurriert",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "level-c2-17",
+      "verb": "sich verwahren",
+      "preposition": "gegen",
+      "case": "Akkusativ",
+      "meaningAr": "يحتج رسميًا على",
+      "exampleDe": "Die Firma verwahrt sich gegen die Vorwürfe.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "verwahrte sich",
+        "partizipII": "sich verwahrt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "konjunktiv-03",
+      "verb": "sein",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "يكون",
+      "exampleDe": "Er sagte, er sei bereit.",
+      "level": "Konjunktiv",
+      "topic": "",
+      "tags": [
+        "konjunktiv"
+      ],
+      "form": "Konj I: sei / Konj II: wäre",
+      "principalParts": {
+        "praeteritum": "war",
+        "partizipII": "gewesen",
+        "auxiliary": "sein"
+      }
+    },
+    {
+      "id": "konjunktiv-04",
+      "verb": "haben",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "لديه / يملك",
+      "exampleDe": "Sie sagte, sie habe keine Zeit.",
+      "level": "Konjunktiv",
+      "topic": "",
+      "tags": [
+        "konjunktiv"
+      ],
+      "form": "Konj I: habe / Konj II: hätte",
+      "principalParts": {
+        "praeteritum": "hatte",
+        "partizipII": "gehabt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "konjunktiv-05",
+      "verb": "können",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "يستطيع",
+      "exampleDe": "Er meinte, er könne morgen kommen.",
+      "level": "Konjunktiv",
+      "topic": "",
+      "tags": [
+        "konjunktiv"
+      ],
+      "form": "Konj I: könne / Konj II: könnte",
+      "principalParts": {
+        "praeteritum": "konnte",
+        "partizipII": "gekonnt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "nominalisierung-04",
+      "verb": "entwickeln",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "التطوير",
+      "exampleDe": "Die Entwicklung der App dauert drei Monate.",
+      "level": "Nominalisierung",
+      "topic": "",
+      "tags": [
+        "nominalisierung"
+      ],
+      "noun": "die Entwicklung",
+      "principalParts": {
+        "praeteritum": "entwickelte",
+        "partizipII": "entwickelt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "nominalisierung-05",
+      "verb": "anwenden",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "التطبيق",
+      "exampleDe": "Die Anwendung der Regel ist einfach.",
+      "level": "Nominalisierung",
+      "topic": "",
+      "tags": [
+        "nominalisierung"
+      ],
+      "noun": "die Anwendung",
+      "principalParts": {
+        "praeteritum": "wandte an",
+        "partizipII": "angewandt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "nominalisierung-06",
+      "verb": "verbessern",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "التحسين",
+      "exampleDe": "Die Verbesserung der Qualität ist unser Ziel.",
+      "level": "Nominalisierung",
+      "topic": "",
+      "tags": [
+        "nominalisierung"
+      ],
+      "noun": "die Verbesserung",
+      "principalParts": {
+        "praeteritum": "verbesserte",
+        "partizipII": "verbessert",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "nominalisierung-07",
+      "verb": "vergleichen",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "المقارنة",
+      "exampleDe": "Der Vergleich zeigt deutliche Unterschiede.",
+      "level": "Nominalisierung",
+      "topic": "",
+      "tags": [
+        "nominalisierung"
+      ],
+      "noun": "der Vergleich",
+      "principalParts": {
+        "praeteritum": "verglich",
+        "partizipII": "verglichen",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "exam-04",
+      "verb": "zusammenfassen",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "يلخّص",
+      "exampleDe": "Fassen Sie den Text in eigenen Worten zusammen.",
+      "level": "Prüfung",
+      "topic": "",
+      "tags": [
+        "exam"
+      ],
+      "principalParts": {
+        "praeteritum": "fasste zusammen",
+        "partizipII": "zusammengefasst",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "exam-05",
+      "verb": "vergleichen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يقارن بـ",
+      "exampleDe": "Vergleichen Sie die Grafik mit den Zahlen aus dem Text.",
+      "level": "Prüfung",
+      "topic": "",
+      "tags": [
+        "exam"
+      ],
+      "principalParts": {
+        "praeteritum": "verglich",
+        "partizipII": "verglichen",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "exam-06",
+      "verb": "begründen",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "يعلّل / يبرّر",
+      "exampleDe": "Begründen Sie Ihre Meinung mit Beispielen.",
+      "level": "Prüfung",
+      "topic": "",
+      "tags": [
+        "exam"
+      ],
+      "principalParts": {
+        "praeteritum": "begründete",
+        "partizipII": "begründet",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "exam-07",
+      "verb": "Stellung nehmen",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "يتخذ موقفًا",
+      "exampleDe": "Nehmen Sie zu der Aussage Stellung.",
+      "level": "Prüfung",
+      "topic": "",
+      "tags": [
+        "exam"
+      ],
+      "principalParts": {
+        "praeteritum": "nahm Stellung",
+        "partizipII": "Stellung genommen",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "med-11",
+      "verb": "sich anstecken",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يُصاب بعدوى",
+      "exampleDe": "Er hat sich mit einer Grippe angesteckt.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ],
+      "principalParts": {
+        "praeteritum": "steckte sich an",
+        "partizipII": "sich angesteckt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "med-12",
+      "verb": "klagen",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يشتكي من أعراض",
+      "exampleDe": "Die Patientin klagt über starke Schmerzen.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ],
+      "principalParts": {
+        "praeteritum": "klagte",
+        "partizipII": "geklagt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "med-13",
+      "verb": "schützen",
+      "preposition": "vor",
+      "case": "Dativ",
+      "meaningAr": "يحمي من",
+      "exampleDe": "Die Impfung schützt vor schweren Verläufen.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ],
+      "principalParts": {
+        "praeteritum": "schützte",
+        "partizipII": "geschützt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "it-11",
+      "verb": "sich verbinden",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتصل بـ",
+      "exampleDe": "Der Laptop verbindet sich mit dem WLAN.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "principalParts": {
+        "praeteritum": "verband sich",
+        "partizipII": "sich verbunden",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "it-12",
+      "verb": "herunterladen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "ينزّل من",
+      "exampleDe": "Laden Sie die Datei von der Website herunter.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "principalParts": {
+        "praeteritum": "lud herunter",
+        "partizipII": "heruntergeladen",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "it-13",
+      "verb": "hochladen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يرفع إلى",
+      "exampleDe": "Sie lädt das Dokument auf die Plattform hoch.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "principalParts": {
+        "praeteritum": "lud hoch",
+        "partizipII": "hochgeladen",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "eng-09",
+      "verb": "sich zusammensetzen",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "يتكوّن من",
+      "exampleDe": "Die Anlage setzt sich aus mehreren Modulen zusammen.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "principalParts": {
+        "praeteritum": "setzte sich zusammen",
+        "partizipII": "sich zusammengesetzt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "eng-10",
+      "verb": "einwirken",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يؤثر فيزيائيًا على",
+      "exampleDe": "Große Kräfte wirken auf das Bauteil ein.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "principalParts": {
+        "praeteritum": "wirkte ein",
+        "partizipII": "eingewirkt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "eng-11",
+      "verb": "auslegen",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "مصمَّم لـ",
+      "exampleDe": "Die Maschine ist für hohe Temperaturen ausgelegt.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "principalParts": {
+        "praeteritum": "legte aus",
+        "partizipII": "ausgelegt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "law-09",
+      "verb": "Anspruch haben",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "له حق في",
+      "exampleDe": "Sie haben Anspruch auf 30 Tage Urlaub.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ],
+      "principalParts": {
+        "praeteritum": "hatte Anspruch",
+        "partizipII": "Anspruch gehabt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "law-10",
+      "verb": "klagen",
+      "preposition": "gegen",
+      "case": "Akkusativ",
+      "meaningAr": "يرفع دعوى ضد",
+      "exampleDe": "Er klagt gegen den Bescheid der Behörde.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ],
+      "principalParts": {
+        "praeteritum": "klagte",
+        "partizipII": "geklagt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "law-11",
+      "verb": "sich verpflichten",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يلتزم بـ",
+      "exampleDe": "Die Firma verpflichtet sich zu einer Zahlung.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ],
+      "principalParts": {
+        "praeteritum": "verpflichtete sich",
+        "partizipII": "sich verpflichtet",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "pol-06",
+      "verb": "stimmen",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يصوّت لصالح",
+      "exampleDe": "Die Mehrheit stimmt für den Antrag.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ],
+      "principalParts": {
+        "praeteritum": "stimmte",
+        "partizipII": "gestimmt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "pol-07",
+      "verb": "stimmen",
+      "preposition": "gegen",
+      "case": "Akkusativ",
+      "meaningAr": "يصوّت ضد",
+      "exampleDe": "Die Opposition stimmt gegen das Gesetz.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ],
+      "principalParts": {
+        "praeteritum": "stimmte",
+        "partizipII": "gestimmt",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "pol-08",
+      "verb": "sich aussprechen",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يؤيد علنًا",
+      "exampleDe": "Die Ministerin spricht sich für die Reform aus.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ],
+      "principalParts": {
+        "praeteritum": "sprach sich aus",
+        "partizipII": "sich ausgesprochen",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "danger-04",
+      "verb": "sich freuen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يتشوّق لشيء قادم — أما sich freuen über: يسعد بشيء حدث",
+      "exampleDe": "Ich freue mich auf den Urlaub und über das Geschenk.",
+      "level": "",
+      "topic": "Achtung",
+      "tags": [
+        "danger"
+      ],
+      "contrastVerb": "sich freuen über",
+      "principalParts": {
+        "praeteritum": "freute sich",
+        "partizipII": "sich gefreut",
+        "auxiliary": "haben"
+      }
+    },
+    {
+      "id": "danger-05",
+      "verb": "sich bewerben",
+      "preposition": "um",
+      "case": "Akkusativ",
+      "meaningAr": "يتقدم لشغل وظيفة — أما sich bewerben bei: يتقدم لدى جهة",
+      "exampleDe": "Ich bewerbe mich bei der Firma um eine Stelle.",
+      "level": "",
+      "topic": "Achtung",
+      "tags": [
+        "danger"
+      ],
+      "contrastVerb": "sich bewerben bei",
+      "principalParts": {
+        "praeteritum": "bewarb sich",
+        "partizipII": "sich beworben",
+        "auxiliary": "haben"
+      }
     }
   ]
 }

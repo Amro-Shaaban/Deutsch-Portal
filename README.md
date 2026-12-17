@@ -24,10 +24,12 @@ the first visit, including your favourites.
   Screen”**, then **Add**.
 - **Desktop (Chrome/Edge):** click the install icon in the address bar.
 
-Favourites (⭐), SRS learning progress and the dark-mode choice are stored only
-on your device (`localStorage`) — no account, no tracking. Favourites and
-learning progress can be exported and imported together as one JSON file from
-the favourites or learn page.
+Favourites (⭐), SRS learning progress, simple learning statistics (daily
+counts only) and the dark-mode choice are stored only on your device
+(`localStorage`) — no account, no tracking. Favourites, learning progress and
+statistics can be exported and imported together as one JSON file from the
+favourites or learn page, and favourites or all entries can be exported as an
+Anki TSV file.
 
 ## Features
 
@@ -37,9 +39,16 @@ the favourites or learn page.
 - **Dark mode** persisted in `localStorage`, working on every page
 - **Installable PWA**: offline-capable via service worker, app icons, install prompt
 - **Favourites** (⭐ per verb) stored locally, with their own searchable page
+- **Principal parts (Stammformen)** for every entry — Präteritum, Partizip II
+  and auxiliary — on level pages, in search suggestions, favourites and cards
 - **SRS flashcards** (`/learn`): simplified SM-2 spaced repetition over your
-  favourites or all 164 entries, due-today counter, recall grading
+  favourites or all 244 entries, due-today counter, recall grading
   (again/hard/good/easy), progress export/import — fully offline
+- **Learning statistics** (`/learn`): reviews in the last 7 days, quiz
+  accuracy, active days and day streak, from local daily counts only
+- **Anki export**: favourites or all entries as an importable TSV file
+  (front = verb + preposition + case, back = Arabic meaning, principal
+  parts, example, level tag)
 - **Short quizzes** (`/quiz`): 10 generated questions on preposition, case or
   Arabic meaning, filterable by level, instant correction with the example
   sentence, score + mistake review (mistakes can be saved to favourites)
@@ -52,7 +61,7 @@ the favourites or learn page.
 - Node.js (ES modules), Express 5, EJS templates with shared partials
 - Vanilla JavaScript and CSS on the front end (no framework)
 - No external CDNs: system fonts and local inline SVG icons (DSGVO-friendly)
-- Content as structured data in `data/verbs.json` (164 entries), pages and search generated from it
+- Content as structured data in `data/verbs.json` (244 entries), pages and search generated from it
 - SEO per page (unique titles, Open Graph, canonical, sitemap, robots) and GitHub Actions CI
 
 ## Run locally
@@ -81,7 +90,8 @@ docs/               Generated GitHub Pages site (npm run build)
 ## Roadmap
 
 - Own domain (decision pending)
-- Expand content further (C2 and specialist topics) with linguistic review
+- Expand content further with linguistic review (244 entries after the
+  2026-12-17 content-deepening round: B2/C1 first, principal parts for all)
 - User accounts with sync only if real users ask for it
 - Store app via Capacitor only after the PWA proves itself with real users
 

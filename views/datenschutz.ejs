@@ -30,17 +30,22 @@
                     <h2>Lokale Speicherung</h2>
                     <p>
                         Die gewählte Darstellung (hell/dunkel, Schlüssel „theme“), Ihre
-                        Favoriten (Schlüssel „dp-favorites“) und Ihr Lernfortschritt aus
+                        Favoriten (Schlüssel „dp-favorites“), Ihr Lernfortschritt aus
                         den SRS-Karten (Schlüssel „dp-srs“: Wiederholungsintervalle und
-                        Fälligkeiten) werden ausschließlich
+                        Fälligkeiten) und eine einfache Lernstatistik
+                        (Schlüssel „dp-activity“: nur Tageszählungen von Wiederholungen
+                        sowie richtigen und gesamten Quiz-Antworten, nicht die Antworten
+                        selbst) werden ausschließlich
                         lokal in Ihrem Browser gespeichert (localStorage) und nicht an
                         einen Server übertragen. Als installierte App (PWA) speichert
                         ein Service Worker die Seiten und Dateien der Website lokal im
                         Browser-Cache, damit sie auch offline funktionieren. Sie können
-                        diese Einträge jederzeit in den Browser-Einstellungen löschen. Quiz-Antworten
-                        werden nicht gespeichert. Favoriten und Lernfortschritt können Sie auf
+                        diese Einträge jederzeit in den Browser-Einstellungen löschen.
+                        Favoriten, Lernfortschritt und Lernstatistik können Sie auf
                         den Seiten „Favoriten“ und „Lernen“ als JSON-Datei exportieren und
-                        wieder importieren; diese Datei bleibt in Ihrer Hand.
+                        wieder importieren; außerdem können Sie dort Ihre Favoriten oder
+                        alle Einträge als Anki-Datei (TSV) exportieren. Diese Dateien
+                        bleiben in Ihrer Hand.
                     </p>
                     <h2>Hosting (GitHub Pages)</h2>
                     <p>

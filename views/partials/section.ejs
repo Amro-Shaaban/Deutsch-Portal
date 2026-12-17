@@ -24,23 +24,23 @@
                 <tr data-entry-id="<%= e.id %>" data-speak="<%= [e.verb, e.preposition, e.case].filter(Boolean).join(' ') %>">
                     <td></td>
                     <% if (page.kind === 'contrast') { %>
-                    <td class="verb"><%= e.verb %> <%= e.preposition %></td>
+                    <td class="verb"><%= e.verb %> <%= e.preposition %><% if (e.principalParts) { %><span class="principal-parts"><%= e.principalParts.praeteritum %> · <%= e.principalParts.auxiliary === 'sein' ? 'ist' : 'hat' %> <%= e.principalParts.partizipII %></span><% } %></td>
                     <td style="text-align:center;color:#ef4444;font-weight:bold;">⚡</td>
                     <td class="verb"><%= e.contrastVerb %></td>
                     <% } else if (page.kind === 'form') { %>
-                    <td class="verb"><%= e.verb %></td>
+                    <td class="verb"><%= e.verb %><% if (e.principalParts) { %><span class="principal-parts"><%= e.principalParts.praeteritum %> · <%= e.principalParts.auxiliary === 'sein' ? 'ist' : 'hat' %> <%= e.principalParts.partizipII %></span><% } %></td>
                     <td><%= e.form %></td>
                     <td class="meaning" lang="ar"><%= e.meaningAr %><% if (e.exampleDe) { %> <span class="example" lang="de"><%= e.exampleDe %></span><% } %></td>
                     <% } else if (page.kind === 'noun') { %>
-                    <td class="verb"><%= e.verb %></td>
+                    <td class="verb"><%= e.verb %><% if (e.principalParts) { %><span class="principal-parts"><%= e.principalParts.praeteritum %> · <%= e.principalParts.auxiliary === 'sein' ? 'ist' : 'hat' %> <%= e.principalParts.partizipII %></span><% } %></td>
                     <td><%= e.noun %></td>
                     <td class="meaning" lang="ar"><%= e.meaningAr %></td>
                     <% } else if (page.kind === 'exam') { %>
-                    <td class="verb"><%= e.verb %></td>
+                    <td class="verb"><%= e.verb %><% if (e.principalParts) { %><span class="principal-parts"><%= e.principalParts.praeteritum %> · <%= e.principalParts.auxiliary === 'sein' ? 'ist' : 'hat' %> <%= e.principalParts.partizipII %></span><% } %></td>
                     <td lang="ar"><%= e.meaningAr %></td>
                     <td class="meaning"><span class="example" lang="de"><%= e.exampleDe %></span></td>
                     <% } else { %>
-                    <td class="verb"><%= e.verb %></td>
+                    <td class="verb"><%= e.verb %><% if (e.principalParts) { %><span class="principal-parts"><%= e.principalParts.praeteritum %> · <%= e.principalParts.auxiliary === 'sein' ? 'ist' : 'hat' %> <%= e.principalParts.partizipII %></span><% } %></td>
                     <td class="prep"><%= e.preposition || 'ohne Präposition' %> <span class="badge <%= e.case === 'Dativ' ? 'dat' : e.case === 'Genitiv' ? 'gen' : 'akk' %>" aria-label="Kasus: <%= e.case %>"><%= e.case %></span><% if (e.personCase) { %> <span class="person-case">Person: <%= e.personCase %></span><% } %></td>
                     <td class="meaning" lang="ar"><%= e.meaningAr %><% if (e.exampleDe) { %> <span class="example" lang="de"><%= e.exampleDe %></span><% } %></td>
                     <% } %>

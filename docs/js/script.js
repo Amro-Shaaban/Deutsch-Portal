@@ -172,6 +172,13 @@ function normalizeText(text) {
     .trim();
 }
 
+// "ging · ist gegangen" from an entry's principalParts (Stammformen).
+function formatPrincipalParts(entry) {
+  const pp = entry && entry.principalParts;
+  if (!pp) return "";
+  return `${pp.praeteritum} · ${pp.auxiliary === "sein" ? "ist" : "hat"} ${pp.partizipII}`;
+}
+
 function searchEntries(data, rawQuery, limit = 8) {
   const query = normalizeText(rawQuery);
   if (!query) return [];
@@ -182,12 +189,15 @@ function searchEntries(data, rawQuery, limit = 8) {
     const prep = normalizeText(item.preposition);
     const caseName = normalizeText(item.case);
     const meta = normalizeText(`${item.level || ""} ${item.topic || ""}`);
+    const principal = normalizeText(formatPrincipalParts(item));
     const example = normalizeText(item.example);
     let score = -1;
     if (verb === query) score = 100;
     else if (verb.startsWith(query)) score = 90;
     else if (verb.split(/\s+/).some((w) => w.startsWith(query))) score = 80;
     else if (verb.includes(query)) score = 70;
+    else if (principal && principal.split(/[^a-z0-9]+/).some((w) => w === query)) score = 65;
+    else if (principal && principal.includes(query)) score = 62;
     else if (prep && prep === query) score = 60;
     else if (caseName && (caseName === query || caseName[0] === query)) score = 55;
     else if (meaning.startsWith(query)) score = 50;
@@ -298,6 +308,13 @@ function initSearch() {
       verbSpan.appendChild(highlighted(entry.verb, raw));
       const detail = [entry.preposition, entry.case].filter(Boolean).join(" + ");
       if (detail) verbSpan.append(` ${detail}`);
+      const principal = formatPrincipalParts(entry);
+      if (principal) {
+        const principalSpan = document.createElement("span");
+        principalSpan.className = "suggestion-principal";
+        principalSpan.textContent = principal;
+        verbSpan.appendChild(principalSpan);
+      }
       const meaningSpan = document.createElement("span");
       meaningSpan.className = "suggestion-meaning";
       meaningSpan.lang = "ar";
@@ -469,7 +486,8 @@ function initFavoritesPage() {
         !query ||
         normalizeText(e.verb).includes(query) ||
         normalizeText(e.meaning).includes(query) ||
-        normalizeText(e.preposition).includes(query),
+        normalizeText(e.preposition).includes(query) ||
+        normalizeText(formatPrincipalParts(e)).includes(query),
     );
     list.replaceChildren();
     if (empty) empty.hidden = all.length > 0;
@@ -482,6 +500,9 @@ function initFavoritesPage() {
       const meta = document.createElement("p");
       meta.className = "fav-meta";
       meta.textContent = [entry.level, entry.topic, entry.case].filter(Boolean).join(" · ");
+      const principal = document.createElement("p");
+      principal.className = "principal-parts";
+      principal.textContent = formatPrincipalParts(entry);
       const meaning = document.createElement("p");
       meaning.lang = "ar";
       meaning.textContent = entry.meaning;
@@ -506,7 +527,7 @@ function initFavoritesPage() {
       open.href = targetUrl(entry);
       open.textContent = "Ansehen · عرض";
       actions.append(speak, favButton(entry.id, entry.verb), open);
-      card.append(title, meta, meaning, example, actions);
+      card.append(title, meta, principal, meaning, example, actions);
       list.appendChild(card);
     }
   };

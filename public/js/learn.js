@@ -1,4 +1,5 @@
-// DeutschPortal Phase 2: local spaced repetition (SRS) + short quizzes.
+// DeutschPortal: local spaced repetition (SRS), short quizzes, Anki export
+// and simple learning statistics (Phase 2 + content deepening).
 // Everything runs on SEARCH_DATA (generated from data/verbs.json) and
 // localStorage — no account, no network, works offline in the PWA.
 // Loaded only on /learn, /quiz and /favorites (export/import of progress).
@@ -85,6 +86,155 @@ function mergeProgress(current, imported) {
     if (!merged[id] || (card.last || 0) >= (merged[id].last || 0)) merged[id] = card;
   }
   return merged;
+}
+
+// === Learning activity (local counts only) ===============================
+// dp-activity stores per-day COUNTS {reviews, quiz, correct} — never quiz
+// answers or card contents. It powers the weekly progress, quiz accuracy
+// and day streak on the learn page and is included in the JSON export.
+const ACTIVITY_KEY = "dp-activity";
+
+function activityDayKey(now) {
+  const d = new Date(now);
+  const pad = (n) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+function dayKeyToTime(key) {
+  const [y, m, d] = key.split("-").map(Number);
+  return new Date(y, m - 1, d, 12).getTime(); // noon: DST-safe day steps
+}
+function sanitizeActivity(raw) {
+  const days = {};
+  const src = raw && typeof raw === "object" && raw.days && typeof raw.days === "object"
+    ? raw.days : {};
+  for (const [key, value] of Object.entries(src)) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(key) || !value || typeof value !== "object") continue;
+    const count = (v) => Math.max(0, Math.trunc(Number.isFinite(v) ? v : 0));
+    days[key] = {
+      reviews: count(value.reviews), quiz: count(value.quiz),
+      correct: Math.min(count(value.correct), count(value.quiz)),
+    };
+  }
+  return { days };
+}
+function loadActivity() {
+  try {
+    return sanitizeActivity(JSON.parse(localStorage.getItem(ACTIVITY_KEY) || "{}"));
+  } catch {
+    return { days: {} };
+  }
+}
+function saveActivity(activity) {
+  try {
+    const clean = sanitizeActivity(activity);
+    const keys = Object.keys(clean.days).sort();
+    for (const key of keys.slice(0, Math.max(0, keys.length - 400))) delete clean.days[key];
+    localStorage.setItem(ACTIVITY_KEY, JSON.stringify(clean));
+  } catch {
+    /* storage unavailable */
+  }
+}
+function recordActivity({ reviews = 0, quiz = 0, correct = 0 } = {}, now = Date.now()) {
+  const activity = loadActivity();
+  const key = activityDayKey(now);
+  const day = activity.days[key] || { reviews: 0, quiz: 0, correct: 0 };
+  day.reviews += reviews;
+  day.quiz += quiz;
+  day.correct += correct;
+  activity.days[key] = day;
+  saveActivity(activity);
+  return activity;
+}
+// Merge imported activity: per day the larger count wins, so importing the
+// same backup twice never doubles the statistics.
+function mergeActivity(current, imported) {
+  const merged = sanitizeActivity(current);
+  for (const [key, day] of Object.entries(sanitizeActivity(imported).days)) {
+    const existing = merged.days[key] || { reviews: 0, quiz: 0, correct: 0 };
+    merged.days[key] = {
+      reviews: Math.max(existing.reviews, day.reviews),
+      quiz: Math.max(existing.quiz, day.quiz),
+      correct: Math.max(existing.correct, day.correct),
+    };
+  }
+  return merged;
+}
+function learningStats(activity, now = Date.now()) {
+  const { days } = sanitizeActivity(activity);
+  const today = activityDayKey(now);
+  const todayTime = dayKeyToTime(today);
+  let reviews7 = 0, quiz7 = 0, correct7 = 0, activeDays7 = 0;
+  for (let i = 0; i < 7; i++) {
+    const day = days[activityDayKey(todayTime - i * DAY_MS)];
+    if (!day) continue;
+    reviews7 += day.reviews;
+    quiz7 += day.quiz;
+    correct7 += day.correct;
+    if (day.reviews + day.quiz > 0) activeDays7 += 1;
+  }
+  const isActive = (time) => {
+    const day = days[activityDayKey(time)];
+    return Boolean(day && day.reviews + day.quiz > 0);
+  };
+  let streak = 0;
+  let cursor = isActive(todayTime) ? todayTime : todayTime - DAY_MS;
+  while (isActive(cursor)) {
+    streak += 1;
+    cursor -= DAY_MS;
+  }
+  return {
+    reviews7, quiz7, correct7, activeDays7, streak,
+    accuracy7: quiz7 ? Math.round((correct7 / quiz7) * 100) : null,
+  };
+}
+
+// === Anki export (TSV, importable via Anki "Import File") ================
+function ankiField(value) {
+  return String(value || "").replace(/[\t\r\n]+/g, " ").trim();
+}
+function buildAnkiTsv(list) {
+  const lines = ["#separator:tab", "#html:false", "#tags column:3"];
+  for (const entry of list) {
+    const front = entryPhrase(entry);
+    const back = [
+      entry.meaning,
+      formatPrincipalParts(entry) ? `Stammformen: ${formatPrincipalParts(entry)}` : "",
+      entry.example ? `Beispiel: ${entry.example}` : "",
+      [entry.level, entry.topic].filter(Boolean).join(" · "),
+    ].filter(Boolean).join(" | ");
+    const tag = (entry.level || (entry.topic ? `Fachsprache ${entry.topic}` : ""))
+      .replace(/[^\p{L}\p{N}_-]+/gu, "_");
+    lines.push([ankiField(front), ankiField(back),
+      ankiField(`DeutschPortal ${tag}`.trim())].join("\t"));
+  }
+  return lines.join("\n") + "\n";
+}
+function downloadAnki(list, filename) {
+  if (!list.length) {
+    announce("Keine Einträge für den Anki-Export. · لا توجد مدخلات للتصدير.");
+    return;
+  }
+  const blob = new Blob(["\uFEFF" + buildAnkiTsv(list)],
+    { type: "text/tab-separated-values;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  a.click();
+  URL.revokeObjectURL(a.href);
+  announce(`Anki-Export: ${list.length} Karten. · تم تصدير ${list.length} بطاقة Anki.`);
+}
+function initAnkiButtons() {
+  const data = learnData();
+  const favoritesOnly = () => {
+    const fav = new Set(loadFavorites());
+    return data.filter((e) => fav.has(e.id));
+  };
+  document.getElementById("srsAnkiFavorites")?.addEventListener("click", () =>
+    downloadAnki(favoritesOnly(), "deutschportal-anki-favoriten.tsv"));
+  document.getElementById("srsAnkiAll")?.addEventListener("click", () =>
+    downloadAnki(data, "deutschportal-anki-alle.tsv"));
+  document.getElementById("favAnki")?.addEventListener("click", () =>
+    downloadAnki(favoritesOnly(), "deutschportal-anki-favoriten.tsv"));
 }
 
 function entriesInScope(data, scope, favorites) {
@@ -198,7 +348,11 @@ function makeQuiz(data, { scope = "all", type = "mixed", count = 10, favorites =
 
 // === Shared UI helpers ===================================================
 const learnData = () => (Array.isArray(window.SEARCH_DATA) ? window.SEARCH_DATA : []);
-const entryPhrase = (e) => [e.verb, e.preposition, e.case].filter(Boolean).join(" ");
+const entryPhrase = (e) => [
+  e.verb,
+  e.preposition && !e.verb.endsWith(` ${e.preposition}`) ? e.preposition : "",
+  e.case,
+].filter(Boolean).join(" ");
 const el = (tag, className, text) => {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -220,6 +374,7 @@ function answerBlock(entry) {
   const phrase = el("p", "flashcard-phrase", entryPhrase(entry));
   const meaning = el("p", "flashcard-meaning", entry.meaning);
   meaning.lang = "ar";
+  const principal = el("p", "flashcard-principal", formatPrincipalParts(entry));
   const example = el("p", "example", entry.example || "");
   example.lang = "de";
   const actions = el("div", "fav-actions");
@@ -227,14 +382,14 @@ function answerBlock(entry) {
   const open = el("a", "", "Ansehen · عرض");
   open.href = targetUrl(entry);
   actions.appendChild(open);
-  box.append(phrase, meaning, example, actions);
+  box.append(phrase, meaning, principal, example, actions);
   return box;
 }
 
 function exportProgressFile() {
   const payload = {
-    app: "DeutschPortal", version: 2,
-    favorites: loadFavorites(), srs: loadProgress(),
+    app: "DeutschPortal", version: 3,
+    favorites: loadFavorites(), srs: loadProgress(), activity: loadActivity(),
   };
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
   const a = document.createElement("a");
@@ -256,8 +411,13 @@ async function importProgressFile(file) {
   }
   const imported = sanitizeProgress(parsed && parsed.srs, known);
   saveProgress(mergeProgress(loadProgress(), imported));
+  const activity = mergeActivity(loadActivity(), parsed && parsed.activity);
+  saveActivity(activity);
   document.dispatchEvent(new CustomEvent("dp-favorites-changed"));
-  return { favorites: favCount, cards: Object.keys(imported).length };
+  return {
+    favorites: favCount, cards: Object.keys(imported).length,
+    activityDays: Object.keys(activity.days).length,
+  };
 }
 
 // === SRS page ============================================================
@@ -279,7 +439,27 @@ function initLearnPage() {
   let total = 0;
   let reviewed = 0;
 
+  const renderLearningStats = () => {
+    const box = document.getElementById("learningStats");
+    if (!box) return;
+    const s = learningStats(loadActivity());
+    box.replaceChildren(
+      ...[
+        [`${s.reviews7}`, "Wiederholungen (7 Tage) · مراجعات الأسبوع"],
+        [s.accuracy7 == null ? "–" : `${s.accuracy7}%`,
+          `Quiz-Trefferquote (7 Tage) · دقة الاختبارات (${s.correct7}/${s.quiz7})`],
+        [`${s.streak}`, "Tage Serie · سلسلة أيام"],
+        [`${s.activeDays7}/7`, "aktive Tage · أيام نشطة"],
+      ].map(([num, label]) => {
+        const stat = el("div", "learn-stat");
+        stat.append(el("strong", "", num), el("span", "", label));
+        return stat;
+      }),
+    );
+  };
+
   const renderStats = () => {
+    renderLearningStats();
     const s = srsStats(data, loadProgress(), loadFavorites(), scopeSelect.value);
     statsBox.replaceChildren(
       ...[
@@ -318,7 +498,7 @@ function initLearnPage() {
     cardBox.replaceChildren(
       el("p", "fav-meta", [entry.level, entry.topic].filter(Boolean).join(" · ")),
       el("h2", "flashcard-verb", entry.verb),
-      el("p", "", "Präposition, Kasus und Bedeutung? · حرف الجر والحالة والمعنى؟"),
+      el("p", "", "Präposition, Kasus, Bedeutung und Stammformen? · حرف الجر والحالة والمعنى والتصريفات؟"),
     );
     const reveal = el("button", "submit-btn learn-wide", "Antwort zeigen · أظهر الإجابة");
     reveal.type = "button";
@@ -342,6 +522,7 @@ function initLearnPage() {
           const progress = loadProgress();
           progress[entry.id] = scheduleCard(progress[entry.id], grade);
           saveProgress(progress);
+          recordActivity({ reviews: 1 });
           queue.shift();
           reviewed += 1;
           if (grade === 0) queue.push(entry); // relearn within this session
@@ -451,6 +632,7 @@ function initQuizPage() {
     const question = questions[index];
     const entry = byId.get(question.entryId);
     const correct = chosen === question.answer;
+    recordActivity({ quiz: 1, correct: correct ? 1 : 0 });
     if (correct) score += 1;
     else mistakes.push({ entry, question, chosen });
     for (const optionButton of optionsBox.querySelectorAll(".quiz-option")) {
@@ -538,4 +720,5 @@ function initQuizPage() {
 document.addEventListener("DOMContentLoaded", () => {
   initLearnPage();
   initQuizPage();
+  initAnkiButtons();
 });

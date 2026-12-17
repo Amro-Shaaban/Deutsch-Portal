@@ -12,8 +12,12 @@ GitHub Pages at https://amro-shaaban.github.io/Deutsch-Portal/
   for search data. Edit content here, not in generated files.
 - `lib/site.js` — shared site metadata and page definitions.
 - `views/` — EJS templates and partials (`head`, `navbar`, `section`, …).
-- `public/js/learn.js` — Phase 2 SRS (simplified SM-2) + quiz logic/UI,
-  localStorage only (`dp-srs`), loaded on learn/quiz/favorites pages.
+- `public/js/learn.js` — SRS (simplified SM-2) + quiz logic/UI, Anki TSV
+  export and learning statistics, localStorage only (`dp-srs`, `dp-activity`
+  daily counts), loaded on learn/quiz/favorites pages.
+- Every `data/verbs.json` entry carries `principalParts`
+  {praeteritum, partizipII, auxiliary}; keep them linguistically correct
+  when adding content (separable/reflexive/strong verbs included).
 - `public/` — CSS, client JS, favicon. `public/js/search-data.js` is
   generated from `data/verbs.json`.
 - `scripts/build-search-data.mjs` — regenerates the search index.

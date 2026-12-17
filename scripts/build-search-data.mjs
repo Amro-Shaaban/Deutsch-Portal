@@ -22,6 +22,7 @@ const index = entries.map((e) => ({
   topic: e.topic || "",
   daForm: DA_FORMS[e.preposition] || "",
   verb: e.preposition && e.topic === "Achtung" ? `${e.verb} ${e.preposition}` : e.verb,
+  principalParts: e.principalParts || null,
   meaning: e.meaningAr,
   example: e.exampleDe,
   route: `/${e.tags[0]}`,

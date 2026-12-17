@@ -1069,3 +1069,9 @@ html.dark-mode .quiz-verdict.bad { color: #f87171; }
 @media (max-width: 400px) {
   .learn-stats { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Content deepening: principal parts (Stammformen) + learning stats */
+.principal-parts { display: block; font-size: .85rem; font-weight: 400; color: var(--text-secondary); margin-top: 2px; }
+.suggestion-principal { display: block; font-size: .82rem; font-weight: 400; color: var(--text-secondary); }
+.flashcard-principal { color: var(--text-secondary); margin: 0 0 6px; }
+.learn-stats-title { margin: 4px 0 10px; font-size: 1.05rem; }

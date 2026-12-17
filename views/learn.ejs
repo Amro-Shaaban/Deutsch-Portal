@@ -26,11 +26,15 @@
                         </select>
                         <button type="button" id="srsStart" class="submit-btn">Wiederholung starten · ابدأ المراجعة</button>
                     </div>
+                    <h2 class="learn-stats-title">Deine Woche · <span lang="ar">أسبوعك</span></h2>
+                    <div class="learn-stats" id="learningStats" aria-live="polite"></div>
                     <div class="fav-tools">
+                        <button type="button" id="srsAnkiFavorites" class="back-btn">Anki: Favoriten · تصدير Anki للمفضلة</button>
+                        <button type="button" id="srsAnkiAll" class="back-btn">Anki: alle Einträge · تصدير Anki للكل</button>
                         <button type="button" id="srsExport" class="back-btn">Fortschritt exportieren · تصدير التقدم</button>
                         <label class="back-btn fav-import-label" for="srsImport">Importieren · استيراد</label>
                         <input type="file" id="srsImport" accept="application/json,.json" hidden>
-                        <p class="fav-note">Export enthält Favoriten + Lernfortschritt. <span lang="ar">التصدير يشمل المفضلة وتقدم التعلم معًا.</span></p>
+                        <p class="fav-note">Anki-Export als TSV-Datei (in Anki über „Datei importieren“ einlesen). Fortschritt-Export enthält Favoriten, SRS-Karten und Lernstatistik. <span lang="ar">تصدير Anki بصيغة TSV تستورده من Anki، وتصدير التقدم يشمل المفضلة وبطاقات SRS وإحصاءات التعلم.</span></p>
                     </div>
                 </section>
 
