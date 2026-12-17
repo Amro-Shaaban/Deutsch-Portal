@@ -869,3 +869,114 @@ body:not(.dark-mode) .dev-signature {
 .form-status{padding:12px 16px;border-radius:8px;margin-bottom:16px}
 .form-status-success{background:#e6f7ec;color:#146c2e}
 .form-status-error{background:#fdecec;color:#9b1c1c}
+
+/* ============ Mobile-first fixes (2026-12-17) ============ */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+img, svg, video { max-width: 100%; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Theme + menu buttons live in the navbar now (no floating overlap) */
+.theme-btn, .menu-btn {
+  position: static; width: 44px; height: 44px; min-width: 44px;
+  border-radius: 12px; background: var(--bg-card);
+  border: 1px solid var(--border-color); color: var(--text-main);
+  cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+  font-size: 1.1rem;
+}
+.menu-btn { display: none; }
+.nav-cta { background: var(--primary); color: #fff !important; }
+.speak-btn { width: 44px; height: 44px; min-width: 44px; border-radius: 50%; }
+.suggestion-speak {
+  width: 44px; height: 44px; min-width: 44px; border-radius: 50%;
+  border: 1px solid var(--border-color); background: transparent;
+  color: var(--primary); cursor: pointer; font-size: 1rem;
+}
+.suggestions-list li { min-height: 52px; gap: 10px; }
+.suggestions-list li.highlight-li { background: rgba(37, 99, 235, 0.15); }
+.suggestion-empty { color: var(--text-secondary); cursor: default !important; justify-content: center; text-align: center; }
+#searchInput { font-size: 16px; /* prevents iOS auto-zoom */ min-height: 52px; }
+.form-group input, .form-group textarea { font-size: 16px; min-height: 48px; }
+.submit-btn, .back-btn { min-height: 48px; }
+.social-links a { width: 44px; height: 44px; }
+.footer-col ul li a { display: inline-block; padding: 6px 0; }
+
+.page-toolbar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 16px 0 12px; }
+.search-box-compact { flex: 1 1 220px; max-width: none; }
+.level-chips {
+  display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 12px;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none;
+}
+.level-chips::-webkit-scrollbar { display: none; }
+.level-chips a {
+  flex: 0 0 auto; min-height: 44px; display: inline-flex; align-items: center;
+  padding: 8px 16px; border-radius: 999px; text-decoration: none; font-weight: 600;
+  color: var(--text-main); background: var(--bg-card); border: 1px solid var(--border-color);
+}
+.level-chips a:active { background: var(--primary); color: #fff; }
+
+@media (max-width: 992px) {
+  .cta-button { display: inline-flex; min-height: 48px; align-items: center; }
+}
+
+@media (max-width: 768px) {
+  .container { padding: 0 12px; margin: 12px auto; }
+  .main-navbar { padding: 8px 0; }
+  .nav-container { padding: 0 12px; flex-wrap: wrap; gap: 8px; }
+  .logo-icon { width: 36px; height: 36px; }
+  .logo-text { font-size: 1.15rem; }
+  .menu-btn { display: inline-flex; }
+  .nav-actions { margin-left: auto; gap: 8px; }
+  .nav-links {
+    display: none; order: 3; width: 100%; flex-direction: column;
+    border-radius: 16px; padding: 8px; gap: 4px;
+  }
+  .nav-links.open { display: flex; }
+  .nav-link { min-height: 48px; padding: 12px 16px; border-radius: 12px; font-size: 1rem; }
+  header.hero { padding: 32px 16px; border-radius: 16px; margin-bottom: 20px; }
+  header.hero h1 { font-size: clamp(1.5rem, 7vw, 2.2rem); overflow-wrap: break-word; }
+  header.hero p { font-size: 1rem; }
+  .sticky-search { top: 64px; margin-bottom: 24px; }
+  #searchInput { padding: 14px 48px 14px 18px; }
+  .suggestions-list { max-height: 60vh; }
+  .nav-section-title { font-size: 1.15rem; margin: 28px 0 14px; }
+  .nav-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 32px; }
+  a.nav-card, .nav-card { padding: 20px 10px; min-height: 128px; border-radius: 16px; }
+  .nav-card svg, .nav-card i { width: 48px; height: 48px; font-size: 2.2rem; margin-bottom: 10px; }
+  .nav-card span { font-size: 0.98rem; overflow-wrap: break-word; }
+  .content-card { padding: 22px 16px; margin-top: -16px; }
+  .contact-wrapper { grid-template-columns: 1fr; gap: 24px; }
+  .footer-content { grid-template-columns: 1fr; gap: 28px; padding: 32px 16px; }
+  .footer-bottom { flex-direction: column; gap: 10px; text-align: center; }
+  .page-toolbar .back-btn { min-height: 48px; }
+}
+
+/* Tables become stacked cards on phones — no horizontal scrolling */
+@media (max-width: 640px) {
+  .table-wrapper { overflow-x: visible; background: transparent; border: none; box-shadow: none; }
+  .data-table { min-width: 0; }
+  .data-table thead { display: none; }
+  .data-table, .data-table tbody, .data-table tr, .data-table td { display: block; width: 100%; }
+  .data-table tr {
+    background: var(--bg-card); border: 1px solid var(--border-color);
+    border-radius: 14px; padding: 10px 14px; margin-bottom: 12px;
+  }
+  .data-table td { padding: 6px 0; border-bottom: none; overflow-wrap: break-word; }
+  .data-table td::before {
+    content: attr(data-label); display: block; font-size: 0.72rem; font-weight: 700;
+    letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-secondary);
+    margin-bottom: 2px;
+  }
+  .data-table td.col-audio::before, .data-table td:first-child::before { display: none; }
+  .col-audio { width: auto; text-align: left; }
+  .meaning { text-align: right; }
+  .verb { font-size: 1.25rem; }
+}
+
+@media (max-width: 400px) {
+  .nav-grid { gap: 10px; }
+  a.nav-card, .nav-card { min-height: 116px; padding: 16px 8px; }
+  .logo-text { font-size: 1.05rem; }
+  header.hero { padding: 26px 12px; }
+}

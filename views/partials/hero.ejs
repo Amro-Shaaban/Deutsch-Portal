@@ -4,9 +4,12 @@
 </header>
 
 <div class="sticky-search">
-    <div class="search-box">
-        <input type="text" id="searchInput" placeholder="Tippe den Anfangsbuchstaben des Verbs..." autocomplete="off">
-        <i class="fas fa-search search-icon"></i>
-        <ul class="suggestions-list" id="suggestionsList"></ul>
+    <div class="search-box" role="search">
+        <label class="visually-hidden" for="searchInput">Verb suchen</label>
+        <input type="search" id="searchInput" placeholder="Verb suchen, z. B. anfangen …" autocomplete="off"
+            enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="suggestionsList"
+            aria-autocomplete="list">
+        <i class="fas fa-search search-icon" aria-hidden="true"></i>
+        <ul class="suggestions-list" id="suggestionsList" role="listbox" aria-label="Suchvorschläge"></ul>
     </div>
 </div>

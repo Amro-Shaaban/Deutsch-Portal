@@ -5,7 +5,9 @@
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
-    "test": "node --test"
+    "test": "node --test",
+    "build": "node scripts/build-static.mjs",
+    "build:data": "node scripts/build-search-data.mjs"
   },
   "keywords": [
     "german-learning",
@@ -23,5 +25,6 @@
   },
   "engines": {
     "node": ">=18"
-  }
+  },
+  "homepage": "https://amro-shaaban.github.io/Deutsch-Portal/"
 }

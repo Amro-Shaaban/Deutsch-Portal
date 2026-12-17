@@ -4,12 +4,27 @@
 
     <body>
         <%- include('partials/navbar') %>
-            <button class="theme-btn" id="themeToggle" aria-label="Dark mode umschalten" aria-pressed="false"><i class="fas fa-moon"></i></button>
 
             <div class="container page-content">
-                <div style="margin: 20px 0;">
-                    <a href="/" class="back-btn"><i class="fas fa-arrow-left"></i> Zurück zur Übersicht</a>
+                <div class="page-toolbar">
+                    <a href="/" class="back-btn"><i class="fas fa-arrow-left" aria-hidden="true"></i> Übersicht</a>
+                    <div class="search-box search-box-compact" role="search">
+                        <label class="visually-hidden" for="searchInput">Verb suchen</label>
+                        <input type="search" id="searchInput" placeholder="Verb suchen …" autocomplete="off"
+                            enterkeyhint="search" role="combobox" aria-expanded="false"
+                            aria-controls="suggestionsList" aria-autocomplete="list">
+                        <i class="fas fa-search search-icon" aria-hidden="true"></i>
+                        <ul class="suggestions-list" id="suggestionsList" role="listbox"
+                            aria-label="Suchvorschläge"></ul>
+                    </div>
                 </div>
+                <nav class="level-chips" aria-label="Niveaus und Themen">
+                    <a href="/level-a">A1/A2</a><a href="/level-b1">B1</a><a href="/level-b2">B2</a>
+                    <a href="/level-c1">C1</a><a href="/level-c2">C2</a><a href="/konjunktiv">Konjunktiv</a>
+                    <a href="/nominalisierung">Nomen</a><a href="/exam">Prüfung</a><a href="/med">Medizin</a>
+                    <a href="/it">IT</a><a href="/eng">Ingenieur</a><a href="/law">Recht</a>
+                    <a href="/pol">Politik</a>
+                </nav>
 
                 <div class="force-show">
                     <%- include('partials/' + partialPath) %>
@@ -17,6 +32,7 @@
             </div>
 
             <%- include('partials/footer') %>
+                <script src="/js/search-data.js"></script>
                 <script src="/js/script.js"></script>
     </body>
 

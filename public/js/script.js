@@ -1,62 +1,102 @@
 // DeutschPortal front-end behaviour.
 // Every feature checks that its elements exist first, so this file is safe
-// on pages without a search box (About, Contact, level/topic details).
-
-const searchData = [];
-let selectedIndex = -1;
+// on every page (home, About, Contact, level/topic details, 404).
 
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
+  initMenu();
   setupTableFeatures();
   initSearch();
+  highlightFromQuery();
+  initStaticContact();
 });
 
-// === Dark mode ===
+// === Dark mode (persisted) ===
 function initTheme() {
   const toggle = document.getElementById("themeToggle");
   const icon = toggle?.querySelector("i");
-
-  if (localStorage.getItem("theme") === "dark") {
-    document.body.classList.add("dark-mode");
-    icon?.classList.replace("fa-moon", "fa-sun");
+  const apply = (dark) => {
+    document.body.classList.toggle("dark-mode", dark);
+    if (icon) icon.className = dark ? "fas fa-sun" : "fas fa-moon";
+    toggle?.setAttribute("aria-pressed", String(dark));
+  };
+  let saved = null;
+  try {
+    saved = localStorage.getItem("theme");
+  } catch {
+    /* storage unavailable */
   }
-
+  apply(
+    saved ? saved === "dark" : window.matchMedia?.("(prefers-color-scheme: dark)").matches,
+  );
   toggle?.addEventListener("click", () => {
-    const dark = document.body.classList.toggle("dark-mode");
-    icon?.classList.replace(dark ? "fa-moon" : "fa-sun", dark ? "fa-sun" : "fa-moon");
-    localStorage.setItem("theme", dark ? "dark" : "light");
-    toggle.setAttribute("aria-pressed", String(dark));
+    const dark = !document.body.classList.contains("dark-mode");
+    apply(dark);
+    try {
+      localStorage.setItem("theme", dark ? "dark" : "light");
+    } catch {
+      /* storage unavailable */
+    }
   });
 }
 
-// === Verb tables: row colours, speak buttons, search index ===
+// === Mobile hamburger menu ===
+function initMenu() {
+  const toggle = document.getElementById("menuToggle");
+  const links = document.getElementById("navLinks");
+  if (!toggle || !links) return;
+  const setOpen = (open) => {
+    links.classList.toggle("open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Menü schließen" : "Menü öffnen");
+    const icon = toggle.querySelector("i");
+    if (icon) icon.className = open ? "fas fa-times" : "fas fa-bars";
+  };
+  toggle.addEventListener("click", () =>
+    setOpen(!links.classList.contains("open")),
+  );
+  links.addEventListener("click", (e) => {
+    if (e.target.closest("a")) setOpen(false);
+  });
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".main-navbar")) setOpen(false);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") setOpen(false);
+  });
+}
+
+// === Verb tables: row colours, speak buttons, mobile labels ===
 function setupTableFeatures() {
-  document.querySelectorAll("tbody tr").forEach((row) => {
-    if (row.querySelector(".badge.akk")) row.classList.add("row-akk");
-    else if (row.querySelector(".badge.dat")) row.classList.add("row-dat");
+  document.querySelectorAll("table.data-table").forEach((table) => {
+    const headers = [...table.querySelectorAll("thead th")].map((th) =>
+      th.textContent.trim(),
+    );
+    table.querySelectorAll("tbody tr").forEach((row) => {
+      if (row.querySelector(".badge.akk")) row.classList.add("row-akk");
+      else if (row.querySelector(".badge.dat")) row.classList.add("row-dat");
 
-    const firstCell = row.querySelector("td");
-    const verbText = row.querySelector(".verb")?.textContent.trim();
-    const exampleText = row.querySelector(".example")?.textContent.trim() || "";
-    const meaningText = row.querySelector(".meaning")?.textContent.trim() || "";
+      [...row.children].forEach((cell, i) => {
+        if (headers[i]) cell.dataset.label = headers[i];
+      });
 
-    if (firstCell && verbText) {
-      const button = document.createElement("button");
-      button.className = "speak-btn";
-      button.type = "button";
-      button.title = "نطق الكلمة";
-      button.setAttribute("aria-label", `Pronounce ${verbText}`);
-      const icon = document.createElement("i");
-      icon.className = "fas fa-volume-up";
-      button.appendChild(icon);
-      button.addEventListener("click", () => speakText(verbText, exampleText));
-      firstCell.replaceChildren(button);
-    }
-
-    const section = row.closest(".section");
-    if (verbText && section?.id) {
-      searchData.push({ verb: verbText, meaning: meaningText, element: row, sectionId: section.id });
-    }
+      const firstCell = row.querySelector("td");
+      const verbText = row.querySelector(".verb")?.textContent.trim();
+      const exampleText = row.querySelector(".example")?.textContent.trim() || "";
+      if (firstCell && verbText && !firstCell.querySelector(".speak-btn")) {
+        const button = document.createElement("button");
+        button.className = "speak-btn";
+        button.type = "button";
+        button.title = `„${verbText}“ anhören`;
+        button.setAttribute("aria-label", `Pronounce ${verbText}`);
+        const icon = document.createElement("i");
+        icon.className = "fas fa-volume-up";
+        icon.setAttribute("aria-hidden", "true");
+        button.appendChild(icon);
+        button.addEventListener("click", () => speakText(verbText, exampleText));
+        firstCell.replaceChildren(button);
+      }
+    });
   });
 }
 
@@ -64,12 +104,10 @@ function setupTableFeatures() {
 function speakText(verb, example) {
   if (!("speechSynthesis" in window)) return;
   window.speechSynthesis.cancel();
-
   const utterVerb = new SpeechSynthesisUtterance(verb);
   utterVerb.lang = "de-DE";
   utterVerb.rate = 0.8;
   window.speechSynthesis.speak(utterVerb);
-
   if (example) {
     const utterExample = new SpeechSynthesisUtterance(example);
     utterExample.lang = "de-DE";
@@ -78,15 +116,14 @@ function speakText(verb, example) {
   }
 }
 
-// === Instant search with suggestions ===
+// === Instant search over the generated index (all levels/topics) ===
 function escapeRegExp(text) {
   return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
 function highlighted(text, query) {
   const fragment = document.createDocumentFragment();
-  const parts = text.split(new RegExp(`(${escapeRegExp(query)})`, "ig"));
-  parts.forEach((part) => {
+  text.split(new RegExp(`(${escapeRegExp(query)})`, "ig")).forEach((part) => {
     if (part.toLowerCase() === query.toLowerCase()) {
       const mark = document.createElement("mark");
       mark.textContent = part;
@@ -98,91 +135,165 @@ function highlighted(text, query) {
   return fragment;
 }
 
-function initSearch() {
-  const searchInput = document.getElementById("searchInput");
-  const suggestionsList = document.getElementById("suggestionsList");
-  if (!searchInput || !suggestionsList) return; // not the home page
+const isStaticPage = () => /\.html$/.test(window.location.pathname) ||
+  window.location.pathname.includes("/Deutsch-Portal");
 
-  const hideSuggestions = () => {
-    suggestionsList.style.display = "none";
+function targetUrl(entry) {
+  const q = `?q=${encodeURIComponent(entry.verb)}`;
+  return isStaticPage() ? `${entry.route.slice(1)}.html${q}` : `${entry.route}${q}`;
+}
+
+function initSearch() {
+  const input = document.getElementById("searchInput");
+  const list = document.getElementById("suggestionsList");
+  if (!input || !list) return;
+  const data = Array.isArray(window.SEARCH_DATA) ? window.SEARCH_DATA : [];
+  let selected = -1;
+  let current = [];
+
+  const close = () => {
+    list.style.display = "none";
+    input.setAttribute("aria-expanded", "false");
+    selected = -1;
+  };
+  const open = () => {
+    list.style.display = "block";
+    input.setAttribute("aria-expanded", "true");
   };
 
-  searchInput.addEventListener("input", () => {
-    const query = searchInput.value.trim().toLowerCase();
-    suggestionsList.replaceChildren();
-    selectedIndex = -1;
-
-    if (!query) return hideSuggestions();
-
-    const matches = searchData.filter(
-      (item) =>
-        item.verb.toLowerCase().startsWith(query) ||
-        item.meaning.toLowerCase().includes(query),
+  const go = (entry) => {
+    close();
+    input.value = entry.verb;
+    // Same page already shows the row: jump instead of navigating.
+    const row = [...document.querySelectorAll("tbody tr")].find(
+      (tr) => tr.querySelector(".verb")?.textContent.trim() === entry.verb,
     );
+    if (row) {
+      row.scrollIntoView({ behavior: "smooth", block: "center" });
+      row.classList.add("highlight-row");
+      setTimeout(() => row.classList.remove("highlight-row"), 2500);
+    } else {
+      window.location.href = targetUrl(entry);
+    }
+  };
 
-    if (!matches.length) return hideSuggestions();
+  input.addEventListener("input", () => {
+    const query = input.value.trim().toLowerCase();
+    list.replaceChildren();
+    selected = -1;
+    if (!query) return close();
 
-    suggestionsList.style.display = "block";
-    matches.slice(0, 8).forEach((match) => {
-      let shortMeaning = match.meaning.split(/Wann|Ich|Die/)[0].trim();
-      if (shortMeaning.length > 25) shortMeaning = `${shortMeaning.substring(0, 25)}...`;
+    current = data
+      .filter(
+        (item) =>
+          item.verb.toLowerCase().includes(query) ||
+          item.meaning.toLowerCase().includes(query),
+      )
+      .sort((a, b) => {
+        const aStart = a.verb.toLowerCase().startsWith(query) ? 0 : 1;
+        const bStart = b.verb.toLowerCase().startsWith(query) ? 0 : 1;
+        return aStart - bStart || a.verb.localeCompare(b.verb);
+      })
+      .slice(0, 8);
 
+    if (!current.length) {
       const li = document.createElement("li");
+      li.className = "suggestion-empty";
+      li.setAttribute("role", "option");
+      li.textContent = `Keine Treffer für „${input.value.trim()}“ – anderes Verb versuchen.`;
+      list.appendChild(li);
+      return open();
+    }
+
+    current.forEach((entry, i) => {
+      const li = document.createElement("li");
+      li.setAttribute("role", "option");
+      li.id = `suggestion-${i}`;
       const verbSpan = document.createElement("span");
       verbSpan.className = "suggestion-verb";
-      verbSpan.appendChild(highlighted(match.verb, query));
+      verbSpan.appendChild(highlighted(entry.verb, query));
       const meaningSpan = document.createElement("span");
       meaningSpan.className = "suggestion-meaning";
-      meaningSpan.appendChild(highlighted(shortMeaning, query));
-      li.append(verbSpan, document.createTextNode(" - "), meaningSpan);
-      li.addEventListener("click", () => jumpToRow(match, searchInput, hideSuggestions));
-      suggestionsList.appendChild(li);
+      meaningSpan.appendChild(highlighted(entry.meaning.slice(0, 40), query));
+      const speak = document.createElement("button");
+      speak.type = "button";
+      speak.className = "suggestion-speak";
+      speak.setAttribute("aria-label", `Pronounce ${entry.verb}`);
+      speak.innerHTML = '<i class="fas fa-volume-up" aria-hidden="true"></i>';
+      speak.addEventListener("click", (e) => {
+        e.stopPropagation();
+        speakText(entry.verb, entry.example);
+      });
+      li.append(verbSpan, meaningSpan, speak);
+      li.addEventListener("click", () => go(entry));
+      list.appendChild(li);
     });
+    open();
+  });
+
+  input.addEventListener("keydown", (e) => {
+    const items = [...list.querySelectorAll("li:not(.suggestion-empty)")];
+    if (e.key === "Escape") return close();
+    if (!items.length) return;
+    if (e.key === "ArrowDown") selected = (selected + 1) % items.length;
+    else if (e.key === "ArrowUp")
+      selected = (selected - 1 + items.length) % items.length;
+    else if (e.key === "Enter") {
+      e.preventDefault();
+      if (selected >= 0 && current[selected]) go(current[selected]);
+      else if (current[0]) go(current[0]);
+      return;
+    } else return;
+    items.forEach((li, i) => li.classList.toggle("highlight-li", i === selected));
+    items[selected]?.scrollIntoView({ block: "nearest" });
+    e.preventDefault();
   });
 
   document.addEventListener("click", (e) => {
-    if (!searchInput.contains(e.target) && !suggestionsList.contains(e.target)) {
-      hideSuggestions();
-    }
+    if (!input.contains(e.target) && !list.contains(e.target)) close();
   });
+}
 
-  searchInput.addEventListener("keydown", (e) => {
-    const items = suggestionsList.querySelectorAll("li");
-    if (!items.length) return;
+// Arriving from search (?q=verb): highlight and scroll to the row.
+function highlightFromQuery() {
+  const q = new URLSearchParams(window.location.search).get("q");
+  if (!q) return;
+  const row = [...document.querySelectorAll("tbody tr")].find(
+    (tr) =>
+      tr.querySelector(".verb")?.textContent.trim().toLowerCase() === q.toLowerCase(),
+  );
+  if (!row) return;
+  setTimeout(() => {
+    row.scrollIntoView({ behavior: "smooth", block: "center" });
+    row.classList.add("highlight-row");
+    setTimeout(() => row.classList.remove("highlight-row"), 3000);
+  }, 150);
+}
 
-    if (e.key === "ArrowDown") {
-      selectedIndex = (selectedIndex + 1) % items.length;
-    } else if (e.key === "ArrowUp") {
-      selectedIndex = (selectedIndex - 1 + items.length) % items.length;
-    } else if (e.key === "Enter") {
-      if (selectedIndex >= 0) items[selectedIndex].click();
-      e.preventDefault();
-      return;
-    } else {
-      return;
-    }
-    items.forEach((li, idx) => li.classList.toggle("highlight-li", idx === selectedIndex));
+// Static (GitHub Pages) contact form: no server, so compose a GitHub issue
+// instead of pretending the message was sent.
+function initStaticContact() {
+  const form = document.querySelector("form[data-static-contact]");
+  if (!form) return;
+  form.addEventListener("submit", (e) => {
     e.preventDefault();
+    const name = form.elements.name?.value.trim() || "";
+    const email = form.elements.email?.value.trim() || "";
+    const message = form.elements.message?.value.trim() || "";
+    const title = encodeURIComponent(`Kontakt von ${name || "Besucher"}`);
+    const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
+    window.open(
+      `https://github.com/Amro-Shaaban/Deutsch-Portal/issues/new?title=${title}&body=${body}`,
+      "_blank",
+      "noopener",
+    );
   });
 }
 
-function jumpToRow(match, searchInput, hideSuggestions) {
-  hideSuggestions();
-  searchInput.value = match.verb;
-  showSection(match.sectionId);
-  match.element.scrollIntoView({ behavior: "smooth", block: "center" });
-  match.element.classList.add("highlight-row");
-  setTimeout(() => match.element.classList.remove("highlight-row"), 2500);
-}
-
-// === Section navigation (used by inline onclick in the templates) ===
+// Kept for compatibility with any inline handlers in content partials.
 function showSection(id) {
-  document.querySelectorAll(".section").forEach((div) => div.classList.remove("active"));
-  document.querySelectorAll(".nav-card").forEach((card) => card.classList.remove("active"));
-
-  document.getElementById(id)?.classList.add("active");
-  document
-    .querySelector(`.nav-card[onclick="showSection('${id}')"]`)
-    ?.classList.add("active");
+  document.querySelectorAll(".section").forEach((div) =>
+    div.classList.toggle("active", div.id === id),
+  );
 }
 window.showSection = showSection;

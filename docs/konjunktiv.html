@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DeutschPortal – German verbs with prepositions, levels A1–C2 and specialist vocabulary, with Arabic meanings, instant search and pronunciation.">
+    <title>المرجع الألماني التخصصي الشامل</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+    <body>
+        <nav class="main-navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo" aria-label="DeutschPortal Startseite">
+            <span class="logo-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
+            <span class="logo-text">Deutsch<span class="highlight">Portal</span></span>
+        </a>
+
+        <div class="nav-actions">
+            <button class="theme-btn" id="themeToggle" type="button" aria-label="Dark mode umschalten"
+                aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
+            <button class="menu-btn" id="menuToggle" type="button" aria-label="Menü öffnen" aria-expanded="false"
+                aria-controls="navLinks"><i class="fas fa-bars" aria-hidden="true"></i></button>
+        </div>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html" class="nav-link ">
+                <i class="fas fa-home" aria-hidden="true"></i><span>Startseite</span>
+            </a>
+            <a href="about.html" class="nav-link">
+                <i class="fas fa-info-circle" aria-hidden="true"></i><span>Über uns</span>
+            </a>
+            <a href="contact.html" class="nav-link">
+                <i class="fas fa-envelope" aria-hidden="true"></i><span>Kontakt</span>
+            </a>
+            <a href="level-a.html" class="nav-link nav-cta">
+                <i class="fas fa-play" aria-hidden="true"></i><span>Kurs starten</span>
+            </a>
+        </div>
+    </div>
+</nav>
+
+
+            <div class="container page-content">
+                <div class="page-toolbar">
+                    <a href="index.html" class="back-btn"><i class="fas fa-arrow-left" aria-hidden="true"></i> Übersicht</a>
+                    <div class="search-box search-box-compact" role="search">
+                        <label class="visually-hidden" for="searchInput">Verb suchen</label>
+                        <input type="search" id="searchInput" placeholder="Verb suchen …" autocomplete="off"
+                            enterkeyhint="search" role="combobox" aria-expanded="false"
+                            aria-controls="suggestionsList" aria-autocomplete="list">
+                        <i class="fas fa-search search-icon" aria-hidden="true"></i>
+                        <ul class="suggestions-list" id="suggestionsList" role="listbox"
+                            aria-label="Suchvorschläge"></ul>
+                    </div>
+                </div>
+                <nav class="level-chips" aria-label="Niveaus und Themen">
+                    <a href="level-a.html">A1/A2</a><a href="level-b1.html">B1</a><a href="level-b2.html">B2</a>
+                    <a href="level-c1.html">C1</a><a href="level-c2.html">C2</a><a href="konjunktiv.html">Konjunktiv</a>
+                    <a href="nominalisierung.html">Nomen</a><a href="exam.html">Prüfung</a><a href="med.html">Medizin</a>
+                    <a href="it.html">IT</a><a href="eng.html">Ingenieur</a><a href="law.html">Recht</a>
+                    <a href="pol.html">Politik</a>
+                </nav>
+
+                <div class="force-show">
+                    <div id="konjunktiv" class="section">
+    <h3 style="color:var(--konj-color)">Konjunktiv</h3>
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th class="col-audio">🔊</th>
+                    <th>Verb</th>
+                    <th>Form</th>
+                    <th>Bedeutung</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td></td>
+                    <td class="verb">sagen</td>
+                    <td>Konj I: sage / Konj II: sagte</td>
+                    <td class="meaning">يقول <span class="example">Er sagte, er sei krank.</span></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td class="verb">wollen</td>
+                    <td>Konj I: wolle / Konj II: wollte</td>
+                    <td class="meaning">يدّعي <span class="example">Sie wolle morgen kommen.</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+                </div>
+            </div>
+
+            <footer class="main-footer">
+    <div class="footer-wave">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path
+                d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+                class="shape-fill"></path>
+        </svg>
+    </div>
+
+    <div class="footer-content">
+        <div class="footer-col brand-col">
+            <div class="footer-logo">
+                <i class="fas fa-book-open"></i> DeutschPortal
+            </div>
+            <p class="footer-desc">
+                Die ultimative Plattform zum Erlernen der deutschen Sprache. Von A1 bis C2, plus Fachsprache für Profis.
+            </p>
+            <div class="social-links">
+                <a href="https://github.com/Amro-Shaaban" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Entdecken</h4>
+            <ul>
+                <li><a href="index.html">Hauptseite</a></li>
+                <li><a href="level-a.html">Niveau A1/A2</a></li>
+                <li><a href="med.html">Medizin</a></li>
+                <li><a href="it.html">IT & Technik</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Unternehmen</h4>
+            <ul>
+                <li><a href="about.html">Über uns</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+                <li><a href="level-b2.html">Niveau B2</a></li>
+                <li><a href="exam.html">Prüfungsvorbereitung</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Projekt</h4>
+            <ul>
+                <li><a href="https://github.com/Amro-Shaaban/Deutsch-Portal">Quellcode auf GitHub</a></li>
+                <li><a href="https://github.com/Amro-Shaaban">Weitere Projekte</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            &copy; 2026 DeutschPortal.
+                Developed by <a href="https://github.com/Amro-Shaaban" class="dev-signature">Amr Shaaban</a>
+                with <i class="fas fa-heart" style="color: #ef4444;"> </i> in Germany.
+        </p>
+
+        
+    </div>
+</footer>
+                <script src="js/search-data.js"></script>
+                <script src="js/script.js"></script>
+    </body>
+
+</html>

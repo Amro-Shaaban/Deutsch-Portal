@@ -7,6 +7,11 @@ grammar topics such as Konjunktiv and Nominalisierung, exam preparation, and
 specialist vocabulary (Fachsprache) for medicine, IT, engineering, law and
 politics — with Arabic meanings and German example sentences.
 
+## Live demo
+
+**https://amro-shaaban.github.io/Deutsch-Portal/** — mobile-friendly static
+version published with GitHub Pages (works on any phone, no install needed).
+
 ## Features
 
 - **Instant verb search** with suggestions, keyboard navigation (arrow keys +
@@ -29,6 +34,7 @@ politics — with Arabic meanings and German example sentences.
 npm install
 npm start        # http://localhost:3000  (set PORT to change)
 npm test         # automated tests
+npm run build    # regenerate the static GitHub Pages export in docs/
 ```
 
 ## Project structure
@@ -39,6 +45,8 @@ views/              EJS pages and partials (levels/, topics/)
 public/css/         Stylesheet
 public/js/          Search, dark mode, text-to-speech
 test/               Node test-runner tests
+scripts/            Search-index generator + static export (docs/)
+docs/               Generated GitHub Pages site (npm run build)
 ```
 
 ## Roadmap
@@ -46,7 +54,6 @@ test/               Node test-runner tests
 - Move content into a database with a search API
 - User accounts with saved favourites and learning progress
 - Spaced-repetition flashcards and short quizzes
-- Public deployment with a live demo link
 
 ## Author
 
