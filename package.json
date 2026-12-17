@@ -8,6 +8,7 @@
     "lint": "biome check .",
     "format": "biome check --write .",
     "test": "node --test",
+    "test:e2e": "playwright test",
     "build": "node scripts/build-static.mjs",
     "build:data": "node scripts/build-search-data.mjs"
   },
@@ -30,6 +31,8 @@
   },
   "homepage": "https://amro-shaaban.github.io/Deutsch-Portal/",
   "devDependencies": {
-    "@biomejs/biome": "2.6.11"
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.11",
+    "@playwright/test": "1.66.0"
   }
 }
