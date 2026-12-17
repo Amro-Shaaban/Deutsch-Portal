@@ -24,6 +24,12 @@ test.describe("DeutschPortal mobile journeys", () => {
       { x: box.x + box.width / 2, y: box.y + box.height / 2 },
     );
     console.log(`menu hit test: ${hit} box=${JSON.stringify(box)}`);
+    await page.evaluate(() => {
+      window.__menuClicks = 0;
+      document.getElementById("menuToggle").addEventListener("click", () => {
+        window.__menuClicks += 1;
+      });
+    });
     await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2);
     console.log(
       `after tap: aria=${await menu.getAttribute("aria-expanded")} class=${await page.locator("#navLinks").getAttribute("class")}`,
@@ -33,7 +39,9 @@ test.describe("DeutschPortal mobile journeys", () => {
       btn.click();
       return btn.getAttribute("aria-expanded");
     });
-    console.log(`after dispatched click: aria=${dispatched}`);
+    console.log(
+      `after dispatched click: aria=${dispatched} clicks=${await page.evaluate(() => window.__menuClicks)}`,
+    );
     await expect(menu).toHaveAttribute("aria-expanded", "true");
     await expect(page.locator("#navLinks")).toHaveClass(/open/);
     await expect(page.locator("#navLinks a", { hasText: "Lernen" })).toBeVisible();
