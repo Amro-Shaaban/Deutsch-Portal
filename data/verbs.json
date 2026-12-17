@@ -1,6 +1,6 @@
 {
   "$schema-note": "entries: id, verb, preposition, case, meaningAr (legacy = meanings.ar), meanings {ar,en,tr,uk}, exampleDe, level/topic, tags, principalParts {praeteritum, partizipII, auxiliary}; optional: form, noun, contrastVerb, transitive, personCase. Validated by tests incl. test/multilingual.test.js.",
-  "count": 244,
+  "count": 538,
   "entries": [
     {
       "id": "level-a-01",
@@ -4289,6 +4289,254 @@
       }
     },
     {
+      "id": "level-b1-40",
+      "verb": "ausfüllen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يملأ (استمارة)",
+      "exampleDe": "Bitte füllen Sie das Formular vollständig aus.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "füllte aus",
+        "partizipII": "ausgefüllt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يملأ (استمارة)",
+        "en": "to fill in / complete",
+        "tr": "doldurmak",
+        "uk": "заповнювати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-41",
+      "verb": "unterschreiben",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يوقّع",
+      "exampleDe": "Sie muss den Vertrag noch unterschreiben.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "unterschrieb",
+        "partizipII": "unterschrieben",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوقّع",
+        "en": "to sign",
+        "tr": "imzalamak",
+        "uk": "підписувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-42",
+      "verb": "einreichen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يقدّم / يسلّم رسميًا",
+      "exampleDe": "Reichen Sie die Unterlagen bitte bis Freitag ein.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "reichte ein",
+        "partizipII": "eingereicht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقدّم / يسلّم رسميًا",
+        "en": "to submit",
+        "tr": "sunmak, teslim etmek",
+        "uk": "подавати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-43",
+      "verb": "abholen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يستلم / يأخذ",
+      "exampleDe": "Ich hole meinen Ausweis morgen im Rathaus ab.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "holte ab",
+        "partizipII": "abgeholt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستلم / يأخذ",
+        "en": "to collect / pick up",
+        "tr": "teslim almak",
+        "uk": "забирати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-44",
+      "verb": "vereinbaren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتفق على / يحدد موعدًا",
+      "exampleDe": "Wir vereinbaren einen Termin für nächste Woche.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "vereinbarte",
+        "partizipII": "vereinbart",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتفق على / يحدد موعدًا",
+        "en": "to arrange / agree on",
+        "tr": "kararlaştırmak",
+        "uk": "домовлятися про"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-45",
+      "verb": "verschieben",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يؤجّل",
+      "exampleDe": "Können wir den Termin auf Montag verschieben?",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "verschob",
+        "partizipII": "verschoben",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤجّل",
+        "en": "to postpone",
+        "tr": "ertelemek",
+        "uk": "переносити"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-46",
+      "verb": "sich krankmelden",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يُبلغ عن مرضه لدى",
+      "exampleDe": "Er meldet sich morgens bei seiner Chefin krank.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "meldete sich krank",
+        "partizipII": "sich krankgemeldet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُبلغ عن مرضه لدى",
+        "en": "to report sick to",
+        "tr": "hastalık bildiriminde bulunmak",
+        "uk": "повідомляти про хворобу"
+      }
+    },
+    {
+      "id": "level-b1-47",
+      "verb": "besichtigen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعاين / يتفقد",
+      "exampleDe": "Am Samstag besichtigen wir eine Wohnung in Fellbach.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "besichtigte",
+        "partizipII": "besichtigt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعاين / يتفقد",
+        "en": "to view / inspect",
+        "tr": "gezip görmek, incelemek",
+        "uk": "оглядати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-48",
+      "verb": "mieten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يستأجر",
+      "exampleDe": "Sie mieten eine kleine Wohnung in der Nähe der Hochschule.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "mietete",
+        "partizipII": "gemietet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستأجر",
+        "en": "to rent",
+        "tr": "kiralamak",
+        "uk": "орендувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-49",
+      "verb": "sich vorstellen",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يقدّم نفسه لدى",
+      "exampleDe": "Morgen stelle ich mich bei einer Firma in Waiblingen vor.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "stellte sich vor",
+        "partizipII": "sich vorgestellt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقدّم نفسه لدى",
+        "en": "to introduce oneself to",
+        "tr": "kendini tanıtmak",
+        "uk": "представлятися"
+      }
+    },
+    {
       "id": "level-b2-24",
       "verb": "sich auseinandersetzen",
       "preposition": "mit",
@@ -4674,6 +4922,352 @@
       }
     },
     {
+      "id": "level-b2-40",
+      "verb": "beantragen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يطلب رسميًا / يتقدم بطلب",
+      "exampleDe": "Sie beantragt eine Beglaubigung ihrer Zeugnisse.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "beantragte",
+        "partizipII": "beantragt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يطلب رسميًا / يتقدم بطلب",
+        "en": "to apply for",
+        "tr": "başvurmak, talep etmek",
+        "uk": "подавати заяву на"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b2-41",
+      "verb": "sich einschreiben",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يسجّل نفسه في",
+      "exampleDe": "Er schreibt sich für den C1-Kurs ein.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "schrieb sich ein",
+        "partizipII": "sich eingeschrieben",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسجّل نفسه في",
+        "en": "to enrol in / register for",
+        "tr": "kaydolmak",
+        "uk": "записуватися на"
+      }
+    },
+    {
+      "id": "level-b2-42",
+      "verb": "anerkennen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعترف بـ / يعتمد رسميًا",
+      "exampleDe": "Die Behörde erkennt das ausländische Zeugnis an.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "erkannte an",
+        "partizipII": "anerkannt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعترف بـ / يعتمد رسميًا",
+        "en": "to recognise officially",
+        "tr": "resmen tanımak",
+        "uk": "офіційно визнавати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b2-43",
+      "verb": "beglaubigen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يصدّق رسميًا",
+      "exampleDe": "Das Rathaus beglaubigt die Kopie des Zertifikats.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "beglaubigte",
+        "partizipII": "beglaubigt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصدّق رسميًا",
+        "en": "to certify officially",
+        "tr": "resmen onaylamak",
+        "uk": "офіційно засвідчувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b2-44",
+      "verb": "nachweisen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يُثبت / يقدّم دليلًا على",
+      "exampleDe": "Sie müssen Ihre Deutschkenntnisse mit einem Zertifikat nachweisen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "wies nach",
+        "partizipII": "nachgewiesen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُثبت / يقدّم دليلًا على",
+        "en": "to prove / provide evidence of",
+        "tr": "kanıtlamak, belgelemek",
+        "uk": "доводити, підтверджувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b2-45",
+      "verb": "sich qualifizieren",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يتأهل لـ",
+      "exampleDe": "Mit dem Abschluss qualifiziert er sich für das duale Studium.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "qualifizierte sich",
+        "partizipII": "sich qualifiziert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتأهل لـ",
+        "en": "to qualify for",
+        "tr": "hak kazanmak, nitelik kazanmak",
+        "uk": "кваліфікуватися для"
+      }
+    },
+    {
+      "id": "level-b2-46",
+      "verb": "sich weiterbilden",
+      "preposition": "in",
+      "case": "Dativ",
+      "meaningAr": "يطوّر نفسه مهنيًا في",
+      "exampleDe": "Sie bildet sich in der Informatik weiter.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "bildete sich weiter",
+        "partizipII": "sich weitergebildet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يطوّر نفسه مهنيًا في",
+        "en": "to train further in",
+        "tr": "kendini geliştirmek",
+        "uk": "підвищувати кваліфікацію в"
+      }
+    },
+    {
+      "id": "level-b2-47",
+      "verb": "betreuen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يرعى / يشرف على",
+      "exampleDe": "Ein Mentor betreut die Studierenden im ersten Semester.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "betreute",
+        "partizipII": "betreut",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرعى / يشرف على",
+        "en": "to supervise / look after",
+        "tr": "ilgilenmek, gözetmek",
+        "uk": "опікуватися, супроводжувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b2-48",
+      "verb": "fördern",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يدعم / يموّل",
+      "exampleDe": "Das Land fördert berufliche Weiterbildung.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "förderte",
+        "partizipII": "gefördert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدعم / يموّل",
+        "en": "to support / fund",
+        "tr": "desteklemek, teşvik etmek",
+        "uk": "підтримувати, фінансувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b2-49",
+      "verb": "sich spezialisieren",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يتخصص في",
+      "exampleDe": "Er spezialisiert sich auf Webentwicklung.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "spezialisierte sich",
+        "partizipII": "sich spezialisiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتخصص في",
+        "en": "to specialise in",
+        "tr": "uzmanlaşmak",
+        "uk": "спеціалізуватися на"
+      }
+    },
+    {
+      "id": "level-b2-50",
+      "verb": "absolvieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يُنهي بنجاح / يجتاز",
+      "exampleDe": "Sie hat den B2-Kurs erfolgreich absolviert.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "absolvierte",
+        "partizipII": "absolviert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُنهي بنجاح / يجتاز",
+        "en": "to complete / graduate from",
+        "tr": "tamamlamak, bitirmek",
+        "uk": "успішно завершувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b2-51",
+      "verb": "einhalten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يلتزم بـ (موعد/مهلة)",
+      "exampleDe": "Bitte halten Sie die Bewerbungsfrist ein.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "hielt ein",
+        "partizipII": "eingehalten",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلتزم بـ (موعد/مهلة)",
+        "en": "to meet / keep to",
+        "tr": "uymak",
+        "uk": "дотримуватися"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b2-52",
+      "verb": "zustimmen",
+      "preposition": "",
+      "case": "Dativ",
+      "meaningAr": "يوافق على",
+      "exampleDe": "Die Firma stimmt dem Vorschlag zu.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "stimmte zu",
+        "partizipII": "zugestimmt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوافق على",
+        "en": "to agree to",
+        "tr": "katılmak, onaylamak",
+        "uk": "погоджуватися з"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b2-53",
+      "verb": "widersprechen",
+      "preposition": "",
+      "case": "Dativ",
+      "meaningAr": "يعترض على / يناقض",
+      "exampleDe": "Sie widerspricht der Entscheidung schriftlich.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "widersprach",
+        "partizipII": "widersprochen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعترض على / يناقض",
+        "en": "to object to / contradict",
+        "tr": "itiraz etmek",
+        "uk": "заперечувати"
+      },
+      "transitive": true
+    },
+    {
       "id": "level-c1-22",
       "verb": "ableiten",
       "preposition": "aus",
@@ -5008,6 +5602,302 @@
         "tr": "-e işaret etmek, atıfta bulunmak",
         "uk": "посилатися на"
       }
+    },
+    {
+      "id": "level-c1-36",
+      "verb": "voraussetzen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يشترط / يفترض مسبقًا",
+      "exampleDe": "Das Studium setzt gute Deutschkenntnisse voraus.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "setzte voraus",
+        "partizipII": "vorausgesetzt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشترط / يفترض مسبقًا",
+        "en": "to require / presuppose",
+        "tr": "gerektirmek, varsaymak",
+        "uk": "передбачати, вимагати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-37",
+      "verb": "gewährleisten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يضمن",
+      "exampleDe": "Die Hochschule gewährleistet eine enge Betreuung.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "gewährleistete",
+        "partizipII": "gewährleistet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يضمن",
+        "en": "to guarantee / ensure",
+        "tr": "garanti etmek, sağlamak",
+        "uk": "гарантувати, забезпечувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-38",
+      "verb": "sicherstellen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يضمن / يتأكد من",
+      "exampleDe": "Bitte stellen Sie sicher, dass alle Unterlagen vollständig sind.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "stellte sicher",
+        "partizipII": "sichergestellt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يضمن / يتأكد من",
+        "en": "to ensure",
+        "tr": "sağlamak, güvence altına almak",
+        "uk": "забезпечувати, гарантувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-39",
+      "verb": "berücksichtigen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يأخذ في الاعتبار",
+      "exampleDe": "Bei der Auswahl berücksichtigen wir auch Berufserfahrung.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "berücksichtigte",
+        "partizipII": "berücksichtigt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يأخذ في الاعتبار",
+        "en": "to take into account",
+        "tr": "dikkate almak",
+        "uk": "враховувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-40",
+      "verb": "hervorheben",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يبرز / يؤكد على",
+      "exampleDe": "Im Gespräch hob sie ihre Programmiererfahrung hervor.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "hob hervor",
+        "partizipII": "hervorgehoben",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبرز / يؤكد على",
+        "en": "to emphasise / highlight",
+        "tr": "vurgulamak",
+        "uk": "підкреслювати, наголошувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-41",
+      "verb": "sich widmen",
+      "preposition": "",
+      "case": "Dativ",
+      "meaningAr": "يكرّس نفسه لـ",
+      "exampleDe": "Nach dem Kurs widmet er sich seinem Portfolio.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "widmete sich",
+        "partizipII": "sich gewidmet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يكرّس نفسه لـ",
+        "en": "to devote oneself to",
+        "tr": "kendini adamak",
+        "uk": "присвячувати себе"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-42",
+      "verb": "sich einarbeiten",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يتأقلم مع عمل/مجال جديد",
+      "exampleDe": "Sie arbeitet sich schnell in das neue Team ein.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "arbeitete sich ein",
+        "partizipII": "sich eingearbeitet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتأقلم مع عمل/مجال جديد",
+        "en": "to familiarise oneself with",
+        "tr": "alışmak, uyum sağlamak",
+        "uk": "входити в роботу, освоюватися в"
+      }
+    },
+    {
+      "id": "level-c1-43",
+      "verb": "sich bewähren",
+      "preposition": "in",
+      "case": "Dativ",
+      "meaningAr": "يثبت كفاءته في",
+      "exampleDe": "Er hat sich im Minijob als zuverlässig bewährt.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "bewährte sich",
+        "partizipII": "sich bewährt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يثبت كفاءته في",
+        "en": "to prove oneself in",
+        "tr": "kendini kanıtlamak",
+        "uk": "добре себе зарекомендувати в"
+      }
+    },
+    {
+      "id": "level-c1-44",
+      "verb": "sich durchsetzen",
+      "preposition": "gegen",
+      "case": "Akkusativ",
+      "meaningAr": "يفرض نفسه / يتغلب على",
+      "exampleDe": "Gegen viele Bewerber setzte sie sich mit Erfahrung durch.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "setzte sich durch",
+        "partizipII": "sich durchgesetzt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفرض نفسه / يتغلب على",
+        "en": "to prevail against",
+        "tr": "kendini kabul ettirmek",
+        "uk": "утверджуватися, перемагати"
+      }
+    },
+    {
+      "id": "level-c1-45",
+      "verb": "sich verständigen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتفاهم مع",
+      "exampleDe": "Mit Kunden verständigt er sich auf Deutsch.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "verständigte sich",
+        "partizipII": "sich verständigt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتفاهم مع",
+        "en": "to communicate / reach understanding with",
+        "tr": "anlaşmak, iletişim kurmak",
+        "uk": "порозумітися з"
+      }
+    },
+    {
+      "id": "level-c1-46",
+      "verb": "geltend machen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يطالب بحق / يتمسك بـ",
+      "exampleDe": "Sie macht ihren Anspruch auf Förderung geltend.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "machte geltend",
+        "partizipII": "geltend gemacht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يطالب بحق / يتمسك بـ",
+        "en": "to assert / claim",
+        "tr": "ileri sürmek, talep etmek",
+        "uk": "заявляти про право, вимагати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-47",
+      "verb": "in Anspruch nehmen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يستفيد من / يستخدم حقًا أو خدمة",
+      "exampleDe": "Studierende können eine Beratung in Anspruch nehmen.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "nahm in Anspruch",
+        "partizipII": "in Anspruch genommen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستفيد من / يستخدم حقًا أو خدمة",
+        "en": "to make use of / claim",
+        "tr": "yararlanmak, kullanmak",
+        "uk": "користуватися, скористатися"
+      },
+      "transitive": true
     },
     {
       "id": "level-c2-10",
@@ -5880,6 +6770,6381 @@
         "en": "to apply for a job — but sich bewerben bei: to apply to an organisation/employer",
         "tr": "bir işe başvurmak (sich bewerben bei: bir kuruma başvurmak)",
         "uk": "подаватися на посаду — на відміну від sich bewerben bei: подаватися до організації"
+      }
+    },
+    {
+      "id": "level-a-35",
+      "verb": "einkaufen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتسوّق / يشتري احتياجات",
+      "exampleDe": "Am Samstag kaufe ich Lebensmittel für die ganze Woche ein.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "kaufte ein",
+        "partizipII": "eingekauft",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتسوّق / يشتري احتياجات",
+        "en": "to shop for / buy groceries",
+        "tr": "alışveriş yapmak / satın almak",
+        "uk": "купувати продукти / робити покупки"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-a-36",
+      "verb": "bezahlen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يدفع",
+      "exampleDe": "Kann ich die Rechnung mit Karte bezahlen?",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "bezahlte",
+        "partizipII": "bezahlt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدفع",
+        "en": "to pay",
+        "tr": "ödemek",
+        "uk": "платити"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-a-37",
+      "verb": "bestellen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يطلب",
+      "exampleDe": "Wir bestellen zwei Kaffee und ein Stück Kuchen.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "bestellte",
+        "partizipII": "bestellt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يطلب",
+        "en": "to order",
+        "tr": "sipariş etmek",
+        "uk": "замовляти"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-a-38",
+      "verb": "reservieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يحجز",
+      "exampleDe": "Ich reserviere einen Tisch für vier Personen.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "reservierte",
+        "partizipII": "reserviert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحجز",
+        "en": "to reserve / book",
+        "tr": "rezervasyon yapmak / ayırtmak",
+        "uk": "бронювати / резервувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-a-39",
+      "verb": "abfahren",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يغادر / ينطلق من",
+      "exampleDe": "Der Zug fährt von Gleis drei ab.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "fuhr ab",
+        "partizipII": "abgefahren",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يغادر / ينطلق من",
+        "en": "to depart from",
+        "tr": "-den hareket etmek / kalkmak",
+        "uk": "відправлятися з"
+      }
+    },
+    {
+      "id": "level-a-40",
+      "verb": "einsteigen",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يركب / يصعد إلى",
+      "exampleDe": "Bitte steigen Sie schnell in den Bus ein.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "stieg ein",
+        "partizipII": "eingestiegen",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يركب / يصعد إلى",
+        "en": "to get on / board",
+        "tr": "-e binmek",
+        "uk": "сідати в (транспорт)"
+      }
+    },
+    {
+      "id": "level-a-41",
+      "verb": "umsteigen",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يبدّل وسيلة المواصلات إلى",
+      "exampleDe": "In Stuttgart steige ich in die S-Bahn um.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "stieg um",
+        "partizipII": "umgestiegen",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يبدّل وسيلة المواصلات إلى",
+        "en": "to change / transfer to",
+        "tr": "aktarma yapmak / -e geçmek",
+        "uk": "пересідати на"
+      }
+    },
+    {
+      "id": "level-a-42",
+      "verb": "sich verspäten",
+      "preposition": "um",
+      "case": "Akkusativ",
+      "meaningAr": "يتأخر بمقدار",
+      "exampleDe": "Der Bus verspätet sich um zehn Minuten.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "verspätete sich",
+        "partizipII": "sich verspätet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتأخر بمقدار",
+        "en": "to be delayed by",
+        "tr": "-lik gecikmek",
+        "uk": "запізнюватися на"
+      }
+    },
+    {
+      "id": "level-a-43",
+      "verb": "sich ausruhen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يستريح من",
+      "exampleDe": "Nach der Arbeit ruhe ich mich von dem langen Tag aus.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "ruhte sich aus",
+        "partizipII": "sich ausgeruht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستريح من",
+        "en": "to rest from / recover from",
+        "tr": "-den dinlenmek",
+        "uk": "відпочивати від"
+      }
+    },
+    {
+      "id": "level-a-44",
+      "verb": "wehtun",
+      "preposition": "",
+      "case": "Dativ",
+      "meaningAr": "يؤلم",
+      "exampleDe": "Mein Rücken tut mir heute weh.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "tat weh",
+        "partizipII": "wehgetan",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤلم",
+        "en": "to hurt / ache",
+        "tr": "ağrımak / acımak",
+        "uk": "боліти"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-a-45",
+      "verb": "anrufen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتصل هاتفيًا بـ",
+      "exampleDe": "Ich rufe dich heute Abend an.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "rief an",
+        "partizipII": "angerufen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتصل هاتفيًا بـ",
+        "en": "to call (on the phone)",
+        "tr": "telefonla aramak",
+        "uk": "телефонувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-a-46",
+      "verb": "mitbringen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يحضر معه",
+      "exampleDe": "Bringst du bitte deinen Ausweis mit?",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "brachte mit",
+        "partizipII": "mitgebracht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحضر معه",
+        "en": "to bring along",
+        "tr": "yanında getirmek",
+        "uk": "приносити з собою"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-a-47",
+      "verb": "zurückgeben",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعيد / يرجّع",
+      "exampleDe": "Ich gebe das Buch morgen in der Bibliothek zurück.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "gab zurück",
+        "partizipII": "zurückgegeben",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعيد / يرجّع",
+        "en": "to return / give back",
+        "tr": "geri vermek / iade etmek",
+        "uk": "повертати / віддавати назад"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-a-48",
+      "verb": "umtauschen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يستبدل",
+      "exampleDe": "Kann ich diese Jacke gegen eine größere Größe umtauschen?",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "tauschte um",
+        "partizipII": "umgetauscht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستبدل",
+        "en": "to exchange",
+        "tr": "değiştirmek / değişim yapmak",
+        "uk": "обмінювати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-a-49",
+      "verb": "sich anziehen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يلبس / يرتدي ملابسه",
+      "exampleDe": "Zieh dich warm an, es ist kalt draußen.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "zog sich an",
+        "partizipII": "sich angezogen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلبس / يرتدي ملابسه",
+        "en": "to get dressed",
+        "tr": "giyinmek",
+        "uk": "одягатися"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-a-50",
+      "verb": "aufräumen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يرتّب / ينظّم",
+      "exampleDe": "Am Wochenende räume ich mein Zimmer auf.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "räumte auf",
+        "partizipII": "aufgeräumt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرتّب / ينظّم",
+        "en": "to tidy up",
+        "tr": "toplamak / düzenlemek",
+        "uk": "прибирати / наводити лад"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-a-51",
+      "verb": "putzen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "ينظّف",
+      "exampleDe": "Ich putze die Küche nach dem Kochen.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "putzte",
+        "partizipII": "geputzt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينظّف",
+        "en": "to clean",
+        "tr": "temizlemek",
+        "uk": "чистити / прибирати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-a-52",
+      "verb": "sich beeilen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يستعجل في",
+      "exampleDe": "Beeil dich mit dem Frühstück, der Bus kommt gleich.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "beeilte sich",
+        "partizipII": "sich beeilt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستعجل في",
+        "en": "to hurry with",
+        "tr": "-de acele etmek",
+        "uk": "поспішати з"
+      }
+    },
+    {
+      "id": "level-c2-18",
+      "verb": "sich eingestehen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعترف لنفسه بـ",
+      "exampleDe": "Er musste sich eingestehen, dass er einen Fehler gemacht hatte.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "gestand sich ein",
+        "partizipII": "sich eingestanden",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعترف لنفسه بـ",
+        "en": "to admit to oneself",
+        "tr": "kendine itiraf etmek",
+        "uk": "зізнаватися собі"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c2-19",
+      "verb": "zugestehen",
+      "preposition": "",
+      "case": "Dativ",
+      "meaningAr": "يقرّ لشخص بـ / يعترف له بـ",
+      "exampleDe": "Man muss ihm zugestehen, dass er sich große Mühe gegeben hat.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "gestand zu",
+        "partizipII": "zugestanden",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقرّ لشخص بـ / يعترف له بـ",
+        "en": "to concede / grant someone",
+        "tr": "birine hak vermek / kabul etmek",
+        "uk": "визнавати за кимось"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c2-20",
+      "verb": "abwägen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يوازن بين / يزن بعناية",
+      "exampleDe": "Vor der Entscheidung wägt sie alle Vor- und Nachteile ab.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "wog ab",
+        "partizipII": "abgewogen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوازن بين / يزن بعناية",
+        "en": "to weigh up",
+        "tr": "tartmak / dikkatle değerlendirmek",
+        "uk": "зважувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c2-21",
+      "verb": "hinterfragen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يشكّك في / يفحص نقديًا",
+      "exampleDe": "Gute Wissenschaft hinterfragt auch scheinbar sichere Annahmen.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "hinterfragte",
+        "partizipII": "hinterfragt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشكّك في / يفحص نقديًا",
+        "en": "to question critically",
+        "tr": "sorgulamak / eleştirel incelemek",
+        "uk": "ставити під сумнів / критично перевіряти"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c2-22",
+      "verb": "relativieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يضع في سياقه / يقلّل من إطلاقه",
+      "exampleDe": "Diese neuen Daten relativieren die frühere Einschätzung.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "relativierte",
+        "partizipII": "relativiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يضع في سياقه / يقلّل من إطلاقه",
+        "en": "to put into perspective / qualify",
+        "tr": "göreceleştirmek / bağlama oturtmak",
+        "uk": "релятивізувати / ставити в контекст"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c2-23",
+      "verb": "sich distanzieren",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "ينأى بنفسه عن / يتبرأ من",
+      "exampleDe": "Die Partei distanzierte sich klar von dieser Aussage.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "distanzierte sich",
+        "partizipII": "sich distanziert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينأى بنفسه عن / يتبرأ من",
+        "en": "to distance oneself from",
+        "tr": "-den uzak durmak / mesafe koymak",
+        "uk": "дистанціюватися від"
+      }
+    },
+    {
+      "id": "level-c2-24",
+      "verb": "sich identifizieren",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتماهى مع / يشعر بالانتماء إلى",
+      "exampleDe": "Viele junge Menschen identifizieren sich mit dieser Bewegung.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "identifizierte sich",
+        "partizipII": "sich identifiziert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتماهى مع / يشعر بالانتماء إلى",
+        "en": "to identify with",
+        "tr": "ile özdeşleşmek",
+        "uk": "ототожнювати себе з"
+      }
+    },
+    {
+      "id": "level-c2-25",
+      "verb": "sich niederschlagen",
+      "preposition": "in",
+      "case": "Dativ",
+      "meaningAr": "ينعكس في / يظهر أثره في",
+      "exampleDe": "Die steigenden Kosten schlagen sich in den Preisen nieder.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "schlug sich nieder",
+        "partizipII": "sich niedergeschlagen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينعكس في / يظهر أثره في",
+        "en": "to be reflected in",
+        "tr": "-de kendini göstermek / yansımak",
+        "uk": "відображатися в / позначатися на"
+      }
+    },
+    {
+      "id": "level-c2-26",
+      "verb": "sich durchringen",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يُقنع نفسه أخيرًا بـ / يحسم أمره",
+      "exampleDe": "Nach langem Zögern rang sie sich zu einer klaren Entscheidung durch.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "rang sich durch",
+        "partizipII": "sich durchgerungen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُقنع نفسه أخيرًا بـ / يحسم أمره",
+        "en": "to bring oneself to do something",
+        "tr": "kendini zorlayarak karar vermek",
+        "uk": "змусити себе наважитися на"
+      }
+    },
+    {
+      "id": "level-c2-27",
+      "verb": "obliegen",
+      "preposition": "",
+      "case": "Dativ",
+      "meaningAr": "يقع على عاتق / يكون من مسؤولية",
+      "exampleDe": "Die Aufsicht über das Projekt obliegt der Abteilungsleiterin.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "oblag",
+        "partizipII": "oblegen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقع على عاتق / يكون من مسؤولية",
+        "en": "to be incumbent on / be the responsibility of",
+        "tr": "-e ait olmak / sorumluluğunda olmak",
+        "uk": "лежати на / бути обов’язком"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c2-28",
+      "verb": "sich entziehen",
+      "preposition": "",
+      "case": "Dativ",
+      "meaningAr": "يتهرّب من / يفلت من",
+      "exampleDe": "Niemand kann sich dieser Verantwortung entziehen.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "entzog sich",
+        "partizipII": "sich entzogen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتهرّب من / يفلت من",
+        "en": "to evade / escape",
+        "tr": "-den kaçınmak / sıyrılmak",
+        "uk": "ухилятися від"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c2-29",
+      "verb": "Rechnung tragen",
+      "preposition": "",
+      "case": "Dativ",
+      "meaningAr": "يراعي / يأخذ في الحسبان",
+      "exampleDe": "Der Plan trägt den Bedürfnissen älterer Menschen Rechnung.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "trug Rechnung",
+        "partizipII": "Rechnung getragen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يراعي / يأخذ في الحسبان",
+        "en": "to take into account",
+        "tr": "dikkate almak / gözetmek",
+        "uk": "враховувати / брати до уваги"
+      },
+      "transitive": true
+    },
+    {
+      "id": "it-14",
+      "verb": "beheben",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يصلح / يزيل خللًا",
+      "exampleDe": "Wir beheben den Fehler im nächsten Update.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "principalParts": {
+        "praeteritum": "behob",
+        "partizipII": "behoben",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصلح / يزيل خللًا",
+        "en": "to fix / resolve (a bug or fault)",
+        "tr": "gidermek / düzeltmek",
+        "uk": "усувати / виправляти (помилку)"
+      },
+      "transitive": true
+    },
+    {
+      "id": "it-15",
+      "verb": "bereitstellen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يوفّر / يتيح",
+      "exampleDe": "Das System stellt die Daten für alle Nutzer bereit.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "principalParts": {
+        "praeteritum": "stellte bereit",
+        "partizipII": "bereitgestellt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوفّر / يتيح",
+        "en": "to provide / make available",
+        "tr": "sağlamak / kullanıma sunmak",
+        "uk": "надавати / робити доступним"
+      },
+      "transitive": true
+    },
+    {
+      "id": "it-16",
+      "verb": "verschlüsseln",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يشفّر",
+      "exampleDe": "Die App verschlüsselt alle Nachrichten automatisch.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "principalParts": {
+        "praeteritum": "verschlüsselte",
+        "partizipII": "verschlüsselt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشفّر",
+        "en": "to encrypt",
+        "tr": "şifrelemek",
+        "uk": "шифрувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "it-17",
+      "verb": "sich authentifizieren",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتحقق من هويته بـ",
+      "exampleDe": "Nutzer authentifizieren sich mit einem Passwort und einem Code.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "principalParts": {
+        "praeteritum": "authentifizierte sich",
+        "partizipII": "sich authentifiziert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتحقق من هويته بـ",
+        "en": "to authenticate with",
+        "tr": "ile kimlik doğrulamak",
+        "uk": "автентифікуватися за допомогою"
+      }
+    },
+    {
+      "id": "it-18",
+      "verb": "aktualisieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يحدّث",
+      "exampleDe": "Bitte aktualisieren Sie die App auf die neueste Version.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "principalParts": {
+        "praeteritum": "aktualisierte",
+        "partizipII": "aktualisiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحدّث",
+        "en": "to update",
+        "tr": "güncellemek",
+        "uk": "оновлювати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "it-19",
+      "verb": "sichern",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يحفظ نسخة احتياطية من / يؤمّن",
+      "exampleDe": "Sichern Sie Ihre Dateien regelmäßig auf einer externen Festplatte.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "principalParts": {
+        "praeteritum": "sicherte",
+        "partizipII": "gesichert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحفظ نسخة احتياطية من / يؤمّن",
+        "en": "to back up / secure",
+        "tr": "yedeklemek / güvenceye almak",
+        "uk": "створювати резервну копію / захищати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-50",
+      "verb": "zurückrufen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعاود الاتصال بـ",
+      "exampleDe": "Ich rufe Sie nach der Besprechung zurück.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "rief zurück",
+        "partizipII": "zurückgerufen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعاود الاتصال بـ",
+        "en": "to call back",
+        "tr": "geri aramak",
+        "uk": "передзвонити"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-51",
+      "verb": "weiterleiten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يحوّل / يمرّر رسالة",
+      "exampleDe": "Bitte leiten Sie die E-Mail an das Team weiter.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "leitete weiter",
+        "partizipII": "weitergeleitet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحوّل / يمرّر رسالة",
+        "en": "to forward",
+        "tr": "iletmek",
+        "uk": "переслати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-52",
+      "verb": "besprechen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يناقش",
+      "exampleDe": "Wir besprechen den Plan morgen im Team.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "besprach",
+        "partizipII": "besprochen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يناقش",
+        "en": "to discuss",
+        "tr": "görüşmek / konuşmak",
+        "uk": "обговорити"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-53",
+      "verb": "absagen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يلغي موعدًا",
+      "exampleDe": "Er musste den Termin wegen Krankheit absagen.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "sagte ab",
+        "partizipII": "abgesagt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلغي موعدًا",
+        "en": "to cancel",
+        "tr": "iptal etmek",
+        "uk": "скасувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-54",
+      "verb": "zusagen",
+      "preposition": "",
+      "case": "Dativ",
+      "meaningAr": "يؤكد الحضور / يوافق لشخص",
+      "exampleDe": "Ich habe dem Team für Freitag zugesagt.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "sagte zu",
+        "partizipII": "zugesagt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤكد الحضور / يوافق لشخص",
+        "en": "to confirm attendance / agree",
+        "tr": "katılmayı onaylamak",
+        "uk": "підтвердити участь"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-55",
+      "verb": "einziehen",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "ينتقل للسكن في",
+      "exampleDe": "Nächsten Monat ziehen wir in eine Wohnung in Fellbach ein.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "zog ein",
+        "partizipII": "eingezogen",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "ينتقل للسكن في",
+        "en": "to move into",
+        "tr": "taşınmak",
+        "uk": "вселитися в"
+      }
+    },
+    {
+      "id": "level-b1-56",
+      "verb": "ausziehen",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "ينتقل من السكن",
+      "exampleDe": "Sie zieht Ende Mai aus der alten Wohnung aus.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "zog aus",
+        "partizipII": "ausgezogen",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "ينتقل من السكن",
+        "en": "to move out of",
+        "tr": "evden taşınmak",
+        "uk": "виїхати з"
+      }
+    },
+    {
+      "id": "level-b1-57",
+      "verb": "verschreiben",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يصف دواءً",
+      "exampleDe": "Die Ärztin verschreibt ihm ein Medikament gegen Schmerzen.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "verschrieb",
+        "partizipII": "verschrieben",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصف دواءً",
+        "en": "to prescribe",
+        "tr": "reçete yazmak",
+        "uk": "призначити ліки"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-58",
+      "verb": "lüften",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يهوّي",
+      "exampleDe": "Bitte lüften Sie das Zimmer jeden Morgen zehn Minuten.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "lüftete",
+        "partizipII": "gelüftet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يهوّي",
+        "en": "to air / ventilate",
+        "tr": "havalandırmak",
+        "uk": "провітрити"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b1-59",
+      "verb": "sich lohnen",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يستحق من أجل",
+      "exampleDe": "Der Kurs lohnt sich für deine berufliche Zukunft.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "lohnte sich",
+        "partizipII": "sich gelohnt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستحق من أجل",
+        "en": "to be worthwhile for",
+        "tr": "için değmek",
+        "uk": "бути вартим заради"
+      }
+    },
+    {
+      "id": "level-b2-54",
+      "verb": "sich äußern",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يعلّق على / يعبّر عن رأيه في",
+      "exampleDe": "Niemand äußerte sich zu dem Vorschlag in der Besprechung.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "äußerte sich",
+        "partizipII": "sich geäußert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعلّق على / يعبّر عن رأيه في",
+        "en": "to comment on",
+        "tr": "hakkında görüş bildirmek",
+        "uk": "висловитися щодо"
+      }
+    },
+    {
+      "id": "level-b2-55",
+      "verb": "sich festlegen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يحسم موقفه بشأن / يلتزم بـ",
+      "exampleDe": "Wir müssen uns heute auf einen Termin festlegen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "legte sich fest",
+        "partizipII": "sich festgelegt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحسم موقفه بشأن / يلتزم بـ",
+        "en": "to commit to",
+        "tr": "kararını kesinleştirmek",
+        "uk": "остаточно визначитися щодо"
+      }
+    },
+    {
+      "id": "level-b2-56",
+      "verb": "delegieren",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يفوّض إلى",
+      "exampleDe": "Sie delegiert die Aufgabe an einen Kollegen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "delegierte",
+        "partizipII": "delegiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفوّض إلى",
+        "en": "to delegate to",
+        "tr": "devretmek",
+        "uk": "делегувати"
+      }
+    },
+    {
+      "id": "level-b2-57",
+      "verb": "priorisieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يرتّب حسب الأولوية",
+      "exampleDe": "Im Projekt priorisieren wir die wichtigsten Aufgaben.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "priorisierte",
+        "partizipII": "priorisiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرتّب حسب الأولوية",
+        "en": "to prioritise",
+        "tr": "önceliklendirmek",
+        "uk": "визначати пріоритети"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b2-58",
+      "verb": "sich einbringen",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يشارك بفاعلية في",
+      "exampleDe": "Er bringt sich mit guten Ideen in das Projekt ein.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "brachte sich ein",
+        "partizipII": "sich eingebracht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشارك بفاعلية في",
+        "en": "to contribute actively to",
+        "tr": "aktif katkı sunmak",
+        "uk": "активно долучатися до"
+      }
+    },
+    {
+      "id": "level-b2-59",
+      "verb": "sich rechtfertigen",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يبرّر موقفه بشأن",
+      "exampleDe": "Er musste sich für die Verspätung rechtfertigen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "rechtfertigte sich",
+        "partizipII": "sich gerechtfertigt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبرّر موقفه بشأن",
+        "en": "to justify oneself for",
+        "tr": "kendini haklı çıkarmak",
+        "uk": "виправдовуватися за"
+      }
+    },
+    {
+      "id": "level-b2-60",
+      "verb": "beanstanden",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعترض على عيب / يشتكي من",
+      "exampleDe": "Wir beanstanden die fehlerhafte Rechnung schriftlich.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "beanstandete",
+        "partizipII": "beanstandet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعترض على عيب / يشتكي من",
+        "en": "to object to / complain about a defect",
+        "tr": "kusura itiraz etmek",
+        "uk": "оскаржити недолік"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b2-61",
+      "verb": "verlängern",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يمدّد",
+      "exampleDe": "Sie verlängert den Mietvertrag um ein Jahr.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "verlängerte",
+        "partizipII": "verlängert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يمدّد",
+        "en": "to extend",
+        "tr": "uzatmak",
+        "uk": "продовжити"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-b2-62",
+      "verb": "sich versichern",
+      "preposition": "gegen",
+      "case": "Akkusativ",
+      "meaningAr": "يؤمّن نفسه ضد",
+      "exampleDe": "Viele versichern sich gegen Schäden in der Wohnung.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "versicherte sich",
+        "partizipII": "sich versichert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤمّن نفسه ضد",
+        "en": "to insure oneself against",
+        "tr": "sigortalanmak",
+        "uk": "застрахуватися від"
+      }
+    },
+    {
+      "id": "level-b2-63",
+      "verb": "sich einstellen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يهيّئ نفسه لـ / يتأقلم مع",
+      "exampleDe": "Das Team stellt sich auf neue Arbeitszeiten ein.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "stellte sich ein",
+        "partizipII": "sich eingestellt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يهيّئ نفسه لـ / يتأقلم مع",
+        "en": "to prepare / adjust to",
+        "tr": "kendini hazırlamak / uyum sağlamak",
+        "uk": "налаштуватися на"
+      }
+    },
+    {
+      "id": "level-b2-64",
+      "verb": "sich abmelden",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يلغي تسجيله من",
+      "exampleDe": "Sie meldet sich von dem Newsletter ab.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "meldete sich ab",
+        "partizipII": "sich abgemeldet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلغي تسجيله من",
+        "en": "to deregister / unsubscribe from",
+        "tr": "kaydını sildirmek",
+        "uk": "відписатися від"
+      }
+    },
+    {
+      "id": "level-b2-65",
+      "verb": "sich ummelden",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يغيّر عنوان تسجيله لدى",
+      "exampleDe": "Nach dem Umzug meldet sie sich beim Bürgerbüro um.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "meldete sich um",
+        "partizipII": "sich umgemeldet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يغيّر عنوان تسجيله لدى",
+        "en": "to re-register an address with",
+        "tr": "adres kaydını değiştirmek",
+        "uk": "перереєструватися за новою адресою"
+      }
+    },
+    {
+      "id": "level-b2-66",
+      "verb": "sich zurechtfinden",
+      "preposition": "in",
+      "case": "Dativ",
+      "meaningAr": "يعرف طريقه / يتأقلم في",
+      "exampleDe": "Er findet sich in der neuen Stadt schon gut zurecht.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "fand sich zurecht",
+        "partizipII": "sich zurechtgefunden",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعرف طريقه / يتأقلم في",
+        "en": "to find one’s way around",
+        "tr": "yolunu bulmak / uyum sağlamak",
+        "uk": "орієнтуватися в"
+      }
+    },
+    {
+      "id": "level-b2-67",
+      "verb": "sich behandeln lassen",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يتلقى العلاج لدى",
+      "exampleDe": "Sie lässt sich bei einer Fachärztin behandeln.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "ließ sich behandeln",
+        "partizipII": "sich behandeln lassen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتلقى العلاج لدى",
+        "en": "to receive treatment from",
+        "tr": "tedavi görmek",
+        "uk": "лікуватися у"
+      }
+    },
+    {
+      "id": "level-c1-48",
+      "verb": "darlegen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعرض / يشرح بوضوح",
+      "exampleDe": "Im Aufsatz legt er seine Position klar dar.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "legte dar",
+        "partizipII": "dargelegt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعرض / يشرح بوضوح",
+        "en": "to set out / explain",
+        "tr": "ortaya koymak",
+        "uk": "викласти"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-49",
+      "verb": "aufzeigen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يُظهر / يبيّن",
+      "exampleDe": "Die Studie zeigt deutliche Unterschiede auf.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "zeigte auf",
+        "partizipII": "aufgezeigt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُظهر / يبيّن",
+        "en": "to demonstrate / show",
+        "tr": "göstermek / ortaya koymak",
+        "uk": "показати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-50",
+      "verb": "belegen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يدعم بالأدلة",
+      "exampleDe": "Sie belegt ihre These mit aktuellen Daten.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "belegte",
+        "partizipII": "belegt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدعم بالأدلة",
+        "en": "to substantiate",
+        "tr": "kanıtlamak / desteklemek",
+        "uk": "підтвердити доказами"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-51",
+      "verb": "widerlegen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يدحض",
+      "exampleDe": "Die Ergebnisse widerlegen die ursprüngliche Annahme.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "widerlegte",
+        "partizipII": "widerlegt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدحض",
+        "en": "to refute",
+        "tr": "çürütmek",
+        "uk": "спростувати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-52",
+      "verb": "entkräften",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يُضعف / يبطل حجة",
+      "exampleDe": "Neue Daten entkräften das Hauptargument.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "entkräftete",
+        "partizipII": "entkräftet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُضعف / يبطل حجة",
+        "en": "to invalidate / weaken an argument",
+        "tr": "geçersiz kılmak / zayıflatmak",
+        "uk": "послабити аргумент"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-53",
+      "verb": "veranschaulichen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يوضّح بمثال",
+      "exampleDe": "Ein Beispiel veranschaulicht den Zusammenhang.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "veranschaulichte",
+        "partizipII": "veranschaulicht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوضّح بمثال",
+        "en": "to illustrate",
+        "tr": "örnekle açıklamak",
+        "uk": "проілюструвати"
+      },
+      "transitive": true
+    },
+    {
+      "id": "level-c1-54",
+      "verb": "differenzieren",
+      "preposition": "zwischen",
+      "case": "Dativ",
+      "meaningAr": "يميّز بين",
+      "exampleDe": "Man muss zwischen Ursache und Wirkung differenzieren.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "differenzierte",
+        "partizipII": "differenziert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يميّز بين",
+        "en": "to differentiate between",
+        "tr": "arasında ayrım yapmak",
+        "uk": "розрізняти між"
+      }
+    },
+    {
+      "id": "level-c1-55",
+      "verb": "sich orientieren",
+      "preposition": "an",
+      "case": "Dativ",
+      "meaningAr": "يسترشد بـ / يستند إلى",
+      "exampleDe": "Die Bewertung orientiert sich an klaren Kriterien.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "orientierte sich",
+        "partizipII": "sich orientiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسترشد بـ / يستند إلى",
+        "en": "to orient oneself by",
+        "tr": "göre yönelmek / ölçü almak",
+        "uk": "орієнтуватися на"
+      }
+    },
+    {
+      "id": "level-c1-56",
+      "verb": "sich messen",
+      "preposition": "an",
+      "case": "Dativ",
+      "meaningAr": "يُقاس وفقًا لـ",
+      "exampleDe": "Der Erfolg misst sich an den vereinbarten Zielen.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "maß sich",
+        "partizipII": "sich gemessen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُقاس وفقًا لـ",
+        "en": "to be measured against",
+        "tr": "göre ölçülmek",
+        "uk": "вимірюватися за"
+      }
+    },
+    {
+      "id": "level-c1-57",
+      "verb": "sich herleiten",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "يُشتق / ينشأ من",
+      "exampleDe": "Der Begriff leitet sich aus dem Lateinischen her.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "leitete sich her",
+        "partizipII": "sich hergeleitet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُشتق / ينشأ من",
+        "en": "to derive from",
+        "tr": "türemek / kaynaklanmak",
+        "uk": "походити з"
+      }
+    },
+    {
+      "id": "level-c1-58",
+      "verb": "sich manifestieren",
+      "preposition": "in",
+      "case": "Dativ",
+      "meaningAr": "يتجلّى في",
+      "exampleDe": "Der Wandel manifestiert sich in neuen Arbeitsformen.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "manifestierte sich",
+        "partizipII": "sich manifestiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتجلّى في",
+        "en": "to manifest itself in",
+        "tr": "kendini göstermek",
+        "uk": "проявлятися в"
+      }
+    },
+    {
+      "id": "level-c1-59",
+      "verb": "sich einordnen",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يندرج ضمن",
+      "exampleDe": "Der Ansatz ordnet sich in die aktuelle Forschung ein.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "ordnete sich ein",
+        "partizipII": "sich eingeordnet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يندرج ضمن",
+        "en": "to fit within",
+        "tr": "içinde yer almak",
+        "uk": "вписуватися в"
+      }
+    },
+    {
+      "id": "it-20",
+      "verb": "debuggen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يصحّح أخطاء البرمجيات",
+      "exampleDe": "Wir debuggen die Anwendung, bis der Fehler gefunden ist.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "debuggte",
+        "partizipII": "debuggt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصحّح أخطاء البرمجيات",
+        "en": "to debug",
+        "tr": "hata ayıklamak",
+        "uk": "налагоджувати / виправляти помилки"
+      }
+    },
+    {
+      "id": "it-21",
+      "verb": "testen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يختبر",
+      "exampleDe": "Sie testet die neue Funktion auf dem Handy.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "testete",
+        "partizipII": "getestet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يختبر",
+        "en": "to test",
+        "tr": "test etmek",
+        "uk": "тестувати"
+      }
+    },
+    {
+      "id": "it-22",
+      "verb": "versionieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يدير إصدارات الكود",
+      "exampleDe": "Wir versionieren den Code mit Git.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "versionierte",
+        "partizipII": "versioniert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدير إصدارات الكود",
+        "en": "to version / put under version control",
+        "tr": "sürümlemek",
+        "uk": "керувати версіями"
+      }
+    },
+    {
+      "id": "it-23",
+      "verb": "automatisieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يؤتمت",
+      "exampleDe": "Das Skript automatisiert die tägliche Sicherung.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "automatisierte",
+        "partizipII": "automatisiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤتمت",
+        "en": "to automate",
+        "tr": "otomatikleştirmek",
+        "uk": "автоматизувати"
+      }
+    },
+    {
+      "id": "it-24",
+      "verb": "löschen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يحذف",
+      "exampleDe": "Bitte lösche die alte Datei aus dem Ordner.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "löschte",
+        "partizipII": "gelöscht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحذف",
+        "en": "to delete",
+        "tr": "silmek",
+        "uk": "видаляти"
+      }
+    },
+    {
+      "id": "it-25",
+      "verb": "wiederherstellen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يستعيد / يسترجع",
+      "exampleDe": "Nach dem Ausfall stellen wir die Daten wieder her.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "stellte wieder her",
+        "partizipII": "wiederhergestellt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستعيد / يسترجع",
+        "en": "to restore",
+        "tr": "geri yüklemek",
+        "uk": "відновлювати"
+      }
+    },
+    {
+      "id": "it-26",
+      "verb": "migrieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يرحّل البيانات / النظام",
+      "exampleDe": "Wir migrieren die Datenbank auf einen neuen Server.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "migrierte",
+        "partizipII": "migriert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرحّل البيانات / النظام",
+        "en": "to migrate (data/system)",
+        "tr": "taşımak / göç ettirmek",
+        "uk": "переносити / мігрувати"
+      }
+    },
+    {
+      "id": "it-27",
+      "verb": "skalieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يوسّع نطاق النظام",
+      "exampleDe": "Die Plattform lässt sich bei mehr Nutzern leicht skalieren.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "skalierte",
+        "partizipII": "skaliert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوسّع نطاق النظام",
+        "en": "to scale",
+        "tr": "ölçeklendirmek",
+        "uk": "масштабувати"
+      }
+    },
+    {
+      "id": "it-28",
+      "verb": "überwachen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يراقب النظام",
+      "exampleDe": "Ein Dashboard überwacht die Auslastung der Server.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "überwachte",
+        "partizipII": "überwacht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يراقب النظام",
+        "en": "to monitor",
+        "tr": "izlemek / gözetlemek",
+        "uk": "моніторити"
+      }
+    },
+    {
+      "id": "it-29",
+      "verb": "dokumentieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يوثّق",
+      "exampleDe": "Bitte dokumentiere die Schnittstelle für das Team.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "dokumentierte",
+        "partizipII": "dokumentiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوثّق",
+        "en": "to document",
+        "tr": "belgelemek",
+        "uk": "документувати"
+      }
+    },
+    {
+      "id": "it-30",
+      "verb": "sich synchronisieren",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتزامن مع",
+      "exampleDe": "Das Handy synchronisiert sich mit dem Kalender.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "principalParts": {
+        "praeteritum": "synchronisierte sich",
+        "partizipII": "sich synchronisiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتزامن مع",
+        "en": "to synchronise with",
+        "tr": "senkronize olmak",
+        "uk": "синхронізуватися з"
+      }
+    },
+    {
+      "id": "it-31",
+      "verb": "ausrollen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يطلق تحديثًا تدريجيًا",
+      "exampleDe": "Wir rollen das Update zuerst für wenige Nutzer aus.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "rollte aus",
+        "partizipII": "ausgerollt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يطلق تحديثًا تدريجيًا",
+        "en": "to roll out / deploy",
+        "tr": "dağıtmak / yayına almak",
+        "uk": "розгортати / впроваджувати"
+      }
+    },
+    {
+      "id": "eng-12",
+      "verb": "anschließen",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يوصّل بـ",
+      "exampleDe": "Schließen Sie das Gerät an die Stromversorgung an.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "principalParts": {
+        "praeteritum": "schloss an",
+        "partizipII": "angeschlossen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوصّل بـ",
+        "en": "to connect to",
+        "tr": "bağlamak",
+        "uk": "підключати до"
+      }
+    },
+    {
+      "id": "eng-13",
+      "verb": "abschalten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يطفئ / يفصل",
+      "exampleDe": "Vor der Wartung schalten wir die Anlage ab.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "schaltete ab",
+        "partizipII": "abgeschaltet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يطفئ / يفصل",
+        "en": "to switch off",
+        "tr": "kapatmak",
+        "uk": "вимикати"
+      }
+    },
+    {
+      "id": "eng-14",
+      "verb": "einschalten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يشغّل",
+      "exampleDe": "Er schaltet den Motor langsam ein.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "schaltete ein",
+        "partizipII": "eingeschaltet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشغّل",
+        "en": "to switch on",
+        "tr": "açmak",
+        "uk": "вмикати"
+      }
+    },
+    {
+      "id": "eng-15",
+      "verb": "messen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يقيس",
+      "exampleDe": "Wir messen die Spannung am Ausgang.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "maß",
+        "partizipII": "gemessen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقيس",
+        "en": "to measure",
+        "tr": "ölçmek",
+        "uk": "вимірювати"
+      }
+    },
+    {
+      "id": "eng-16",
+      "verb": "warten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يصون / يجري صيانة",
+      "exampleDe": "Die Firma wartet die Maschine zweimal im Jahr.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "wartete",
+        "partizipII": "gewartet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصون / يجري صيانة",
+        "en": "to maintain / service",
+        "tr": "bakımını yapmak",
+        "uk": "обслуговувати"
+      }
+    },
+    {
+      "id": "eng-17",
+      "verb": "reparieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يصلح",
+      "exampleDe": "Der Techniker repariert den defekten Schalter.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "reparierte",
+        "partizipII": "repariert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصلح",
+        "en": "to repair",
+        "tr": "tamir etmek",
+        "uk": "ремонтувати"
+      }
+    },
+    {
+      "id": "eng-18",
+      "verb": "ersetzen",
+      "preposition": "durch",
+      "case": "Akkusativ",
+      "meaningAr": "يستبدل بـ",
+      "exampleDe": "Wir ersetzen das alte Bauteil durch ein neues.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "principalParts": {
+        "praeteritum": "ersetzte",
+        "partizipII": "ersetzt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستبدل بـ",
+        "en": "to replace with",
+        "tr": "ile değiştirmek",
+        "uk": "замінювати на"
+      }
+    },
+    {
+      "id": "eng-19",
+      "verb": "installieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يركّب / يثبّت",
+      "exampleDe": "Sie installieren die Leuchte an der Decke.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "installierte",
+        "partizipII": "installiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يركّب / يثبّت",
+        "en": "to install",
+        "tr": "kurmak / yüklemek",
+        "uk": "встановлювати"
+      }
+    },
+    {
+      "id": "eng-20",
+      "verb": "erden",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يؤرّض كهربائيًا",
+      "exampleDe": "Alle Metallteile müssen sicher geerdet werden.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "erdete",
+        "partizipII": "geerdet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤرّض كهربائيًا",
+        "en": "to earth / ground",
+        "tr": "topraklamak",
+        "uk": "заземлювати"
+      }
+    },
+    {
+      "id": "eng-21",
+      "verb": "isolieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعزل",
+      "exampleDe": "Die Kabel werden gegen Feuchtigkeit isoliert.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "isolierte",
+        "partizipII": "isoliert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعزل",
+        "en": "to insulate / isolate",
+        "tr": "yalıtmak / izole etmek",
+        "uk": "ізолювати"
+      }
+    },
+    {
+      "id": "eng-22",
+      "verb": "regeln",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "ينظّم / يتحكم في",
+      "exampleDe": "Ein Sensor regelt die Temperatur automatisch.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "regelte",
+        "partizipII": "geregelt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينظّم / يتحكم في",
+        "en": "to regulate / control",
+        "tr": "düzenlemek / kontrol etmek",
+        "uk": "регулювати"
+      }
+    },
+    {
+      "id": "eng-23",
+      "verb": "verdrahten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يوصّل الأسلاك",
+      "exampleDe": "Der Elektriker verdrahtet den Schaltschrank neu.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "verdrahtete",
+        "partizipII": "verdrahtet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوصّل الأسلاك",
+        "en": "to wire",
+        "tr": "kablolamak",
+        "uk": "підключати дроти"
+      }
+    },
+    {
+      "id": "level-c1-60",
+      "verb": "forschen",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يبحث في موضوع",
+      "exampleDe": "Sie forscht zu erneuerbaren Energien.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "forschte",
+        "partizipII": "geforscht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبحث في موضوع",
+        "en": "to research (a topic)",
+        "tr": "araştırma yapmak",
+        "uk": "досліджувати"
+      }
+    },
+    {
+      "id": "level-c1-61",
+      "verb": "erheben",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يجمع البيانات",
+      "exampleDe": "Die Studie erhebt Daten von tausend Haushalten.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "erhob",
+        "partizipII": "erhoben",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يجمع البيانات",
+        "en": "to collect (data)",
+        "tr": "toplamak (veri)",
+        "uk": "збирати (дані)"
+      }
+    },
+    {
+      "id": "level-c1-62",
+      "verb": "auswerten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يحلّل النتائج / يقيّمها",
+      "exampleDe": "Wir werten die Umfrage statistisch aus.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "wertete aus",
+        "partizipII": "ausgewertet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحلّل النتائج / يقيّمها",
+        "en": "to evaluate / analyse (results)",
+        "tr": "değerlendirmek",
+        "uk": "аналізувати / оцінювати"
+      }
+    },
+    {
+      "id": "level-c1-63",
+      "verb": "zitieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يقتبس / يستشهد بـ",
+      "exampleDe": "Im Text zitiert sie eine aktuelle Studie.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "zitierte",
+        "partizipII": "zitiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقتبس / يستشهد بـ",
+        "en": "to cite / quote",
+        "tr": "alıntı yapmak",
+        "uk": "цитувати"
+      }
+    },
+    {
+      "id": "level-c1-64",
+      "verb": "sich vertiefen",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يتعمّق في",
+      "exampleDe": "Sie vertieft sich in die Fachliteratur.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "vertiefte sich",
+        "partizipII": "sich vertieft",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتعمّق في",
+        "en": "to delve into",
+        "tr": "derinleşmek / yoğunlaşmak",
+        "uk": "заглиблюватися в"
+      }
+    },
+    {
+      "id": "level-c1-65",
+      "verb": "recherchieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يبحث ويتحقق من المصادر",
+      "exampleDe": "Sie recherchiert die Quellen für ihre Arbeit.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "recherchierte",
+        "partizipII": "recherchiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبحث ويتحقق من المصادر",
+        "en": "to research / investigate",
+        "tr": "araştırmak",
+        "uk": "досліджувати / перевіряти джерела"
+      }
+    },
+    {
+      "id": "level-c1-66",
+      "verb": "publizieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "ينشر بحثًا",
+      "exampleDe": "Sie publiziert ihre Ergebnisse in einer Fachzeitschrift.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "publizierte",
+        "partizipII": "publiziert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينشر بحثًا",
+        "en": "to publish",
+        "tr": "yayımlamak",
+        "uk": "публікувати"
+      }
+    },
+    {
+      "id": "level-c1-67",
+      "verb": "begutachten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يراجع ويقيّم علميًا",
+      "exampleDe": "Zwei Experten begutachten den Antrag.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "begutachtete",
+        "partizipII": "begutachtet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يراجع ويقيّم علميًا",
+        "en": "to review / assess",
+        "tr": "değerlendirmek / incelemek",
+        "uk": "рецензувати / оцінювати"
+      }
+    },
+    {
+      "id": "level-c1-68",
+      "verb": "sich einlesen",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يقرأ ليتعرّف على موضوع",
+      "exampleDe": "Er liest sich in das neue Forschungsgebiet ein.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "las sich ein",
+        "partizipII": "sich eingelesen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقرأ ليتعرّف على موضوع",
+        "en": "to read oneself into (a topic)",
+        "tr": "okuyarak konuya girmek",
+        "uk": "вчитуватися в тему"
+      }
+    },
+    {
+      "id": "level-c1-69",
+      "verb": "nachvollziehen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتتبّع ويفهم منطق شيء",
+      "exampleDe": "Ich kann ihre Argumentation gut nachvollziehen.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "vollzog nach",
+        "partizipII": "nachvollzogen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتتبّع ويفهم منطق شيء",
+        "en": "to follow / comprehend (reasoning)",
+        "tr": "anlamak / takip edebilmek",
+        "uk": "розуміти логіку / простежувати"
+      }
+    },
+    {
+      "id": "level-c1-70",
+      "verb": "aufstellen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يضع فرضية / يصوغ",
+      "exampleDe": "Sie stellt eine prüfbare Hypothese auf.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "stellte auf",
+        "partizipII": "aufgestellt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يضع فرضية / يصوغ",
+        "en": "to formulate (a hypothesis)",
+        "tr": "ileri sürmek (hipotez)",
+        "uk": "висувати (гіпотезу)"
+      }
+    },
+    {
+      "id": "level-c1-71",
+      "verb": "analysieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يحلّل",
+      "exampleDe": "Wir analysieren die Ursachen des Fehlers.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "analysierte",
+        "partizipII": "analysiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحلّل",
+        "en": "to analyse",
+        "tr": "analiz etmek",
+        "uk": "аналізувати"
+      }
+    },
+    {
+      "id": "level-a-53",
+      "verb": "kochen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يطبخ",
+      "exampleDe": "Er kocht heute eine Gemüsesuppe.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "kochte",
+        "partizipII": "gekocht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يطبخ",
+        "en": "to cook",
+        "tr": "pişirmek",
+        "uk": "готувати"
+      }
+    },
+    {
+      "id": "level-a-54",
+      "verb": "backen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يخبز",
+      "exampleDe": "Sie backt einen Kuchen für ihren Sohn.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "backte",
+        "partizipII": "gebacken",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يخبز",
+        "en": "to bake",
+        "tr": "fırında pişirmek",
+        "uk": "пекти"
+      }
+    },
+    {
+      "id": "level-a-55",
+      "verb": "waschen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يغسل",
+      "exampleDe": "Ich wasche die Wäsche am Samstag.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "wusch",
+        "partizipII": "gewaschen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يغسل",
+        "en": "to wash",
+        "tr": "yıkamak",
+        "uk": "прати / мити"
+      }
+    },
+    {
+      "id": "level-a-56",
+      "verb": "trocknen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يجفف",
+      "exampleDe": "Er trocknet die Haare mit einem Handtuch.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "trocknete",
+        "partizipII": "getrocknet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يجفف",
+        "en": "to dry",
+        "tr": "kurutmak",
+        "uk": "сушити"
+      }
+    },
+    {
+      "id": "level-a-57",
+      "verb": "bügeln",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يكوي",
+      "exampleDe": "Sie bügelt das Hemd für die Arbeit.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "bügelte",
+        "partizipII": "gebügelt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يكوي",
+        "en": "to iron",
+        "tr": "ütülemek",
+        "uk": "прасувати"
+      }
+    },
+    {
+      "id": "level-a-58",
+      "verb": "schenken",
+      "preposition": "",
+      "case": "Dativ",
+      "meaningAr": "يهدي لشخص",
+      "exampleDe": "Wir schenken unserer Mutter Blumen.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "schenkte",
+        "partizipII": "geschenkt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يهدي لشخص",
+        "en": "to give as a gift to",
+        "tr": "hediye etmek",
+        "uk": "дарувати"
+      }
+    },
+    {
+      "id": "level-a-59",
+      "verb": "leihen",
+      "preposition": "",
+      "case": "Dativ",
+      "meaningAr": "يُعير لشخص / يستعير من",
+      "exampleDe": "Kannst du mir dein Fahrrad leihen?",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "lieh",
+        "partizipII": "geliehen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُعير لشخص / يستعير من",
+        "en": "to lend to / borrow from",
+        "tr": "ödünç vermek / almak",
+        "uk": "позичати"
+      }
+    },
+    {
+      "id": "level-a-60",
+      "verb": "zurückbringen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعيد شيئًا",
+      "exampleDe": "Ich bringe das Buch morgen zurück.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "brachte zurück",
+        "partizipII": "zurückgebracht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعيد شيئًا",
+        "en": "to bring back",
+        "tr": "geri getirmek",
+        "uk": "повертати"
+      }
+    },
+    {
+      "id": "level-a-61",
+      "verb": "besuchen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يزور",
+      "exampleDe": "Wir besuchen am Wochenende unsere Familie.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "besuchte",
+        "partizipII": "besucht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يزور",
+        "en": "to visit",
+        "tr": "ziyaret etmek",
+        "uk": "відвідувати"
+      }
+    },
+    {
+      "id": "level-a-62",
+      "verb": "kennenlernen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتعرّف على",
+      "exampleDe": "Im Kurs habe ich viele Leute kennengelernt.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "lernte kennen",
+        "partizipII": "kennengelernt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتعرّف على",
+        "en": "to get to know",
+        "tr": "tanışmak",
+        "uk": "знайомитися з"
+      }
+    },
+    {
+      "id": "level-a-63",
+      "verb": "heiraten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتزوّج",
+      "exampleDe": "Sie hat ihren Partner im Sommer geheiratet.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "heiratete",
+        "partizipII": "geheiratet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتزوّج",
+        "en": "to marry",
+        "tr": "evlenmek",
+        "uk": "одружуватися з"
+      }
+    },
+    {
+      "id": "level-a-64",
+      "verb": "umziehen",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "ينتقل للسكن إلى",
+      "exampleDe": "Wir ziehen in eine größere Wohnung um.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "zog um",
+        "partizipII": "umgezogen",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "ينتقل للسكن إلى",
+        "en": "to move to",
+        "tr": "taşınmak",
+        "uk": "переїжджати до"
+      }
+    },
+    {
+      "id": "level-a-65",
+      "verb": "auswandern",
+      "preposition": "nach",
+      "case": "Dativ",
+      "meaningAr": "يهاجر إلى",
+      "exampleDe": "Er ist vor zwei Jahren nach Deutschland ausgewandert.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "wanderte aus",
+        "partizipII": "ausgewandert",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يهاجر إلى",
+        "en": "to emigrate to",
+        "tr": "göç etmek",
+        "uk": "емігрувати до"
+      }
+    },
+    {
+      "id": "level-a-66",
+      "verb": "pendeln",
+      "preposition": "zwischen",
+      "case": "Dativ",
+      "meaningAr": "يتنقّل يوميًا بين مكانين",
+      "exampleDe": "Sie pendelt zwischen Waiblingen und Stuttgart.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "pendelte",
+        "partizipII": "gependelt",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يتنقّل يوميًا بين مكانين",
+        "en": "to commute between",
+        "tr": "gidip gelmek",
+        "uk": "їздити між"
+      }
+    },
+    {
+      "id": "level-a-67",
+      "verb": "übernachten",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يبيت عند",
+      "exampleDe": "Wir übernachten bei Freunden in München.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "übernachtete",
+        "partizipII": "übernachtet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبيت عند",
+        "en": "to stay overnight at",
+        "tr": "gecelemek",
+        "uk": "ночувати в"
+      }
+    },
+    {
+      "id": "level-a-68",
+      "verb": "sich verlaufen",
+      "preposition": "in",
+      "case": "Dativ",
+      "meaningAr": "يضلّ طريقه في",
+      "exampleDe": "Ich habe mich in der Altstadt verlaufen.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "principalParts": {
+        "praeteritum": "verlief sich",
+        "partizipII": "sich verlaufen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يضلّ طريقه في",
+        "en": "to get lost in",
+        "tr": "kaybolmak",
+        "uk": "заблукати в"
+      }
+    },
+    {
+      "id": "level-a-69",
+      "verb": "tanken",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يموّن وقودًا",
+      "exampleDe": "Er tankt das Auto vor der langen Fahrt.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "tankte",
+        "partizipII": "getankt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يموّن وقودًا",
+        "en": "to refuel",
+        "tr": "yakıt almak",
+        "uk": "заправляти"
+      }
+    },
+    {
+      "id": "level-a-70",
+      "verb": "parken",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يركن السيارة",
+      "exampleDe": "Sie parkt das Auto vor dem Haus.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "parkte",
+        "partizipII": "geparkt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يركن السيارة",
+        "en": "to park",
+        "tr": "park etmek",
+        "uk": "паркувати"
+      }
+    },
+    {
+      "id": "level-b1-60",
+      "verb": "aufwachsen",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "ينشأ عند / في رعاية",
+      "exampleDe": "Er ist bei seinen Großeltern aufgewachsen.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "wuchs auf",
+        "partizipII": "aufgewachsen",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "ينشأ عند / في رعاية",
+        "en": "to grow up with",
+        "tr": "büyümek",
+        "uk": "виростати в"
+      }
+    },
+    {
+      "id": "level-b1-61",
+      "verb": "sich vertragen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "ينسجم مع",
+      "exampleDe": "Sie verträgt sich gut mit ihren Kollegen.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "vertrug sich",
+        "partizipII": "sich vertragen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينسجم مع",
+        "en": "to get along with",
+        "tr": "iyi geçinmek",
+        "uk": "ладити з"
+      }
+    },
+    {
+      "id": "level-b1-62",
+      "verb": "sich versöhnen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتصالح مع",
+      "exampleDe": "Nach dem Streit haben sie sich versöhnt.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "versöhnte sich",
+        "partizipII": "sich versöhnt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتصالح مع",
+        "en": "to reconcile with",
+        "tr": "barışmak",
+        "uk": "миритися з"
+      }
+    },
+    {
+      "id": "level-b1-63",
+      "verb": "erziehen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يربّي",
+      "exampleDe": "Sie erziehen ihren Sohn zweisprachig.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "erzog",
+        "partizipII": "erzogen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يربّي",
+        "en": "to raise / bring up",
+        "tr": "yetiştirmek",
+        "uk": "виховувати"
+      }
+    },
+    {
+      "id": "level-b1-64",
+      "verb": "loben",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يمدح",
+      "exampleDe": "Die Lehrerin lobt die gute Arbeit.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "lobte",
+        "partizipII": "gelobt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يمدح",
+        "en": "to praise",
+        "tr": "övmek",
+        "uk": "хвалити"
+      }
+    },
+    {
+      "id": "level-b1-65",
+      "verb": "trösten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يواسي",
+      "exampleDe": "Er tröstet seine Tochter nach dem Sturz.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "tröstete",
+        "partizipII": "getröstet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يواسي",
+        "en": "to comfort",
+        "tr": "teselli etmek",
+        "uk": "втішати"
+      }
+    },
+    {
+      "id": "level-b1-66",
+      "verb": "verpassen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يفوّت وسيلة أو موعدًا",
+      "exampleDe": "Wir haben den Zug um fünf Minuten verpasst.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "verpasste",
+        "partizipII": "verpasst",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفوّت وسيلة أو موعدًا",
+        "en": "to miss",
+        "tr": "kaçırmak",
+        "uk": "пропустити"
+      }
+    },
+    {
+      "id": "level-b1-67",
+      "verb": "erreichen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يلحق بـ / يصل إلى",
+      "exampleDe": "Du erreichst den Bus noch am Bahnhof.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "erreichte",
+        "partizipII": "erreicht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلحق بـ / يصل إلى",
+        "en": "to reach / catch",
+        "tr": "yetişmek / ulaşmak",
+        "uk": "встигнути / досягти"
+      }
+    },
+    {
+      "id": "level-b1-68",
+      "verb": "einparken",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يركن في موقف",
+      "exampleDe": "Sie parkt das Auto in der Garage ein.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "parkte ein",
+        "partizipII": "eingeparkt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يركن في موقف",
+        "en": "to park in a space",
+        "tr": "park etmek",
+        "uk": "паркуватися"
+      }
+    },
+    {
+      "id": "level-b1-69",
+      "verb": "losfahren",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "ينطلق من",
+      "exampleDe": "Der Zug fährt von Gleis fünf los.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "fuhr los",
+        "partizipII": "losgefahren",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "ينطلق من",
+        "en": "to depart from",
+        "tr": "hareket etmek",
+        "uk": "вирушати з"
+      }
+    },
+    {
+      "id": "level-b1-70",
+      "verb": "ankommen",
+      "preposition": "in",
+      "case": "Dativ",
+      "meaningAr": "يصل إلى مكان",
+      "exampleDe": "Wir kommen um acht in Stuttgart an.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "kam an",
+        "partizipII": "angekommen",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يصل إلى مكان",
+        "en": "to arrive in",
+        "tr": "varmak",
+        "uk": "прибувати до"
+      }
+    },
+    {
+      "id": "level-b1-71",
+      "verb": "sich entspannen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يسترخي",
+      "exampleDe": "Nach der Arbeit entspanne ich mich zu Hause.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "entspannte sich",
+        "partizipII": "sich entspannt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسترخي",
+        "en": "to relax",
+        "tr": "rahatlamak",
+        "uk": "розслаблятися"
+      }
+    },
+    {
+      "id": "level-b1-72",
+      "verb": "verdienen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يكسب مالًا",
+      "exampleDe": "Sie verdient genug für die Familie.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "verdiente",
+        "partizipII": "verdient",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يكسب مالًا",
+        "en": "to earn",
+        "tr": "kazanmak",
+        "uk": "заробляти"
+      }
+    },
+    {
+      "id": "level-b1-73",
+      "verb": "sparen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يدّخر",
+      "exampleDe": "Wir sparen jeden Monat für den Urlaub.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "sparte",
+        "partizipII": "gespart",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدّخر",
+        "en": "to save money",
+        "tr": "biriktirmek",
+        "uk": "заощаджувати"
+      }
+    },
+    {
+      "id": "level-b1-74",
+      "verb": "ausgeben",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "ينفق",
+      "exampleDe": "Er gibt viel Geld für Bücher aus.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "gab aus",
+        "partizipII": "ausgegeben",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينفق",
+        "en": "to spend",
+        "tr": "harcamak",
+        "uk": "витрачати"
+      }
+    },
+    {
+      "id": "level-b1-75",
+      "verb": "sich leisten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يستطيع تحمّل تكلفة شيء",
+      "exampleDe": "Wir können uns ein neues Auto leisten.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "leistete sich",
+        "partizipII": "sich geleistet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستطيع تحمّل تكلفة شيء",
+        "en": "to afford",
+        "tr": "karşılayabilmek",
+        "uk": "могти собі дозволити"
+      }
+    },
+    {
+      "id": "level-b1-76",
+      "verb": "organisieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "ينظّم",
+      "exampleDe": "Sie organisiert das Treffen am Freitag.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "organisierte",
+        "partizipII": "organisiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينظّم",
+        "en": "to organize",
+        "tr": "düzenlemek",
+        "uk": "організовувати"
+      }
+    },
+    {
+      "id": "level-b1-77",
+      "verb": "planen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يخطّط",
+      "exampleDe": "Wir planen den Umzug für Juni.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "plante",
+        "partizipII": "geplant",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يخطّط",
+        "en": "to plan",
+        "tr": "planlamak",
+        "uk": "планувати"
+      }
+    },
+    {
+      "id": "level-b1-78",
+      "verb": "präsentieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يقدّم عرضًا",
+      "exampleDe": "Er präsentiert die Ergebnisse dem Team.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "präsentierte",
+        "partizipII": "präsentiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقدّم عرضًا",
+        "en": "to present",
+        "tr": "sunmak",
+        "uk": "презентувати"
+      }
+    },
+    {
+      "id": "level-b1-79",
+      "verb": "unterstützen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يدعم",
+      "exampleDe": "Die Kollegen unterstützen den neuen Mitarbeiter.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "unterstützte",
+        "partizipII": "unterstützt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدعم",
+        "en": "to support",
+        "tr": "desteklemek",
+        "uk": "підтримувати"
+      }
+    },
+    {
+      "id": "level-b1-80",
+      "verb": "zusammenarbeiten",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتعاون مع",
+      "exampleDe": "Sie arbeitet eng mit dem Vertrieb zusammen.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "arbeitete zusammen",
+        "partizipII": "zusammengearbeitet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتعاون مع",
+        "en": "to collaborate with",
+        "tr": "birlikte çalışmak",
+        "uk": "співпрацювати з"
+      }
+    },
+    {
+      "id": "level-b1-81",
+      "verb": "sich austauschen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتبادل الأفكار مع",
+      "exampleDe": "Im Kurs tauschen wir uns mit anderen aus.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "principalParts": {
+        "praeteritum": "tauschte sich aus",
+        "partizipII": "sich ausgetauscht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتبادل الأفكار مع",
+        "en": "to exchange ideas with",
+        "tr": "fikir alışverişi yapmak",
+        "uk": "обмінюватися думками з"
+      }
+    },
+    {
+      "id": "level-b2-68",
+      "verb": "anstellen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يوظّف",
+      "exampleDe": "Die Firma stellt zwei Techniker an.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "stellte an",
+        "partizipII": "angestellt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوظّف",
+        "en": "to hire",
+        "tr": "işe almak",
+        "uk": "наймати"
+      }
+    },
+    {
+      "id": "level-b2-69",
+      "verb": "befördern",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يرقّي في العمل",
+      "exampleDe": "Sie wurde zur Teamleiterin befördert.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "beförderte",
+        "partizipII": "befördert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرقّي في العمل",
+        "en": "to promote",
+        "tr": "terfi ettirmek",
+        "uk": "підвищувати на посаді"
+      }
+    },
+    {
+      "id": "level-b2-70",
+      "verb": "entlassen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يفصل من العمل",
+      "exampleDe": "Die Firma musste mehrere Mitarbeiter entlassen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "entließ",
+        "partizipII": "entlassen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفصل من العمل",
+        "en": "to dismiss / lay off",
+        "tr": "işten çıkarmak",
+        "uk": "звільняти"
+      }
+    },
+    {
+      "id": "level-b2-71",
+      "verb": "schulen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يدرّب الموظفين",
+      "exampleDe": "Wir schulen das Team im neuen System.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "schulte",
+        "partizipII": "geschult",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدرّب الموظفين",
+        "en": "to train staff",
+        "tr": "eğitmek",
+        "uk": "навчати персонал"
+      }
+    },
+    {
+      "id": "level-b2-72",
+      "verb": "anleiten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يوجّه ويدرّب",
+      "exampleDe": "Er leitet die neuen Kollegen an.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "leitete an",
+        "partizipII": "angeleitet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوجّه ويدرّب",
+        "en": "to instruct / guide",
+        "tr": "yönlendirmek",
+        "uk": "інструктувати"
+      }
+    },
+    {
+      "id": "level-b2-73",
+      "verb": "beaufsichtigen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يشرف على",
+      "exampleDe": "Sie beaufsichtigt die Produktion.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "beaufsichtigte",
+        "partizipII": "beaufsichtigt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشرف على",
+        "en": "to supervise",
+        "tr": "denetlemek",
+        "uk": "наглядати за"
+      }
+    },
+    {
+      "id": "level-b2-74",
+      "verb": "bearbeiten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعالج طلبًا أو ملفًا",
+      "exampleDe": "Ich bearbeite Ihre Anfrage noch heute.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "bearbeitete",
+        "partizipII": "bearbeitet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعالج طلبًا أو ملفًا",
+        "en": "to process",
+        "tr": "işlemek",
+        "uk": "опрацьовувати"
+      }
+    },
+    {
+      "id": "level-b2-75",
+      "verb": "erledigen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "ينجز مهمة",
+      "exampleDe": "Wir erledigen die Aufgabe bis morgen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "erledigte",
+        "partizipII": "erledigt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينجز مهمة",
+        "en": "to complete / take care of",
+        "tr": "halletmek",
+        "uk": "виконувати"
+      }
+    },
+    {
+      "id": "level-b2-76",
+      "verb": "abschließen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يُنهي / يُبرم عقدًا",
+      "exampleDe": "Sie schließt den Vertrag nächste Woche ab.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "schloss ab",
+        "partizipII": "abgeschlossen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُنهي / يُبرم عقدًا",
+        "en": "to conclude / complete",
+        "tr": "tamamlamak / imzalamak",
+        "uk": "завершувати / укладати"
+      }
+    },
+    {
+      "id": "level-b2-77",
+      "verb": "genehmigen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يوافق رسميًا على",
+      "exampleDe": "Der Chef genehmigt den Urlaub.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "genehmigte",
+        "partizipII": "genehmigt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوافق رسميًا على",
+        "en": "to approve",
+        "tr": "onaylamak",
+        "uk": "затверджувати"
+      }
+    },
+    {
+      "id": "level-b2-78",
+      "verb": "ablehnen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يرفض",
+      "exampleDe": "Er lehnt das Angebot höflich ab.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "lehnte ab",
+        "partizipII": "abgelehnt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرفض",
+        "en": "to reject / decline",
+        "tr": "reddetmek",
+        "uk": "відхиляти"
+      }
+    },
+    {
+      "id": "level-b2-79",
+      "verb": "übernehmen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتولّى مهمة أو مسؤولية",
+      "exampleDe": "Sie übernimmt die Verantwortung für das Projekt.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "übernahm",
+        "partizipII": "übernommen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتولّى مهمة أو مسؤولية",
+        "en": "to take over",
+        "tr": "devralmak",
+        "uk": "перебирати на себе"
+      }
+    },
+    {
+      "id": "level-b2-80",
+      "verb": "vertreten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "ينوب عن / يمثّل",
+      "exampleDe": "Ich vertrete meine Kollegin im Urlaub.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "vertrat",
+        "partizipII": "vertreten",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينوب عن / يمثّل",
+        "en": "to represent / stand in for",
+        "tr": "temsil etmek / yerine bakmak",
+        "uk": "представляти / заміняти"
+      }
+    },
+    {
+      "id": "level-b2-81",
+      "verb": "sich abstimmen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "ينسّق مع",
+      "exampleDe": "Bitte stimmen Sie sich mit dem Team ab.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "stimmte sich ab",
+        "partizipII": "sich abgestimmt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينسّق مع",
+        "en": "to coordinate with",
+        "tr": "uyum sağlamak",
+        "uk": "узгоджувати з"
+      }
+    },
+    {
+      "id": "level-b2-82",
+      "verb": "sich präsentieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يقدّم نفسه",
+      "exampleDe": "Im Gespräch präsentiert er sich sicher.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "präsentierte sich",
+        "partizipII": "sich präsentiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقدّم نفسه",
+        "en": "to present oneself",
+        "tr": "kendini tanıtmak",
+        "uk": "презентувати себе"
+      }
+    },
+    {
+      "id": "level-b2-83",
+      "verb": "argumentieren",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يحاجج لصالح",
+      "exampleDe": "Sie argumentiert für eine flexible Arbeitszeit.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "argumentierte",
+        "partizipII": "argumentiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحاجج لصالح",
+        "en": "to argue in favour of",
+        "tr": "savunmak",
+        "uk": "аргументувати на користь"
+      }
+    },
+    {
+      "id": "level-b2-84",
+      "verb": "nachfragen",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يستفسر لدى",
+      "exampleDe": "Ich frage bei der Personalabteilung nach.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "fragte nach",
+        "partizipII": "nachgefragt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستفسر لدى",
+        "en": "to follow up with / ask",
+        "tr": "sormak",
+        "uk": "уточнювати в"
+      }
+    },
+    {
+      "id": "level-b2-85",
+      "verb": "antreten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يبدأ وظيفة",
+      "exampleDe": "Er tritt die neue Stelle im Oktober an.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "trat an",
+        "partizipII": "angetreten",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبدأ وظيفة",
+        "en": "to start a job",
+        "tr": "işe başlamak",
+        "uk": "ставати до роботи"
+      }
+    },
+    {
+      "id": "level-b2-86",
+      "verb": "sich vernetzen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يبني علاقات مهنية مع",
+      "exampleDe": "Auf der Messe vernetzt sie sich mit Fachleuten.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "vernetzte sich",
+        "partizipII": "sich vernetzt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبني علاقات مهنية مع",
+        "en": "to network with",
+        "tr": "ağ kurmak",
+        "uk": "налагоджувати контакти з"
+      }
+    },
+    {
+      "id": "level-b2-87",
+      "verb": "gründen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يؤسّس شركة",
+      "exampleDe": "Sie gründen gemeinsam eine kleine Firma.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "gründete",
+        "partizipII": "gegründet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤسّس شركة",
+        "en": "to found",
+        "tr": "kurmak",
+        "uk": "засновувати"
+      }
+    },
+    {
+      "id": "level-b1-82",
+      "verb": "sich verletzen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يُصاب",
+      "exampleDe": "Er hat sich beim Sport verletzt.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "verletzte sich",
+        "partizipII": "sich verletzt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُصاب",
+        "en": "to injure oneself",
+        "tr": "yaralanmak",
+        "uk": "травмуватися"
+      }
+    },
+    {
+      "id": "level-b1-83",
+      "verb": "husten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يسعل",
+      "exampleDe": "Das Kind hustet seit gestern.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "hustete",
+        "partizipII": "gehustet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسعل",
+        "en": "to cough",
+        "tr": "öksürmek",
+        "uk": "кашляти"
+      }
+    },
+    {
+      "id": "level-b1-84",
+      "verb": "niesen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعطس",
+      "exampleDe": "Sie niest wegen des Staubs.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "nieste",
+        "partizipII": "geniest",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعطس",
+        "en": "to sneeze",
+        "tr": "hapşırmak",
+        "uk": "чхати"
+      }
+    },
+    {
+      "id": "level-b1-85",
+      "verb": "frieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يشعر بالبرد",
+      "exampleDe": "Mir ist kalt, ich friere.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "fror",
+        "partizipII": "gefroren",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشعر بالبرد",
+        "en": "to feel cold",
+        "tr": "üşümek",
+        "uk": "мерзнути"
+      }
+    },
+    {
+      "id": "level-b1-86",
+      "verb": "schwitzen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتعرّق",
+      "exampleDe": "Nach dem Lauf schwitzt er stark.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "schwitzte",
+        "partizipII": "geschwitzt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتعرّق",
+        "en": "to sweat",
+        "tr": "terlemek",
+        "uk": "потіти"
+      }
+    },
+    {
+      "id": "level-b1-87",
+      "verb": "einnehmen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتناول دواءً",
+      "exampleDe": "Nehmen Sie die Tablette morgens ein.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "nahm ein",
+        "partizipII": "eingenommen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتناول دواءً",
+        "en": "to take medicine",
+        "tr": "ilaç almak",
+        "uk": "приймати ліки"
+      }
+    },
+    {
+      "id": "level-b1-88",
+      "verb": "sich schonen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يريح نفسه ولا يجهدها",
+      "exampleDe": "Nach der Operation muss er sich schonen.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "schonte sich",
+        "partizipII": "sich geschont",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يريح نفسه ولا يجهدها",
+        "en": "to rest / take it easy",
+        "tr": "kendini yormamak",
+        "uk": "берегтися / відпочивати"
+      }
+    },
+    {
+      "id": "level-b1-89",
+      "verb": "sich bewegen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتحرّك ويمارس نشاطًا",
+      "exampleDe": "Wir bewegen uns jeden Tag an der frischen Luft.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "bewegte sich",
+        "partizipII": "sich bewegt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتحرّك ويمارس نشاطًا",
+        "en": "to exercise / move",
+        "tr": "hareket etmek",
+        "uk": "рухатися"
+      }
+    },
+    {
+      "id": "level-b1-90",
+      "verb": "abnehmen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يفقد وزنًا",
+      "exampleDe": "Sie hat fünf Kilo abgenommen.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "nahm ab",
+        "partizipII": "abgenommen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفقد وزنًا",
+        "en": "to lose weight",
+        "tr": "kilo vermek",
+        "uk": "схуднути"
+      }
+    },
+    {
+      "id": "level-b1-91",
+      "verb": "zunehmen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يزداد وزنًا",
+      "exampleDe": "Das Baby nimmt gut zu.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "nahm zu",
+        "partizipII": "zugenommen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يزداد وزنًا",
+        "en": "to gain weight",
+        "tr": "kilo almak",
+        "uk": "набирати вагу"
+      }
+    },
+    {
+      "id": "level-b2-88",
+      "verb": "sich untersuchen lassen",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يجري فحصًا لدى",
+      "exampleDe": "Er lässt sich beim Hausarzt untersuchen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "ließ sich untersuchen",
+        "partizipII": "sich untersuchen lassen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يجري فحصًا لدى",
+        "en": "to get examined by",
+        "tr": "muayene olmak",
+        "uk": "обстежуватися в"
+      }
+    },
+    {
+      "id": "level-b2-89",
+      "verb": "sich impfen lassen",
+      "preposition": "gegen",
+      "case": "Akkusativ",
+      "meaningAr": "يتلقّى لقاحًا ضد",
+      "exampleDe": "Sie lässt sich gegen Grippe impfen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "ließ sich impfen",
+        "partizipII": "sich impfen lassen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتلقّى لقاحًا ضد",
+        "en": "to get vaccinated against",
+        "tr": "aşı olmak",
+        "uk": "вакцинуватися проти"
+      }
+    },
+    {
+      "id": "level-b2-90",
+      "verb": "sich infizieren",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يُصاب بعدوى بـ",
+      "exampleDe": "Er hat sich mit einem Virus infiziert.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "infizierte sich",
+        "partizipII": "sich infiziert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُصاب بعدوى بـ",
+        "en": "to become infected with",
+        "tr": "enfekte olmak",
+        "uk": "інфікуватися"
+      }
+    },
+    {
+      "id": "level-b2-91",
+      "verb": "verordnen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يصف علاجًا رسميًا",
+      "exampleDe": "Die Ärztin verordnet ihm Physiotherapie.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "verordnete",
+        "partizipII": "verordnet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصف علاجًا رسميًا",
+        "en": "to prescribe",
+        "tr": "reçete etmek",
+        "uk": "призначати"
+      }
+    },
+    {
+      "id": "level-b2-92",
+      "verb": "überweisen",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يحوّل مريضًا إلى مختص",
+      "exampleDe": "Der Hausarzt überweist sie an einen Spezialisten.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "überwies",
+        "partizipII": "überwiesen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحوّل مريضًا إلى مختص",
+        "en": "to refer to a specialist",
+        "tr": "sevk etmek",
+        "uk": "направляти до"
+      }
+    },
+    {
+      "id": "level-b2-93",
+      "verb": "entlassen",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "يخرج من المستشفى",
+      "exampleDe": "Morgen wird er aus dem Krankenhaus entlassen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "entließ",
+        "partizipII": "entlassen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يخرج من المستشفى",
+        "en": "to discharge from hospital",
+        "tr": "taburcu etmek",
+        "uk": "виписувати з"
+      }
+    },
+    {
+      "id": "level-b2-94",
+      "verb": "verbinden",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يضمّد جرحًا",
+      "exampleDe": "Die Schwester verbindet die Wunde.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "verband",
+        "partizipII": "verbunden",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يضمّد جرحًا",
+        "en": "to bandage",
+        "tr": "sarmak",
+        "uk": "перев’язувати"
+      }
+    },
+    {
+      "id": "level-b2-95",
+      "verb": "kühlen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يبرّد موضع إصابة",
+      "exampleDe": "Kühlen Sie das geschwollene Knie.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "kühlte",
+        "partizipII": "gekühlt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبرّد موضع إصابة",
+        "en": "to cool",
+        "tr": "soğutmak",
+        "uk": "охолоджувати"
+      }
+    },
+    {
+      "id": "level-b2-96",
+      "verb": "massieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يدلّك",
+      "exampleDe": "Er massiert den verspannten Rücken.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "massierte",
+        "partizipII": "massiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدلّك",
+        "en": "to massage",
+        "tr": "masaj yapmak",
+        "uk": "масажувати"
+      }
+    },
+    {
+      "id": "level-b2-97",
+      "verb": "dehnen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يمدّد العضلات",
+      "exampleDe": "Vor dem Training dehnt sie die Beine.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "dehnte",
+        "partizipII": "gedehnt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يمدّد العضلات",
+        "en": "to stretch",
+        "tr": "esnetmek",
+        "uk": "розтягувати"
+      }
+    },
+    {
+      "id": "level-b2-98",
+      "verb": "ausstellen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يُصدر وثيقة",
+      "exampleDe": "Das Amt stellt einen neuen Ausweis aus.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "stellte aus",
+        "partizipII": "ausgestellt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُصدر وثيقة",
+        "en": "to issue a document",
+        "tr": "düzenlemek",
+        "uk": "видавати документ"
+      }
+    },
+    {
+      "id": "level-b2-99",
+      "verb": "bewilligen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يمنح / يوافق على طلب",
+      "exampleDe": "Die Behörde bewilligt den Zuschuss.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "bewilligte",
+        "partizipII": "bewilligt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يمنح / يوافق على طلب",
+        "en": "to grant / approve",
+        "tr": "onaylamak",
+        "uk": "затверджувати / надавати"
+      }
+    },
+    {
+      "id": "level-b2-100",
+      "verb": "reklamieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يقدّم شكوى عن منتج",
+      "exampleDe": "Ich reklamiere das defekte Gerät.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "reklamierte",
+        "partizipII": "reklamiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقدّم شكوى عن منتج",
+        "en": "to complain about a product",
+        "tr": "şikâyet etmek",
+        "uk": "скаржитися на товар"
+      }
+    },
+    {
+      "id": "level-b2-101",
+      "verb": "zurückfordern",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يطالب باسترداد",
+      "exampleDe": "Sie fordert das Geld zurück.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "forderte zurück",
+        "partizipII": "zurückgefordert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يطالب باسترداد",
+        "en": "to demand back",
+        "tr": "geri istemek",
+        "uk": "вимагати повернення"
+      }
+    },
+    {
+      "id": "level-b2-102",
+      "verb": "erstatten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يردّ مبلغًا / يعوّض",
+      "exampleDe": "Die Versicherung erstattet die Kosten.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "erstattete",
+        "partizipII": "erstattet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يردّ مبلغًا / يعوّض",
+        "en": "to refund / reimburse",
+        "tr": "iade etmek",
+        "uk": "відшкодовувати"
+      }
+    },
+    {
+      "id": "level-b2-103",
+      "verb": "abbuchen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يخصم من حساب",
+      "exampleDe": "Die Miete wird vom Konto abgebucht.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "buchte ab",
+        "partizipII": "abgebucht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يخصم من حساب",
+        "en": "to debit from",
+        "tr": "hesaptan çekmek",
+        "uk": "списувати з"
+      }
+    },
+    {
+      "id": "level-b2-104",
+      "verb": "einzahlen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يودع في حساب",
+      "exampleDe": "Er zahlt Bargeld auf sein Konto ein.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "zahlte ein",
+        "partizipII": "eingezahlt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يودع في حساب",
+        "en": "to deposit into",
+        "tr": "yatırmak",
+        "uk": "вносити на"
+      }
+    },
+    {
+      "id": "level-b2-105",
+      "verb": "abheben",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يسحب من حساب",
+      "exampleDe": "Sie hebt Geld von ihrem Konto ab.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "hob ab",
+        "partizipII": "abgehoben",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسحب من حساب",
+        "en": "to withdraw from",
+        "tr": "çekmek",
+        "uk": "знімати з"
+      }
+    },
+    {
+      "id": "level-b2-106",
+      "verb": "sich ausweisen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يثبت هويته بـ",
+      "exampleDe": "Bitte weisen Sie sich mit Ihrem Pass aus.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "principalParts": {
+        "praeteritum": "wies sich aus",
+        "partizipII": "sich ausgewiesen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يثبت هويته بـ",
+        "en": "to identify oneself with",
+        "tr": "kimlik göstermek",
+        "uk": "посвідчувати особу"
+      }
+    },
+    {
+      "id": "level-b2-107",
+      "verb": "vorlegen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يقدّم وثيقة للإطلاع",
+      "exampleDe": "Legen Sie bitte den Bescheid vor.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "legte vor",
+        "partizipII": "vorgelegt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقدّم وثيقة للإطلاع",
+        "en": "to present a document",
+        "tr": "sunmak",
+        "uk": "пред’являти"
+      }
+    },
+    {
+      "id": "level-c1-72",
+      "verb": "definieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعرّف مصطلحًا",
+      "exampleDe": "Definieren Sie den Begriff genau.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "definierte",
+        "partizipII": "definiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعرّف مصطلحًا",
+        "en": "to define",
+        "tr": "tanımlamak",
+        "uk": "визначати"
+      }
+    },
+    {
+      "id": "level-c1-73",
+      "verb": "erläutern",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يشرح بالتفصيل",
+      "exampleDe": "Sie erläutert das Verfahren Schritt für Schritt.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "erläuterte",
+        "partizipII": "erläutert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشرح بالتفصيل",
+        "en": "to explain in detail",
+        "tr": "açıklamak",
+        "uk": "пояснювати"
+      }
+    },
+    {
+      "id": "level-c1-74",
+      "verb": "gegenüberstellen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يقارن بين طرفين",
+      "exampleDe": "Der Text stellt zwei Positionen gegenüber.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "stellte gegenüber",
+        "partizipII": "gegenübergestellt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقارن بين طرفين",
+        "en": "to contrast / compare",
+        "tr": "karşılaştırmak",
+        "uk": "зіставляти"
+      }
+    },
+    {
+      "id": "level-c1-75",
+      "verb": "klassifizieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يصنّف",
+      "exampleDe": "Wir klassifizieren die Daten nach Themen.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "klassifizierte",
+        "partizipII": "klassifiziert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصنّف",
+        "en": "to classify",
+        "tr": "sınıflandırmak",
+        "uk": "класифікувати"
+      }
+    },
+    {
+      "id": "level-c1-76",
+      "verb": "vermuten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يفترض / يظن",
+      "exampleDe": "Ich vermute einen Fehler in der Messung.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "vermutete",
+        "partizipII": "vermutet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفترض / يظن",
+        "en": "to assume / suspect",
+        "tr": "varsaymak",
+        "uk": "припускати"
+      }
+    },
+    {
+      "id": "level-c1-77",
+      "verb": "bezweifeln",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يشكّك في",
+      "exampleDe": "Sie bezweifelt die Aussage des Zeugen.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "bezweifelte",
+        "partizipII": "bezweifelt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشكّك في",
+        "en": "to doubt",
+        "tr": "şüphe etmek",
+        "uk": "сумніватися в"
+      }
+    },
+    {
+      "id": "level-c1-78",
+      "verb": "bestreiten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "ينكر / يطعن في",
+      "exampleDe": "Er bestreitet jede Verantwortung.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "bestritt",
+        "partizipII": "bestritten",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينكر / يطعن في",
+        "en": "to dispute / deny",
+        "tr": "inkâr etmek",
+        "uk": "заперечувати"
+      }
+    },
+    {
+      "id": "level-c1-79",
+      "verb": "einräumen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يقرّ بنقطة في النقاش",
+      "exampleDe": "Sie räumt ein, dass die Kritik berechtigt ist.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "räumte ein",
+        "partizipII": "eingeräumt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقرّ بنقطة في النقاش",
+        "en": "to concede",
+        "tr": "kabul etmek",
+        "uk": "визнавати"
+      }
+    },
+    {
+      "id": "level-c1-80",
+      "verb": "zugeben",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعترف بـ",
+      "exampleDe": "Er gibt den Fehler offen zu.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "gab zu",
+        "partizipII": "zugegeben",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعترف بـ",
+        "en": "to admit",
+        "tr": "itiraf etmek",
+        "uk": "визнавати"
+      }
+    },
+    {
+      "id": "level-c1-81",
+      "verb": "betonen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يؤكّد على أهمية",
+      "exampleDe": "Die Studie betont die Rolle der Bildung.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "betonte",
+        "partizipII": "betont",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤكّد على أهمية",
+        "en": "to emphasize",
+        "tr": "vurgulamak",
+        "uk": "наголошувати"
+      }
+    },
+    {
+      "id": "level-c1-82",
+      "verb": "unterstreichen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يبرز أهمية شيء",
+      "exampleDe": "Das Ergebnis unterstreicht die Dringlichkeit.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "unterstrich",
+        "partizipII": "unterstrichen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبرز أهمية شيء",
+        "en": "to underline / highlight",
+        "tr": "altını çizmek",
+        "uk": "підкреслювати"
+      }
+    },
+    {
+      "id": "level-c1-83",
+      "verb": "verallgemeinern",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعمّم",
+      "exampleDe": "Man sollte einzelne Fälle nicht verallgemeinern.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "verallgemeinerte",
+        "partizipII": "verallgemeinert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعمّم",
+        "en": "to generalize",
+        "tr": "genellemek",
+        "uk": "узагальнювати"
+      }
+    },
+    {
+      "id": "level-c1-84",
+      "verb": "konkretisieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يجعل الشيء محددًا",
+      "exampleDe": "Bitte konkretisieren Sie Ihre Forderung.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "konkretisierte",
+        "partizipII": "konkretisiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يجعل الشيء محددًا",
+        "en": "to specify",
+        "tr": "somutlaştırmak",
+        "uk": "конкретизувати"
+      }
+    },
+    {
+      "id": "level-c1-85",
+      "verb": "präzisieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يدقّق الصياغة",
+      "exampleDe": "Sie präzisiert ihre These im zweiten Teil.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "präzisierte",
+        "partizipII": "präzisiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدقّق الصياغة",
+        "en": "to make more precise",
+        "tr": "netleştirmek",
+        "uk": "уточнювати"
+      }
+    },
+    {
+      "id": "level-c1-86",
+      "verb": "konzipieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يصمّم مفهومًا أو خطة",
+      "exampleDe": "Das Team konzipiert ein neues Lernprogramm.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "konzipierte",
+        "partizipII": "konzipiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصمّم مفهومًا أو خطة",
+        "en": "to conceive / design",
+        "tr": "tasarlamak",
+        "uk": "розробляти концепцію"
+      }
+    },
+    {
+      "id": "level-c1-87",
+      "verb": "entwerfen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يضع مسودة أو تصميمًا",
+      "exampleDe": "Er entwirft ein Modell für die Anlage.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "entwarf",
+        "partizipII": "entworfen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يضع مسودة أو تصميمًا",
+        "en": "to draft / design",
+        "tr": "taslak hazırlamak",
+        "uk": "проєктувати"
+      }
+    },
+    {
+      "id": "level-c1-88",
+      "verb": "umsetzen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "ينفّذ خطة",
+      "exampleDe": "Wir setzen die Empfehlungen schrittweise um.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "setzte um",
+        "partizipII": "umgesetzt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينفّذ خطة",
+        "en": "to implement",
+        "tr": "uygulamak",
+        "uk": "реалізовувати"
+      }
+    },
+    {
+      "id": "level-c1-89",
+      "verb": "evaluieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يقيّم منهجيًا",
+      "exampleDe": "Die Universität evaluiert den neuen Kurs.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "evaluierte",
+        "partizipII": "evaluiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقيّم منهجيًا",
+        "en": "to evaluate",
+        "tr": "değerlendirmek",
+        "uk": "оцінювати"
+      }
+    },
+    {
+      "id": "level-c1-90",
+      "verb": "validieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتحقّق من الصلاحية",
+      "exampleDe": "Die Daten validieren das Modell.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "validierte",
+        "partizipII": "validiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتحقّق من الصلاحية",
+        "en": "to validate",
+        "tr": "doğrulamak",
+        "uk": "валідувати"
+      }
+    },
+    {
+      "id": "level-c1-91",
+      "verb": "verifizieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتحقّق من صحة",
+      "exampleDe": "Bitte verifizieren Sie die Angaben.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "verifizierte",
+        "partizipII": "verifiziert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتحقّق من صحة",
+        "en": "to verify",
+        "tr": "doğrulamak",
+        "uk": "перевіряти"
+      }
+    },
+    {
+      "id": "level-c1-92",
+      "verb": "falsifizieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يدحض فرضية بالدليل",
+      "exampleDe": "Das Experiment falsifiziert die Hypothese.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "falsifizierte",
+        "partizipII": "falsifiziert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدحض فرضية بالدليل",
+        "en": "to falsify",
+        "tr": "yanlışlamak",
+        "uk": "фальсифікувати / спростовувати"
+      }
+    },
+    {
+      "id": "level-c1-93",
+      "verb": "referieren",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يقدّم محاضرة عن",
+      "exampleDe": "Sie referiert über künstliche Intelligenz.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "referierte",
+        "partizipII": "referiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقدّم محاضرة عن",
+        "en": "to give a talk on",
+        "tr": "sunum yapmak",
+        "uk": "доповідати про"
+      }
+    },
+    {
+      "id": "level-c1-94",
+      "verb": "vortragen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعرض أمام جمهور",
+      "exampleDe": "Er trägt seine Ergebnisse vor.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "trug vor",
+        "partizipII": "vorgetragen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعرض أمام جمهور",
+        "en": "to present / lecture",
+        "tr": "sunmak",
+        "uk": "виголошувати"
+      }
+    },
+    {
+      "id": "level-c1-95",
+      "verb": "verteidigen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يدافع عن أطروحة",
+      "exampleDe": "Morgen verteidigt sie ihre Abschlussarbeit.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "verteidigte",
+        "partizipII": "verteidigt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدافع عن أطروحة",
+        "en": "to defend a thesis",
+        "tr": "savunmak",
+        "uk": "захищати"
+      }
+    },
+    {
+      "id": "level-c1-96",
+      "verb": "promovieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يحصل على الدكتوراه",
+      "exampleDe": "Er promoviert in Informatik.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "promovierte",
+        "partizipII": "promoviert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحصل على الدكتوراه",
+        "en": "to earn a doctorate",
+        "tr": "doktora yapmak",
+        "uk": "здобувати докторський ступінь"
+      }
+    },
+    {
+      "id": "level-c1-97",
+      "verb": "sich immatrikulieren",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يسجّل في جامعة",
+      "exampleDe": "Sie immatrikuliert sich für Informatik.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "immatrikulierte sich",
+        "partizipII": "sich immatrikuliert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسجّل في جامعة",
+        "en": "to enrol at university",
+        "tr": "üniversiteye kaydolmak",
+        "uk": "зараховуватися до університету"
+      }
+    },
+    {
+      "id": "level-c1-98",
+      "verb": "sich rückmelden",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يجدّد التسجيل الجامعي",
+      "exampleDe": "Studierende melden sich für das Sommersemester zurück.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ],
+      "principalParts": {
+        "praeteritum": "meldete sich zurück",
+        "partizipII": "sich zurückgemeldet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يجدّد التسجيل الجامعي",
+        "en": "to re-register for a semester",
+        "tr": "kayıt yenilemek",
+        "uk": "перереєструватися на семестр"
+      }
+    },
+    {
+      "id": "level-c2-30",
+      "verb": "sich anpassen",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يتكيّف مع",
+      "exampleDe": "Er passt sich schnell an die neue Umgebung an.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "passte sich an",
+        "partizipII": "sich angepasst",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتكيّف مع",
+        "en": "to adapt to",
+        "tr": "uyum sağlamak",
+        "uk": "адаптуватися до"
+      }
+    },
+    {
+      "id": "level-c2-31",
+      "verb": "sich fokussieren",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يركّز على",
+      "exampleDe": "Wir fokussieren uns auf die wichtigsten Ziele.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "fokussierte sich",
+        "partizipII": "sich fokussiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يركّز على",
+        "en": "to focus on",
+        "tr": "odaklanmak",
+        "uk": "зосереджуватися на"
+      }
+    },
+    {
+      "id": "level-c2-32",
+      "verb": "sich begeistern",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يتحمّس لـ",
+      "exampleDe": "Sie begeistert sich für Technik.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ],
+      "principalParts": {
+        "praeteritum": "begeisterte sich",
+        "partizipII": "sich begeistert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتحمّس لـ",
+        "en": "to be enthusiastic about",
+        "tr": "heyecan duymak",
+        "uk": "захоплюватися"
+      }
+    },
+    {
+      "id": "it-32",
+      "verb": "einrichten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يُعدّ جهازًا أو حسابًا",
+      "exampleDe": "Ich richte den neuen Laptop ein.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "richtete ein",
+        "partizipII": "eingerichtet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُعدّ جهازًا أو حسابًا",
+        "en": "to set up",
+        "tr": "kurmak",
+        "uk": "налаштовувати"
+      }
+    },
+    {
+      "id": "it-33",
+      "verb": "deinstallieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يزيل تثبيت برنامج",
+      "exampleDe": "Deinstallieren Sie die alte Version.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "deinstallierte",
+        "partizipII": "deinstalliert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يزيل تثبيت برنامج",
+        "en": "to uninstall",
+        "tr": "kaldırmak",
+        "uk": "видаляти програму"
+      }
+    },
+    {
+      "id": "it-34",
+      "verb": "neustarten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعيد تشغيل",
+      "exampleDe": "Starten Sie den Computer neu.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "startete neu",
+        "partizipII": "neugestartet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعيد تشغيل",
+        "en": "to restart",
+        "tr": "yeniden başlatmak",
+        "uk": "перезапускати"
+      }
+    },
+    {
+      "id": "it-35",
+      "verb": "entschlüsseln",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يفكّ التشفير",
+      "exampleDe": "Nur der Schlüssel kann die Datei entschlüsseln.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "entschlüsselte",
+        "partizipII": "entschlüsselt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفكّ التشفير",
+        "en": "to decrypt",
+        "tr": "şifresini çözmek",
+        "uk": "розшифровувати"
+      }
+    },
+    {
+      "id": "it-36",
+      "verb": "komprimieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يضغط ملفًا",
+      "exampleDe": "Wir komprimieren die Bilder für den Upload.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "komprimierte",
+        "partizipII": "komprimiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يضغط ملفًا",
+        "en": "to compress",
+        "tr": "sıkıştırmak",
+        "uk": "стискати"
+      }
+    },
+    {
+      "id": "it-37",
+      "verb": "exportieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يصدّر بيانات",
+      "exampleDe": "Sie exportiert die Liste als CSV-Datei.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "exportierte",
+        "partizipII": "exportiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصدّر بيانات",
+        "en": "to export",
+        "tr": "dışa aktarmak",
+        "uk": "експортувати"
+      }
+    },
+    {
+      "id": "it-38",
+      "verb": "importieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يستورد بيانات",
+      "exampleDe": "Er importiert die Kontakte in die App.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "importierte",
+        "partizipII": "importiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستورد بيانات",
+        "en": "to import",
+        "tr": "içe aktarmak",
+        "uk": "імпортувати"
+      }
+    },
+    {
+      "id": "it-39",
+      "verb": "durchsuchen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يبحث داخل محتوى",
+      "exampleDe": "Die App durchsucht alle Einträge.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "durchsuchte",
+        "partizipII": "durchsucht",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبحث داخل محتوى",
+        "en": "to search through",
+        "tr": "aramak",
+        "uk": "шукати в"
+      }
+    },
+    {
+      "id": "eng-24",
+      "verb": "schweißen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يلحم معدنًا",
+      "exampleDe": "Er schweißt die beiden Stahlteile.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "schweißte",
+        "partizipII": "geschweißt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلحم معدنًا",
+        "en": "to weld",
+        "tr": "kaynak yapmak",
+        "uk": "зварювати"
+      }
+    },
+    {
+      "id": "eng-25",
+      "verb": "löten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يلحم إلكترونيًا بالقصدير",
+      "exampleDe": "Sie lötet die Kabel an die Platine.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "lötete",
+        "partizipII": "gelötet",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلحم إلكترونيًا بالقصدير",
+        "en": "to solder",
+        "tr": "lehimlemek",
+        "uk": "паяти"
+      }
+    },
+    {
+      "id": "eng-26",
+      "verb": "bohren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يثقب",
+      "exampleDe": "Wir bohren ein Loch in die Wand.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "bohrte",
+        "partizipII": "gebohrt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يثقب",
+        "en": "to drill",
+        "tr": "delmek",
+        "uk": "свердлити"
+      }
+    },
+    {
+      "id": "eng-27",
+      "verb": "sägen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "ينشر / يقطع بمنشار",
+      "exampleDe": "Er sägt das Brett in zwei Teile.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "sägte",
+        "partizipII": "gesägt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينشر / يقطع بمنشار",
+        "en": "to saw",
+        "tr": "testereyle kesmek",
+        "uk": "пиляти"
+      }
+    },
+    {
+      "id": "eng-28",
+      "verb": "schleifen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يصقل / يجلي سطحًا",
+      "exampleDe": "Sie schleift die Kante glatt.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "schliff",
+        "partizipII": "geschliffen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصقل / يجلي سطحًا",
+        "en": "to grind / sand",
+        "tr": "zımparalamak",
+        "uk": "шліфувати"
+      }
+    },
+    {
+      "id": "eng-29",
+      "verb": "steuern",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يتحكّم في نظام",
+      "exampleDe": "Die Software steuert die Anlage.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "steuerte",
+        "partizipII": "gesteuert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتحكّم في نظام",
+        "en": "to control",
+        "tr": "kontrol etmek",
+        "uk": "керувати"
+      }
+    },
+    {
+      "id": "eng-30",
+      "verb": "aufladen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يشحن بطارية",
+      "exampleDe": "Laden Sie den Akku vollständig auf.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "lud auf",
+        "partizipII": "aufgeladen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشحن بطارية",
+        "en": "to charge",
+        "tr": "şarj etmek",
+        "uk": "заряджати"
+      }
+    },
+    {
+      "id": "eng-31",
+      "verb": "entladen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يفرّغ شحنة",
+      "exampleDe": "Der Akku entlädt sich langsam.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "entlud",
+        "partizipII": "entladen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفرّغ شحنة",
+        "en": "to discharge",
+        "tr": "boşaltmak",
+        "uk": "розряджати"
+      }
+    },
+    {
+      "id": "law-12",
+      "verb": "anfechten",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يطعن في قرار",
+      "exampleDe": "Sie ficht den Bescheid vor Gericht an.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "focht an",
+        "partizipII": "angefochten",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يطعن في قرار",
+        "en": "to challenge legally",
+        "tr": "itiraz etmek",
+        "uk": "оскаржувати"
+      }
+    },
+    {
+      "id": "law-13",
+      "verb": "widerrufen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يلغي / يرجع في تصريح",
+      "exampleDe": "Er widerruft seine Einwilligung.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "widerrief",
+        "partizipII": "widerrufen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلغي / يرجع في تصريح",
+        "en": "to revoke / withdraw",
+        "tr": "geri almak",
+        "uk": "відкликати"
+      }
+    },
+    {
+      "id": "law-14",
+      "verb": "zurücktreten",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "ينسحب من عقد",
+      "exampleDe": "Sie tritt vom Kaufvertrag zurück.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ],
+      "principalParts": {
+        "praeteritum": "trat zurück",
+        "partizipII": "zurückgetreten",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "ينسحب من عقد",
+        "en": "to withdraw from a contract",
+        "tr": "vazgeçmek",
+        "uk": "відмовлятися від договору"
+      }
+    },
+    {
+      "id": "law-15",
+      "verb": "verurteilen",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يحكم على شخص بـ",
+      "exampleDe": "Das Gericht verurteilt ihn zu einer Geldstrafe.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ],
+      "principalParts": {
+        "praeteritum": "verurteilte",
+        "partizipII": "verurteilt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحكم على شخص بـ",
+        "en": "to sentence to",
+        "tr": "mahkûm etmek",
+        "uk": "засуджувати до"
+      }
+    },
+    {
+      "id": "law-16",
+      "verb": "freisprechen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يبرّئ من تهمة",
+      "exampleDe": "Sie wurde von allen Vorwürfen freigesprochen.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ],
+      "principalParts": {
+        "praeteritum": "sprach frei",
+        "partizipII": "freigesprochen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبرّئ من تهمة",
+        "en": "to acquit of",
+        "tr": "beraat ettirmek",
+        "uk": "виправдовувати"
+      }
+    },
+    {
+      "id": "pol-09",
+      "verb": "wählen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "ينتخب / يختار",
+      "exampleDe": "Die Bürger wählen ein neues Parlament.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "wählte",
+        "partizipII": "gewählt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينتخب / يختار",
+        "en": "to elect / vote for",
+        "tr": "seçmek",
+        "uk": "обирати"
+      }
+    },
+    {
+      "id": "pol-10",
+      "verb": "abstimmen",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يصوّت على",
+      "exampleDe": "Der Rat stimmt über den Antrag ab.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ],
+      "principalParts": {
+        "praeteritum": "stimmte ab",
+        "partizipII": "abgestimmt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصوّت على",
+        "en": "to vote on",
+        "tr": "oylamak",
+        "uk": "голосувати за"
+      }
+    },
+    {
+      "id": "pol-11",
+      "verb": "kandidieren",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يترشّح لـ",
+      "exampleDe": "Sie kandidiert für den Stadtrat.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ],
+      "principalParts": {
+        "praeteritum": "kandidierte",
+        "partizipII": "kandidiert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يترشّح لـ",
+        "en": "to run for office",
+        "tr": "aday olmak",
+        "uk": "балотуватися на"
+      }
+    },
+    {
+      "id": "pol-12",
+      "verb": "demonstrieren",
+      "preposition": "gegen",
+      "case": "Akkusativ",
+      "meaningAr": "يتظاهر ضد",
+      "exampleDe": "Tausende demonstrieren gegen die Kürzungen.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ],
+      "principalParts": {
+        "praeteritum": "demonstrierte",
+        "partizipII": "demonstriert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتظاهر ضد",
+        "en": "to demonstrate against",
+        "tr": "protesto etmek",
+        "uk": "демонструвати проти"
+      }
+    },
+    {
+      "id": "pol-13",
+      "verb": "beschließen",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يقرّر رسميًا",
+      "exampleDe": "Die Regierung beschließt ein neues Gesetz.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "beschloss",
+        "partizipII": "beschlossen",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقرّر رسميًا",
+        "en": "to decide / pass",
+        "tr": "kararlaştırmak",
+        "uk": "ухвалювати"
+      }
+    },
+    {
+      "id": "med-14",
+      "verb": "diagnostizieren",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يشخّص مرضًا",
+      "exampleDe": "Die Ärztin diagnostiziert eine Entzündung.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "diagnostizierte",
+        "partizipII": "diagnostiziert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشخّص مرضًا",
+        "en": "to diagnose",
+        "tr": "teşhis koymak",
+        "uk": "діагностувати"
+      }
+    },
+    {
+      "id": "med-15",
+      "verb": "lindern",
+      "preposition": "",
+      "case": "Akkusativ",
+      "meaningAr": "يخفّف ألمًا أو أعراضًا",
+      "exampleDe": "Das Medikament lindert die Schmerzen.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "linderte",
+        "partizipII": "gelindert",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يخفّف ألمًا أو أعراضًا",
+        "en": "to relieve",
+        "tr": "hafifletmek",
+        "uk": "полегшувати"
+      }
+    },
+    {
+      "id": "med-16",
+      "verb": "vorbeugen",
+      "preposition": "",
+      "case": "Dativ",
+      "meaningAr": "يقي من مرض",
+      "exampleDe": "Bewegung beugt vielen Krankheiten vor.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ],
+      "transitive": true,
+      "principalParts": {
+        "praeteritum": "beugte vor",
+        "partizipII": "vorgebeugt",
+        "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقي من مرض",
+        "en": "to prevent",
+        "tr": "önlemek",
+        "uk": "запобігати"
+      }
+    },
+    {
+      "id": "med-17",
+      "verb": "genesen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يتعافى من مرض",
+      "exampleDe": "Er genest langsam von der Operation.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ],
+      "principalParts": {
+        "praeteritum": "genas",
+        "partizipII": "genesen",
+        "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يتعافى من مرض",
+        "en": "to recover from illness",
+        "tr": "iyileşmek",
+        "uk": "одужувати від"
       }
     }
   ]

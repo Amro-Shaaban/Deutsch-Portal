@@ -8,10 +8,10 @@ import { entries, entriesFor } from "../lib/site.js";
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => readFileSync(path.join(root, p), "utf8");
 
-test("content expanded: 244 entries, A1/A2 and B1 strengthened, no duplicates", () => {
-  assert.equal(entries.length, 244);
-  assert.equal(entriesFor("level-a").length, 34);
-  assert.equal(entriesFor("level-b1").length, 39);
+test("content expanded: 538 entries, A1/A2 and B1 strengthened, no duplicates", () => {
+  assert.equal(entries.length, 538);
+  assert.equal(entriesFor("level-a").length, 70);
+  assert.equal(entriesFor("level-b1").length, 91);
   const keys = entries.map((e) => `${e.verb}|${e.preposition}|${e.meaningAr}`);
   assert.equal(keys.length - new Set(keys).size, 0, "no exact duplicates");
   for (const e of entries.filter(
@@ -77,5 +77,5 @@ test("search data carries ids for favorites", () => {
   const data = read("public/js/search-data.js");
   assert.match(data, /"id":"level-a-34"/);
   assert.match(data, /"id":"level-b1-39"/);
-  assert.equal((data.match(/"id":/g) || []).length, 244);
+  assert.equal((data.match(/"id":/g) || []).length, 538);
 });

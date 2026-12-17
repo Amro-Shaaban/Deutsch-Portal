@@ -48,22 +48,22 @@ function loadClient() {
   return { context, storage };
 }
 
-test("content deepening: 244 entries, B2/C1 first, weak topics strengthened", () => {
-  assert.equal(entries.length, 244);
+test("content deepening: 538 entries, B2/C1 first, weak topics strengthened", () => {
+  assert.equal(entries.length, 538);
   const expected = {
-    "level-a": 34,
-    "level-b1": 39,
-    "level-b2": 39,
-    "level-c1": 35,
-    "level-c2": 17,
+    "level-a": 70,
+    "level-b1": 91,
+    "level-b2": 107,
+    "level-c1": 98,
+    "level-c2": 32,
     konjunktiv: 5,
     nominalisierung: 7,
     exam: 7,
-    med: 13,
-    it: 13,
-    eng: 11,
-    law: 11,
-    pol: 8,
+    med: 17,
+    it: 39,
+    eng: 31,
+    law: 16,
+    pol: 13,
     danger: 5,
   };
   for (const [slug, count] of Object.entries(expected)) {
@@ -131,7 +131,7 @@ test("principal parts: complete for every entry, spot-checked irregulars", () =>
 test("search finds principal parts and shows them", () => {
   const { context } = loadClient();
   const data = context.window.SEARCH_DATA;
-  assert.equal(data.length, 244);
+  assert.equal(data.length, 538);
   assert.ok(
     data.every((e) => e.principalParts),
     "search data carries principalParts",
@@ -153,7 +153,7 @@ test("anki export: importable TSV, 3 fields, escaped, tagged", () => {
   const tsv = context.buildAnkiTsv(data);
   const lines = tsv.trimEnd().split("\n");
   assert.deepEqual(lines.slice(0, 3), ["#separator:tab", "#html:false", "#tags column:3"]);
-  assert.equal(lines.length, 3 + 244, "one card per entry");
+  assert.equal(lines.length, 3 + 538, "one card per entry");
   for (const line of lines.slice(3)) {
     assert.equal(line.split("\t").length, 3, `3 fields: ${line.slice(0, 60)}`);
     assert.doesNotMatch(line, /\r/);
@@ -232,7 +232,7 @@ test("phase 3 pages: anki buttons, stats panel, datenschutz, readme counts", () 
   assert.match(datenschutz, /dp-activity/);
   assert.match(datenschutz, /Anki-Datei \(TSV\)/);
   assert.doesNotMatch(datenschutz, /Quiz-Antworten\s+werden nicht gespeichert/);
-  assert.match(read("README.md"), /244 entries/);
+  assert.match(read("README.md"), /538 entries/);
   assert.match(read("public/js/learn.js"), /recordActivity\(\{ reviews: 1 \}\)/);
   assert.match(read("public/js/learn.js"), /recordActivity\(\{ quiz: 1/);
 });

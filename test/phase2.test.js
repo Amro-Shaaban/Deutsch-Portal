@@ -136,12 +136,12 @@ test("SRS queue + stats: due first, favourites first among new, scope filter", (
   assert.equal(stats.dueToday, 2, "overdue + later today count as due today");
   assert.equal(stats.dueNow, 1);
   assert.equal(stats.learned, 3);
-  assert.equal(stats.total, 244);
+  assert.equal(stats.total, 538);
 
   const favQueue = context.buildQueue(data, progress, favorites, "favorites", now);
   assert.deepEqual([...favQueue.map((e) => e.id)], [data[5].id, data[9].id]);
   const b1 = context.srsStats(data, progress, favorites, "B1", now);
-  assert.equal(b1.total, 39);
+  assert.equal(b1.total, 91);
 });
 
 test("quiz generation: unique options, answer included, level/type filters", () => {

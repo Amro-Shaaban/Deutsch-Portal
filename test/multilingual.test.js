@@ -62,7 +62,7 @@ function seededRng(seed) {
 
 test("every entry has complete ar/en/tr/uk meanings, ar matches legacy", () => {
   const data = JSON.parse(read("data/verbs.json"));
-  assert.equal(data.entries.length, 244);
+  assert.equal(data.entries.length, 538);
   for (const e of data.entries) {
     assert.deepEqual(Object.keys(e.meanings).sort(), [...LANGS].sort(), e.id);
     for (const lang of LANGS) {

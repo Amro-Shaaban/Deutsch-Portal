@@ -10,8 +10,8 @@ const read = (p) => readFileSync(path.join(root, p), "utf8");
 
 test("data/verbs.json is the complete structured content source", () => {
   const data = JSON.parse(read("data/verbs.json"));
-  assert.equal(data.count, 244);
-  assert.equal(entries.length, 244);
+  assert.equal(data.count, 538);
+  assert.equal(entries.length, 538);
   const ids = new Set(entries.map((e) => e.id));
   assert.equal(ids.size, entries.length, "ids must be unique");
   for (const e of entries) {
@@ -22,7 +22,7 @@ test("data/verbs.json is the complete structured content source", () => {
   }
   // Every page renders exactly its entries; nothing lost in migration.
   const rendered = Object.keys(detailPages).reduce((sum, slug) => sum + entriesFor(slug).length, 0);
-  assert.equal(rendered, 244);
+  assert.equal(rendered, 538);
   const anfangen = entries.find((e) => e.verb === "anfangen");
   assert.deepEqual([anfangen.preposition, anfangen.case, anfangen.level], ["mit", "Dativ", "A1/A2"]);
 });
