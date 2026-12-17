@@ -38,6 +38,7 @@ npm run format    # Biome check with safe fixes and formatting
 npm test          # node --test
 npm run test:e2e  # Playwright mobile journeys + axe-core WCAG scans (Chromium)
 npm run validate:html # html-validate on generated docs/ (recommended preset)
+npm run lighthouse # Lighthouse CI on docs/ (warn-first budgets, reports in .lighthouseci/)
 npm run build     # regenerate docs/ and search data
 npm start         # run the Express app locally
 ```

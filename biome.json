@@ -17,6 +17,7 @@
       "playwright.config.js",
       "e2e/**/*.js",
       ".htmlvalidate.json",
+      ".lighthouserc.json",
       "!public/js/search-data.js",
       "!docs"
     ]

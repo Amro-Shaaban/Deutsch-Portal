@@ -10,6 +10,7 @@
     "validate:html": "html-validate \"docs/**/*.html\"",
     "test": "node --test",
     "test:e2e": "playwright test",
+    "lighthouse": "lhci autorun",
     "build": "node scripts/build-static.mjs",
     "build:data": "node scripts/build-search-data.mjs"
   },
@@ -34,6 +35,7 @@
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
     "@biomejs/biome": "2.6.11",
+    "@lhci/cli": "0.17.0",
     "@playwright/test": "1.66.0",
     "html-validate": "11.29.0"
   }
