@@ -102,3 +102,17 @@ test("built level page carries direction isolation", () => {
   assert.match(html, /class="example" lang="de" dir="ltr"/);
   assert.doesNotMatch(html, /class="example" lang="de">/);
 });
+
+test("hidden attribute wins over display styles (no duplicate install buttons)", () => {
+  const css = read("public/css/style.css");
+  assert.match(css, /\[hidden\] \{ display: none !important; \}/);
+});
+
+test("favorites search is a full-size 16px field, current chip is marked", () => {
+  const css = read("public/css/style.css");
+  assert.match(css, /#favSearch \{[^}]*min-height: 52px; font-size: 16px;/s);
+  assert.match(css, /\.level-chips a\[aria-current="page"\]/);
+  const b2 = read("docs/level-b2.html");
+  assert.match(b2, /href="level-b2\.html" aria-current="page">B2</);
+  assert.equal((b2.match(/aria-current="page"/g) || []).length, 1);
+});

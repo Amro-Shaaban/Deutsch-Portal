@@ -1208,3 +1208,42 @@ html.dark-mode .exam-timer.urgent { color: #f87171; }
 .vs-cell { text-align: center; color: #ef4444; font-weight: bold; }
 .fav-search-box { max-width: 560px; margin: 0 auto 1.5rem; }
 .about-divider { margin: 30px 0; border-color: var(--border-color); }
+
+/* Mobile design review fixes (2026-12-17, screenshot-verified at 390/360px) */
+/* display:flex on .nav-link etc. must never override the hidden attribute
+   (both install buttons showed in the menu at once). */
+[hidden] { display: none !important; }
+/* Favorites search gets the same field treatment as the main search:
+   full width, 16px (no iOS zoom), 52px touch target. */
+#favSearch {
+  width: 100%; box-sizing: border-box; min-height: 52px; font-size: 16px;
+  padding: 14px 20px; border-radius: 50px; border: 2px solid var(--border-color);
+  background: var(--bg-card); color: var(--text-main); outline: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+#favSearch:focus { border-color: var(--primary); }
+/* Buttons and the import label share one font size (UA button font differed). */
+.back-btn { font: inherit; }
+.fav-empty a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  color: var(--primary); font-weight: 700;
+}
+/* Current level/topic chip is visibly marked, not only :active. */
+.level-chips a[aria-current="page"] {
+  background: var(--primary); color: #fff; border-color: var(--primary);
+}
+/* 44px touch targets for logo and footer links. */
+.logo { min-height: 44px; }
+.footer-col ul li a { display: inline-flex; align-items: center; min-height: 44px; }
+.footer-legal a, .dev-signature {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px;
+}
+/* Keep logo + language + theme + menu on one row down to 360px instead of
+   wrapping the sticky navbar to a second, half-empty row. */
+@media (max-width: 400px) {
+  .nav-container { gap: 6px; }
+  .logo { gap: 8px; }
+  .logo-icon { width: 32px; height: 32px; border-radius: 10px; }
+  .logo-text { font-size: 0.98rem; }
+  .lang-select { padding: 6px 2px; }
+}
