@@ -3,7 +3,7 @@
 // (scripts/build-static.mjs), so every publish invalidates old caches
 // automatically — installed users can never get stuck on stale JS/CSS.
 // All URLs are relative to the SW scope (GitHub Pages subpath + localhost).
-const CACHE_VERSION = "86ae730602b7";
+const CACHE_VERSION = "d310d28a4e5f";
 const CACHE = `deutschportal-${CACHE_VERSION}`;
 
 const PAGES = [
@@ -14,8 +14,12 @@ const PAGES = [
   "level-c2.html", "konjunktiv.html", "nominalisierung.html", "exam.html",
   "med.html", "it.html", "eng.html", "law.html", "pol.html", "danger.html",
 ];
+// Asset URLs carry a content hash (?v=…) injected at build time, matching
+// the versioned links in every HTML page, so a new publish can never be
+// paired with stale CSS/JS from an older cache (the mixed-version bug).
 const ASSETS = [
-  "css/style.css", "js/script.js", "js/search-data.js", "js/learn.js", "favicon.svg",
+  "css/style.css?v=92c8b92a21ae", "js/script.js?v=21e48cb0df9b",
+  "js/search-data.js?v=0d2007d46e7a", "js/learn.js?v=6f561afa4071", "favicon.svg",
   "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
   "icons/icon-maskable-512.png",
 ];
@@ -34,6 +38,10 @@ self.addEventListener("install", (event) => {
       )
       .then(() => self.skipWaiting()),
   );
+});
+
+self.addEventListener("message", (event) => {
+  if (event.data === "SKIP_WAITING") self.skipWaiting();
 });
 
 self.addEventListener("activate", (event) => {
@@ -75,10 +83,11 @@ self.addEventListener("fetch", (event) => {
     );
     return;
   }
-  // Assets: stale-while-revalidate — instant from cache, refreshed in the
-  // background, so fixes reach installed users on the next visit at latest.
+  // Assets are content-hash versioned in the URL, so cache-first is safe:
+  // a changed file has a new URL and is fetched fresh; ignoreSearch lets
+  // unversioned requests (older HTML) reuse the precached copy offline.
   event.respondWith(
-    caches.match(request).then((cached) => {
+    caches.match(request, { ignoreSearch: true }).then((cached) => {
       const network = fetch(request)
         .then((response) => {
           if (response.ok) {

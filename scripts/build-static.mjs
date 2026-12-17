@@ -21,9 +21,27 @@ rmSync(docs, { recursive: true, force: true });
 mkdirSync(docs, { recursive: true });
 cpSync(path.join(root, "public"), docs, { recursive: true });
 
+// Content-hash version per asset: every HTML page links css/js with
+// ?v=<hash>, so new HTML can never be paired with stale cached CSS/JS
+// (the mixed-version display bug seen on Amr's phone).
+const assetVersion = (rel) =>
+  createHash("sha256").update(readFileSync(path.join(docs, rel))).digest("hex").slice(0, 12);
+const ASSET_VERSIONS = {
+  "css/style.css": assetVersion("css/style.css"),
+  "js/script.js": assetVersion("js/script.js"),
+  "js/learn.js": assetVersion("js/learn.js"),
+  "js/search-data.js": assetVersion("js/search-data.js"),
+};
+function versionAssets(html) {
+  for (const [rel, version] of Object.entries(ASSET_VERSIONS)) {
+    html = html.replaceAll(`"${rel}"`, `"${rel}?v=${version}"`);
+  }
+  return html;
+}
+
 // Rewrite server-absolute URLs to relative static ones.
 function relativize(html) {
-  return html
+  return versionAssets(html
     .replaceAll('href="/css/', 'href="css/')
     .replaceAll('src="/js/', 'src="js/')
     .replaceAll('href="/favicon.svg"', 'href="favicon.svg"')
@@ -31,7 +49,7 @@ function relativize(html) {
     .replaceAll('href="/icons/', 'href="icons/')
     .replaceAll('href="/"', 'href="index.html"')
     .replace(/href="\/([a-z0-9-]+)"/g, 'href="$1.html"')
-    .replaceAll('action="/contact"', 'action="contact.html" data-static-contact="1"');
+    .replaceAll('action="/contact"', 'action="contact.html" data-static-contact="1"'));
 }
 
 async function render(template, data, outFile) {
@@ -89,9 +107,11 @@ for (const file of readdirSync(docs, { recursive: true }).sort()) {
   if (file === "sw.js" || !statSync(full).isFile()) continue;
   hash.update(file).update(readFileSync(full));
 }
-const sw = readFileSync(path.join(docs, "sw.js"), "utf8").replaceAll(
-  "__CACHE_VERSION__",
-  hash.digest("hex").slice(0, 12),
-);
+const sw = readFileSync(path.join(docs, "sw.js"), "utf8")
+  .replaceAll("__CACHE_VERSION__", hash.digest("hex").slice(0, 12))
+  .replaceAll("__CSS_VERSION__", ASSET_VERSIONS["css/style.css"])
+  .replaceAll("__SCRIPT_VERSION__", ASSET_VERSIONS["js/script.js"])
+  .replaceAll("__LEARN_VERSION__", ASSET_VERSIONS["js/learn.js"])
+  .replaceAll("__SEARCH_VERSION__", ASSET_VERSIONS["js/search-data.js"]);
 writeFileSync(path.join(docs, "sw.js"), sw);
 console.log("Static export complete.");

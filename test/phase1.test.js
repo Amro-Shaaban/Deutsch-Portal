@@ -57,7 +57,7 @@ test("favorites: star buttons, localStorage, favorites page with empty state", (
   assert.match(js, /favButton/);
   assert.match(js, /initFavoritesPage/);
   assert.match(js, /beforeinstallprompt/);
-  assert.match(js, /serviceWorker.*register\("sw\.js"\)/s);
+  assert.match(js, /serviceWorker.*register\("sw\.js", \{ updateViaCache: "none" \}\)/s);
   const section = read("views/partials/section.ejs");
   assert.match(section, /data-entry-id/);
   const favorites = read("docs/favorites.html");

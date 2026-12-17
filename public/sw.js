@@ -14,8 +14,12 @@ const PAGES = [
   "level-c2.html", "konjunktiv.html", "nominalisierung.html", "exam.html",
   "med.html", "it.html", "eng.html", "law.html", "pol.html", "danger.html",
 ];
+// Asset URLs carry a content hash (?v=…) injected at build time, matching
+// the versioned links in every HTML page, so a new publish can never be
+// paired with stale CSS/JS from an older cache (the mixed-version bug).
 const ASSETS = [
-  "css/style.css", "js/script.js", "js/search-data.js", "js/learn.js", "favicon.svg",
+  "css/style.css?v=__CSS_VERSION__", "js/script.js?v=__SCRIPT_VERSION__",
+  "js/search-data.js?v=__SEARCH_VERSION__", "js/learn.js?v=__LEARN_VERSION__", "favicon.svg",
   "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png",
   "icons/icon-maskable-512.png",
 ];
@@ -34,6 +38,10 @@ self.addEventListener("install", (event) => {
       )
       .then(() => self.skipWaiting()),
   );
+});
+
+self.addEventListener("message", (event) => {
+  if (event.data === "SKIP_WAITING") self.skipWaiting();
 });
 
 self.addEventListener("activate", (event) => {
@@ -75,10 +83,11 @@ self.addEventListener("fetch", (event) => {
     );
     return;
   }
-  // Assets: stale-while-revalidate — instant from cache, refreshed in the
-  // background, so fixes reach installed users on the next visit at latest.
+  // Assets are content-hash versioned in the URL, so cache-first is safe:
+  // a changed file has a new URL and is fetched fresh; ignoreSearch lets
+  // unversioned requests (older HTML) reuse the precached copy offline.
   event.respondWith(
-    caches.match(request).then((cached) => {
+    caches.match(request, { ignoreSearch: true }).then((cached) => {
       const network = fetch(request)
         .then((response) => {
           if (response.ok) {

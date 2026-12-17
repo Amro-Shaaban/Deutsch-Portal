@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -30,17 +31,57 @@ test("BiDi: German examples are LTR-isolated, Arabic meanings RTL-isolated", () 
   assert.match(learn, /button\.dir = question\.type === "meaning" \? "rtl" : "ltr"/);
 });
 
-test("footer wave can never overlap content above it", () => {
+test("footer has no decorative wave that could overlap content", () => {
+  assert.doesNotMatch(read("views/partials/footer.ejs"), /footer-wave/);
+  assert.doesNotMatch(read("public/css/style.css"), /footer-wave/);
+  for (const file of readdirSync(path.join(root, "docs")).filter((f) => f.endsWith(".html"))) {
+    assert.doesNotMatch(read(`docs/${file}`), /footer-wave/, file);
+  }
+});
+
+test("every built page links content-hash versioned css/js (no mixed versions)", () => {
+  const hashOf = (rel) =>
+    createHash("sha256").update(readFileSync(path.join(root, "docs", rel))).digest("hex").slice(0, 12);
+  const expected = {
+    "css/style.css": hashOf("css/style.css"),
+    "js/script.js": hashOf("js/script.js"),
+    "js/learn.js": hashOf("js/learn.js"),
+    "js/search-data.js": hashOf("js/search-data.js"),
+  };
+  for (const file of readdirSync(path.join(root, "docs")).filter((f) => f.endsWith(".html"))) {
+    const html = read(`docs/${file}`);
+    assert.match(html, new RegExp(`css/style\\.css\\?v=${expected["css/style.css"]}`), file);
+    assert.doesNotMatch(html, /"(?:css|js)\/[^"]*\.(?:css|js)"/, `${file} has unversioned asset`);
+    for (const [rel, version] of Object.entries(expected)) {
+      if (html.includes(rel)) assert.ok(html.includes(`${rel}?v=${version}`), `${file} ${rel}`);
+    }
+  }
+  const sw = read("docs/sw.js");
+  for (const [rel, version] of Object.entries(expected)) {
+    assert.ok(sw.includes(`${rel}?v=${version}`), `sw precaches ${rel}?v=${version}`);
+  }
+  assert.doesNotMatch(sw, /__[A-Z_]+VERSION__/);
+});
+
+test("service worker force-updates with one guarded reload", () => {
+  const sw = read("public/sw.js");
+  assert.match(sw, /SKIP_WAITING/);
+  assert.match(sw, /skipWaiting\(\)/);
+  assert.match(sw, /clients\.claim\(\)/);
+  assert.match(sw, /caches\.delete/);
+  const script = read("public/js/script.js");
+  assert.match(script, /updateViaCache: "none"/);
+  assert.match(script, /registration\.update\(\)/);
+  assert.match(script, /controllerchange/);
+  assert.match(script, /dp-sw-reloaded/);
+  assert.match(script, /hadController/);
+});
+
+test("mobile cards hide repeated labels and put actions in the header", () => {
   const css = read("public/css/style.css");
-  const wave = css.match(/\.footer-wave \{([^}]*)\}/)[1];
-  const waveTop = Number(wave.match(/top: -(\d+)px/)[1]);
-  const footer = css.match(/\.main-footer \{([^}]*)\}/)[1];
-  const marginTop = Number(footer.match(/margin-top: (\d+)px/)[1]);
-  assert.ok(
-    marginTop > waveTop,
-    `footer margin-top ${marginTop}px must clear the ${waveTop}px wave`,
-  );
-  assert.match(wave, /pointer-events: none;/);
+  assert.match(css, /\.data-table td::before \{ display: none; \}/);
+  assert.match(css, /\.data-table td\.col-audio \{[^}]*position: absolute;[^}]*inset-inline-end: 12px;/s);
+  assert.match(css, /\.data-table td\.verb \{ padding-inline-end: 104px;/);
 });
 
 test("verb card actions are one compact 44px row", () => {

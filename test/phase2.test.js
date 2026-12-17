@@ -188,7 +188,7 @@ test("phase 2 pages: built, noindex, offline-precached, nav + datenschutz", () =
   assert.match(read("docs/quiz.html"), /quizStart/);
   const sw = read("docs/sw.js");
   assert.match(sw, /"learn\.html", "quiz\.html"/);
-  assert.match(sw, /"js\/learn\.js"/);
+  assert.match(sw, /"js\/learn\.js\?v=[a-f0-9]{12}"/);
   assert.doesNotMatch(read("docs/sitemap.xml"), /learn\.html|quiz\.html/);
   assert.match(read("docs/robots.txt"), /Disallow: \/learn\.html/);
   assert.match(read("docs/index.html"), /href="learn\.html"/);

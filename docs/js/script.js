@@ -604,14 +604,30 @@ function initFavoritesPage() {
 // === PWA: service worker (offline) + install prompt + iOS instructions ===
 function initPwa() {
   if ("serviceWorker" in navigator) {
+    // Force-update flow: check for a new worker on every visit, activate it
+    // immediately, and reload exactly once when it takes control — guarded
+    // by sessionStorage so a reload loop is impossible. First install
+    // (no previous controller) never reloads.
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!hadController) return;
+      try {
+        if (sessionStorage.getItem("dp-sw-reloaded")) return;
+        sessionStorage.setItem("dp-sw-reloaded", "1");
+      } catch { /* storage unavailable: still reload once below */ }
+      window.location.reload();
+    });
     navigator.serviceWorker
-      .register("sw.js")
+      .register("sw.js", { updateViaCache: "none" })
       .then((registration) => {
+        registration.update().catch(() => {});
+        const promote = (worker) => worker?.postMessage("SKIP_WAITING");
+        promote(registration.waiting);
         registration.addEventListener("updatefound", () => {
           const worker = registration.installing;
           worker?.addEventListener("statechange", () => {
             if (worker.state === "installed" && navigator.serviceWorker.controller) {
-              announce("Neue Version verfügbar – Seite neu laden. · يوجد تحديث جديد، حدّث الصفحة.");
+              promote(worker);
             }
           });
         });
