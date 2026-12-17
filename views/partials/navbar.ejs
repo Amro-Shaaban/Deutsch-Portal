@@ -1,29 +1,29 @@
 <nav class="main-navbar">
     <div class="nav-container">
         <a href="/" class="logo" aria-label="DeutschPortal Startseite">
-            <span class="logo-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
+            <span class="logo-icon"><%- include('icon', { name: 'layers' }) %></span>
             <span class="logo-text">Deutsch<span class="highlight">Portal</span></span>
         </a>
 
         <div class="nav-actions">
             <button class="theme-btn" id="themeToggle" type="button" aria-label="Dark mode umschalten"
-                aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
+                aria-pressed="false"><%- include('icon', { name: 'moon' }) %></button>
             <button class="menu-btn" id="menuToggle" type="button" aria-label="Menü öffnen" aria-expanded="false"
-                aria-controls="navLinks"><i class="fas fa-bars" aria-hidden="true"></i></button>
+                aria-controls="navLinks"><%- include('icon', { name: 'bars' }) %></button>
         </div>
 
         <div class="nav-links" id="navLinks">
             <a href="/" class="nav-link <%= typeof page !== 'undefined' && page === 'home' ? 'active' : '' %>">
-                <i class="fas fa-home" aria-hidden="true"></i><span>Startseite</span>
+                <%- include('icon', { name: 'home' }) %><span>Startseite</span>
             </a>
             <a href="/about" class="nav-link">
-                <i class="fas fa-info-circle" aria-hidden="true"></i><span>Über uns</span>
+                <%- include('icon', { name: 'info' }) %><span>Über uns</span>
             </a>
             <a href="/contact" class="nav-link">
-                <i class="fas fa-envelope" aria-hidden="true"></i><span>Kontakt</span>
+                <%- include('icon', { name: 'envelope' }) %><span>Kontakt</span>
             </a>
             <a href="/level-a" class="nav-link nav-cta">
-                <i class="fas fa-play" aria-hidden="true"></i><span>Kurs starten</span>
+                <%- include('icon', { name: 'play' }) %><span>Kurs starten</span>
             </a>
         </div>
     </div>

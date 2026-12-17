@@ -2,6 +2,21 @@
 // Every feature checks that its elements exist first, so this file is safe
 // on every page (home, About, Contact, level/topic details, 404).
 
+// Local inline SVG icons (no external CDN).
+const ICON_PATHS = {
+  moon: '<path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+  bars: '<path d="M4 6h16M4 12h16M4 18h16"/>',
+  times: '<path d="M18 6 6 18M6 6l12 12"/>',
+  volume: '<path d="M11 5 6 9H3v6h3l5 4V5Zm4.5 2.5a5 5 0 0 1 0 9M18 5a9 9 0 0 1 0 14"/>',
+};
+function iconSvg(name) {
+  return `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${ICON_PATHS[name] || ""}</svg>`;
+}
+function setButtonIcon(button, name) {
+  if (button) button.innerHTML = iconSvg(name);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
   initMenu();
@@ -14,10 +29,9 @@ document.addEventListener("DOMContentLoaded", () => {
 // === Dark mode (persisted) ===
 function initTheme() {
   const toggle = document.getElementById("themeToggle");
-  const icon = toggle?.querySelector("i");
   const apply = (dark) => {
     document.body.classList.toggle("dark-mode", dark);
-    if (icon) icon.className = dark ? "fas fa-sun" : "fas fa-moon";
+    setButtonIcon(toggle, dark ? "sun" : "moon");
     toggle?.setAttribute("aria-pressed", String(dark));
   };
   let saved = null;
@@ -49,8 +63,7 @@ function initMenu() {
     links.classList.toggle("open", open);
     toggle.setAttribute("aria-expanded", String(open));
     toggle.setAttribute("aria-label", open ? "Menü schließen" : "Menü öffnen");
-    const icon = toggle.querySelector("i");
-    if (icon) icon.className = open ? "fas fa-times" : "fas fa-bars";
+    setButtonIcon(toggle, open ? "times" : "bars");
   };
   toggle.addEventListener("click", () =>
     setOpen(!links.classList.contains("open")),
@@ -89,10 +102,7 @@ function setupTableFeatures() {
         button.type = "button";
         button.title = `„${verbText}“ anhören`;
         button.setAttribute("aria-label", `Pronounce ${verbText}`);
-        const icon = document.createElement("i");
-        icon.className = "fas fa-volume-up";
-        icon.setAttribute("aria-hidden", "true");
-        button.appendChild(icon);
+        button.innerHTML = iconSvg("volume");
         button.addEventListener("click", () => speakText(verbText, exampleText));
         firstCell.replaceChildren(button);
       }
@@ -219,7 +229,7 @@ function initSearch() {
       speak.type = "button";
       speak.className = "suggestion-speak";
       speak.setAttribute("aria-label", `Pronounce ${entry.verb}`);
-      speak.innerHTML = '<i class="fas fa-volume-up" aria-hidden="true"></i>';
+      speak.innerHTML = iconSvg("volume");
       speak.addEventListener("click", (e) => {
         e.stopPropagation();
         speakText(entry.verb, entry.example);

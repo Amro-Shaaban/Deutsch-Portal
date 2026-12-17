@@ -1,0 +1,1756 @@
+{
+  "$schema-note": "Single source of truth for DeutschPortal content. Edit here; pages and search index are generated from this file.",
+  "count": 134,
+  "entries": [
+    {
+      "id": "level-a-01",
+      "verb": "anfangen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يبدأ بـ",
+      "exampleDe": "Wann fängst du mit der Arbeit an?",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-02",
+      "verb": "antworten",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يجيب على",
+      "exampleDe": "Antworten Sie bitte auf meine Frage.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-03",
+      "verb": "arbeiten",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يعمل لدى",
+      "exampleDe": "Ich arbeite bei Siemens.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-04",
+      "verb": "danken",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يشكر على",
+      "exampleDe": "Ich danke dir für die Blumen.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-05",
+      "verb": "denken",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يفكر في",
+      "exampleDe": "Denkst du oft an deine Heimat?",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-06",
+      "verb": "einladen",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يدعو إلى",
+      "exampleDe": "Ich lade dich zu meiner Party ein.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-07",
+      "verb": "erzählen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يحكي عن",
+      "exampleDe": "Erzähl mir von deiner Reise!",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-08",
+      "verb": "fragen",
+      "preposition": "nach",
+      "case": "Dativ",
+      "meaningAr": "يسأل عن",
+      "exampleDe": "Ein Mann hat nach dir gefragt.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-09",
+      "verb": "glauben",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يؤمن بـ",
+      "exampleDe": "Glaubst du an Gott?",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-10",
+      "verb": "helfen",
+      "preposition": "bei",
+      "case": "Dativ",
+      "meaningAr": "يساعد في",
+      "exampleDe": "Kannst du mir beim Kochen helfen?",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-11",
+      "verb": "lachen",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يضحك على",
+      "exampleDe": "Wir haben über den Witz gelacht.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-12",
+      "verb": "schreiben",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يكتب لـ",
+      "exampleDe": "Ich schreibe einen Brief an meine Mutter.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-13",
+      "verb": "sprechen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتحدث مع",
+      "exampleDe": "Darf ich mit Ihnen sprechen?",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-14",
+      "verb": "suchen",
+      "preposition": "nach",
+      "case": "Dativ",
+      "meaningAr": "يبحث عن",
+      "exampleDe": "Wir suchen nach einer Lösung.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-15",
+      "verb": "telefonieren",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يهاتف",
+      "exampleDe": "Sie telefoniert mit ihrer Freundin.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-16",
+      "verb": "warten",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "ينتظر",
+      "exampleDe": "Ich warte am Bahnhof auf dich.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-b1-01",
+      "verb": "sich ärgern",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يغضب من",
+      "exampleDe": "Ich ärgere mich über das Wetter.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-02",
+      "verb": "aufhören",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتوقف عن",
+      "exampleDe": "Hör endlich mit dem Rauchen auf!",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-03",
+      "verb": "aufpassen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "ينتبه لـ",
+      "exampleDe": "Pass auf deine Tasche auf!",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-04",
+      "verb": "sich beschweren",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يشتكي من",
+      "exampleDe": "Der Gast beschwert sich über das Essen.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-05",
+      "verb": "sich bewerben",
+      "preposition": "um",
+      "case": "Akkusativ",
+      "meaningAr": "يتقدم لـ",
+      "exampleDe": "Er bewirbt sich um eine Stelle.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-06",
+      "verb": "bitten",
+      "preposition": "um",
+      "case": "Akkusativ",
+      "meaningAr": "يرجو",
+      "exampleDe": "Darf ich dich um einen Gefallen bitten?",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-07",
+      "verb": "diskutieren",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يناقش",
+      "exampleDe": "Wir diskutieren über das Projekt.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-08",
+      "verb": "sich erinnern",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يتذكر",
+      "exampleDe": "Erinnerst du dich an unseren Urlaub?",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-09",
+      "verb": "sich freuen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يتطلع لـ",
+      "exampleDe": "Ich freue mich auf die Ferien.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-10",
+      "verb": "sich freuen",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يسعد بـ",
+      "exampleDe": "Ich freue mich über dein Geschenk.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-11",
+      "verb": "sich gewöhnen",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يعتاد على",
+      "exampleDe": "Ich habe mich an das Klima gewöhnt.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-12",
+      "verb": "sich interessieren",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يهتم بـ",
+      "exampleDe": "Interessierst du dich für Kunst?",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-13",
+      "verb": "sich kümmern",
+      "preposition": "um",
+      "case": "Akkusativ",
+      "meaningAr": "يعتني بـ",
+      "exampleDe": "Wer kümmert sich um den Hund?",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-14",
+      "verb": "nachdenken",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يفكر ملياً",
+      "exampleDe": "Ich muss über dein Angebot nachdenken.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-15",
+      "verb": "träumen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يحلم بـ",
+      "exampleDe": "Ich träume von einem Haus am Meer.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-16",
+      "verb": "sich unterhalten",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتسامر مع",
+      "exampleDe": "Ich habe mich gut mit ihm unterhalten.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-17",
+      "verb": "sich verlassen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يعتمد على",
+      "exampleDe": "Du kannst dich auf mich verlassen.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-18",
+      "verb": "sich verlieben",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يقع في حب",
+      "exampleDe": "Er hat sich in sie verliebt.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-19",
+      "verb": "sich vorbereiten",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يستعد لـ",
+      "exampleDe": "Wir bereiten uns auf die Prüfung vor.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b2-01",
+      "verb": "abhängen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يعتمد على",
+      "exampleDe": "Das hängt vom Wetter ab.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-02",
+      "verb": "achten",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "ينتبه لـ",
+      "exampleDe": "Achten Sie auf die Verkehrsregeln.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-03",
+      "verb": "ankommen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يعتمد على",
+      "exampleDe": "Es kommt auf die Details an.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-04",
+      "verb": "sich befassen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "ينشغل بـ",
+      "exampleDe": "Wir befassen uns mit diesem Problem.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-05",
+      "verb": "beitragen",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يساهم في",
+      "exampleDe": "Jeder kann zum Umweltschutz beitragen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-06",
+      "verb": "sich beteiligen",
+      "preposition": "an",
+      "case": "Dativ",
+      "meaningAr": "يشارك في",
+      "exampleDe": "Möchtest du dich an den Kosten beteiligen?",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-07",
+      "verb": "sich beziehen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يشير إلى",
+      "exampleDe": "Ich beziehe mich auf unser Gespräch.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-08",
+      "verb": "sich eignen",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يصلح لـ",
+      "exampleDe": "Dieser Kurs eignet sich für Anfänger.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-09",
+      "verb": "sich einsetzen",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يدافع عن",
+      "exampleDe": "Sie setzt sich für Menschenrechte ein.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-10",
+      "verb": "sich entscheiden",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يقرر لـ",
+      "exampleDe": "Ich habe mich für diesen Job entschieden.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-11",
+      "verb": "sich erholen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يتعافى من",
+      "exampleDe": "Er muss sich von der Operation erholen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-12",
+      "verb": "erkennen",
+      "preposition": "an",
+      "case": "Dativ",
+      "meaningAr": "يتعرف من خلال",
+      "exampleDe": "Ich erkenne ihn an seiner Stimme.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-13",
+      "verb": "sich erkundigen",
+      "preposition": "nach",
+      "case": "Dativ",
+      "meaningAr": "يستفسر عن",
+      "exampleDe": "Ich erkundige mich nach dem Weg.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-14",
+      "verb": "gehören",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "ينتمي لـ",
+      "exampleDe": "Das gehört zu meinen Aufgaben.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-15",
+      "verb": "leiden",
+      "preposition": "an/unter",
+      "case": "Dativ",
+      "meaningAr": "يعاني من",
+      "exampleDe": "Er leidet unter dem Lärm.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-16",
+      "verb": "rechnen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتوقع",
+      "exampleDe": "Wir rechnen mit deinem Kommen.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-17",
+      "verb": "staunen",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يندهش من",
+      "exampleDe": "Wir staunen über seine Fortschritte.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-18",
+      "verb": "teilnehmen",
+      "preposition": "an",
+      "case": "Dativ",
+      "meaningAr": "يشارك في",
+      "exampleDe": "Wer nimmt an der Konferenz teil?",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-19",
+      "verb": "überzeugen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يقنع بـ",
+      "exampleDe": "Ich bin von seiner Ehrlichkeit überzeugt.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-20",
+      "verb": "verfügen",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يمتلك",
+      "exampleDe": "Das Hotel verfügt über einen Pool.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-21",
+      "verb": "verzichten",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يتنازل عن",
+      "exampleDe": "Ich kann nicht auf Kaffee verzichten.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-22",
+      "verb": "warnen",
+      "preposition": "vor",
+      "case": "Dativ",
+      "meaningAr": "يحذر من",
+      "exampleDe": "Ich warne dich vor diesem Hund.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-b2-23",
+      "verb": "zweifeln",
+      "preposition": "an",
+      "case": "Dativ",
+      "meaningAr": "يشك في",
+      "exampleDe": "Ich zweifle an seiner Aussage.",
+      "level": "B2",
+      "topic": "",
+      "tags": [
+        "level-b2"
+      ]
+    },
+    {
+      "id": "level-c1-01",
+      "verb": "absehen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يغض النظر عن",
+      "exampleDe": "Abgesehen vom Preis ist das Auto toll.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-02",
+      "verb": "anknüpfen",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يربط بـ",
+      "exampleDe": "Ich möchte an das Gesagte anknüpfen.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-03",
+      "verb": "appellieren",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يناشد",
+      "exampleDe": "Wir appellieren an Ihre Vernunft.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-04",
+      "verb": "basieren",
+      "preposition": "auf",
+      "case": "Dativ",
+      "meaningAr": "يرتكز على",
+      "exampleDe": "Diese Theorie beruht auf Tatsachen.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-05",
+      "verb": "beharren",
+      "preposition": "auf",
+      "case": "Dativ",
+      "meaningAr": "يصر على",
+      "exampleDe": "Er beharrt auf seiner Meinung.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-06",
+      "verb": "sich beschränken",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يقتصر على",
+      "exampleDe": "Wir beschränken uns auf die Hauptpunkte.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-07",
+      "verb": "drängen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يلح في",
+      "exampleDe": "Die Opposition drängt auf Reformen.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-08",
+      "verb": "eingehen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يتطرق لـ",
+      "exampleDe": "Sie ging nicht auf meine Fragen ein.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-09",
+      "verb": "folgern",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "يستنتج من",
+      "exampleDe": "Was lässt sich aus dieser Studie folgern?",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-10",
+      "verb": "hervorgehen",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "يتضح من",
+      "exampleDe": "Das geht aus dem Bericht hervor.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-11",
+      "verb": "mangeln",
+      "preposition": "an",
+      "case": "Dativ",
+      "meaningAr": "يفتقر إلى",
+      "exampleDe": "Es mangelt uns an Fachkräften.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-12",
+      "verb": "neigen",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يميل إلى",
+      "exampleDe": "Er neigt zu Übertreibungen.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-13",
+      "verb": "resultieren",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "ينتج عن",
+      "exampleDe": "Das Problem resultiert aus einem Irrtum.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-14",
+      "verb": "sich richten",
+      "preposition": "nach",
+      "case": "Dativ",
+      "meaningAr": "ينقاد لـ",
+      "exampleDe": "Der Preis richtet sich nach der Nachfrage.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-15",
+      "verb": "übereinstimmen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتطابق مع",
+      "exampleDe": "Das stimmt mit meinen Erfahrungen überein.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-16",
+      "verb": "zurückführen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يعزو إلى",
+      "exampleDe": "Der Fehler ist auf Ignoranz zurückzuführen.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-17",
+      "verb": "zusammenhängen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يرتبط بـ",
+      "exampleDe": "Das hängt mit dem neuen Gesetz zusammen.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-18",
+      "verb": "abweichen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "ينحرف عن",
+      "exampleDe": "Die Ergebnisse weichen von der Prognose ab.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-19",
+      "verb": "sich auswirken",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يؤثر على",
+      "exampleDe": "Stress wirkt sich auf die Gesundheit aus.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-20",
+      "verb": "hindeuten",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يدل على",
+      "exampleDe": "Alles deutet auf einen Fehler hin.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c1-21",
+      "verb": "entstehen",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "ينشأ من",
+      "exampleDe": "Aus dem Konflikt entstand ein Krieg.",
+      "level": "C1",
+      "topic": "",
+      "tags": [
+        "level-c1"
+      ]
+    },
+    {
+      "id": "level-c2-01",
+      "verb": "bejahen",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "يؤكد",
+      "exampleDe": "Er bejahte die Forderung ohne Zögern.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ]
+    },
+    {
+      "id": "level-c2-02",
+      "verb": "verneinen",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "ينفي",
+      "exampleDe": "Sie verneinte jede Beteiligung.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ]
+    },
+    {
+      "id": "level-c2-03",
+      "verb": "annehmen",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "يفترض",
+      "exampleDe": "Man nahm die Hypothese als korrekt an.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ]
+    },
+    {
+      "id": "konjunktiv-01",
+      "verb": "sagen",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "يقول",
+      "exampleDe": "Er sagte, er sei krank.",
+      "level": "Konjunktiv",
+      "topic": "",
+      "tags": [
+        "konjunktiv"
+      ],
+      "form": "Konj I: sage / Konj II: sagte"
+    },
+    {
+      "id": "konjunktiv-02",
+      "verb": "wollen",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "يدّعي",
+      "exampleDe": "Sie wolle morgen kommen.",
+      "level": "Konjunktiv",
+      "topic": "",
+      "tags": [
+        "konjunktiv"
+      ],
+      "form": "Konj I: wolle / Konj II: wollte"
+    },
+    {
+      "id": "nominalisierung-01",
+      "verb": "entscheiden",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "القرار",
+      "exampleDe": "",
+      "level": "Nominalisierung",
+      "topic": "",
+      "tags": [
+        "nominalisierung"
+      ],
+      "noun": "die Entscheidung"
+    },
+    {
+      "id": "nominalisierung-02",
+      "verb": "diskutieren",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "المناقشة",
+      "exampleDe": "",
+      "level": "Nominalisierung",
+      "topic": "",
+      "tags": [
+        "nominalisierung"
+      ],
+      "noun": "die Diskussion"
+    },
+    {
+      "id": "nominalisierung-03",
+      "verb": "prüfen",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "الامتحان",
+      "exampleDe": "",
+      "level": "Nominalisierung",
+      "topic": "",
+      "tags": [
+        "nominalisierung"
+      ],
+      "noun": "die Prüfung"
+    },
+    {
+      "id": "exam-01",
+      "verb": "darstellen",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "يصف / يوضح (C2)",
+      "exampleDe": "Die Grafik stellt die Entwicklung dar.",
+      "level": "Prüfung",
+      "topic": "",
+      "tags": [
+        "exam"
+      ]
+    },
+    {
+      "id": "exam-02",
+      "verb": "bewerten",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "يقيم / يحلل",
+      "exampleDe": "Man soll die Argumente kritisch bewerten.",
+      "level": "Prüfung",
+      "topic": "",
+      "tags": [
+        "exam"
+      ]
+    },
+    {
+      "id": "exam-03",
+      "verb": "erörtern",
+      "preposition": "",
+      "case": "",
+      "meaningAr": "يناقش (C2)",
+      "exampleDe": "Im Aufsatz soll das Thema erörtert werden.",
+      "level": "Prüfung",
+      "topic": "",
+      "tags": [
+        "exam"
+      ]
+    },
+    {
+      "id": "med-01",
+      "verb": "behandeln",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يعالج بـ",
+      "exampleDe": "Wir behandeln die Infektion mit Antibiotika.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ]
+    },
+    {
+      "id": "med-02",
+      "verb": "erkranken",
+      "preposition": "an",
+      "case": "Dativ",
+      "meaningAr": "يصاب بـ",
+      "exampleDe": "Der Patient ist an Krebs erkrankt.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ]
+    },
+    {
+      "id": "med-03",
+      "verb": "leiden",
+      "preposition": "an",
+      "case": "Dativ",
+      "meaningAr": "يعاني من",
+      "exampleDe": "Sie leidet an Migräne.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ]
+    },
+    {
+      "id": "med-04",
+      "verb": "impfen",
+      "preposition": "gegen",
+      "case": "Akkusativ",
+      "meaningAr": "يطعم ضد",
+      "exampleDe": "Gegen Grippe impfen.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ]
+    },
+    {
+      "id": "med-05",
+      "verb": "operieren",
+      "preposition": "an",
+      "case": "Dativ",
+      "meaningAr": "يجري جراحة",
+      "exampleDe": "Er wird am Herzen operiert.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ]
+    },
+    {
+      "id": "med-06",
+      "verb": "untersuchen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يفحص",
+      "exampleDe": "Blut auf Viren untersuchen.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ]
+    },
+    {
+      "id": "med-07",
+      "verb": "wirken",
+      "preposition": "gegen",
+      "case": "Akkusativ",
+      "meaningAr": "فعال ضد",
+      "exampleDe": "Dieses Mittel wirkt gegen Kopfschmerzen.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ]
+    },
+    {
+      "id": "med-08",
+      "verb": "abstimmen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يضبط لـ",
+      "exampleDe": "Die Dosis auf den Patienten abstimmen.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ]
+    },
+    {
+      "id": "med-09",
+      "verb": "versorgen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يزود/يضمد",
+      "exampleDe": "Die Wunde mit einem Verband versorgen.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ]
+    },
+    {
+      "id": "med-10",
+      "verb": "übertragen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "ينقل العدوى",
+      "exampleDe": "Das Virus wird auf Menschen übertragen.",
+      "level": "",
+      "topic": "Medizin",
+      "tags": [
+        "med"
+      ]
+    },
+    {
+      "id": "it-01",
+      "verb": "klicken",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "ينقر على",
+      "exampleDe": "Klicken Sie auf den Link.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ]
+    },
+    {
+      "id": "it-02",
+      "verb": "zugreifen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يصل لـ",
+      "exampleDe": "Das Programm greift auf die Datenbank zu.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ]
+    },
+    {
+      "id": "it-03",
+      "verb": "speichern",
+      "preposition": "auf",
+      "case": "Dativ",
+      "meaningAr": "يحفظ في",
+      "exampleDe": "Daten auf der Festplatte speichern.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ]
+    },
+    {
+      "id": "it-04",
+      "verb": "verlinken",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يربط بـ",
+      "exampleDe": "Die Seite ist mit dem Shop verlinkt.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ]
+    },
+    {
+      "id": "it-05",
+      "verb": "programmieren",
+      "preposition": "in",
+      "case": "Dativ",
+      "meaningAr": "يبرمج بـ",
+      "exampleDe": "Er programmiert in Python.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ]
+    },
+    {
+      "id": "it-06",
+      "verb": "sich einloggen",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يسجل دخول",
+      "exampleDe": "Sich in das System einloggen.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ]
+    },
+    {
+      "id": "it-07",
+      "verb": "senden",
+      "preposition": "an",
+      "case": "Akkusativ",
+      "meaningAr": "يرسل لـ",
+      "exampleDe": "Daten an den Server senden.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ]
+    },
+    {
+      "id": "it-08",
+      "verb": "integrieren",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يدمج في",
+      "exampleDe": "Den Code in die App integrieren.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ]
+    },
+    {
+      "id": "it-09",
+      "verb": "konfigurieren",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يهيئ لـ",
+      "exampleDe": "Den Router für das Netzwerk konfigurieren.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ]
+    },
+    {
+      "id": "it-10",
+      "verb": "abrufen",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يستدعي من",
+      "exampleDe": "Infos von der Datenbank abrufen.",
+      "level": "",
+      "topic": "IT",
+      "tags": [
+        "it"
+      ]
+    },
+    {
+      "id": "eng-01",
+      "verb": "bestehen",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "يتكون من",
+      "exampleDe": "Die Karosserie besteht aus Aluminium.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ]
+    },
+    {
+      "id": "eng-02",
+      "verb": "versorgen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يزود بـ",
+      "exampleDe": "Die Anlage wird mit Strom versorgt.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ]
+    },
+    {
+      "id": "eng-03",
+      "verb": "umstellen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يغير لـ",
+      "exampleDe": "Die Produktion auf Solar umstellen.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ]
+    },
+    {
+      "id": "eng-04",
+      "verb": "montieren",
+      "preposition": "an",
+      "case": "Dativ",
+      "meaningAr": "يثبت في",
+      "exampleDe": "Die Leuchte an der Decke montieren.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ]
+    },
+    {
+      "id": "eng-05",
+      "verb": "anwenden",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يطبق على",
+      "exampleDe": "Das Prinzip auf die Maschine anwenden.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ]
+    },
+    {
+      "id": "eng-06",
+      "verb": "umwandeln",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يحول إلى",
+      "exampleDe": "Energie in Wärme umwandeln.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ]
+    },
+    {
+      "id": "eng-07",
+      "verb": "konstruieren",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "يبني من",
+      "exampleDe": "Das Gehäuse aus Stahl konstruieren.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ]
+    },
+    {
+      "id": "eng-08",
+      "verb": "koppeln",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يقرن بـ",
+      "exampleDe": "Den Motor mit dem Getriebe koppeln.",
+      "level": "",
+      "topic": "Ingenieur",
+      "tags": [
+        "eng"
+      ]
+    },
+    {
+      "id": "law-01",
+      "verb": "investieren",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يستثمر في",
+      "exampleDe": "In Aktien investieren.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "law-02",
+      "verb": "überweisen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يحول لـ",
+      "exampleDe": "Geld auf das Konto überweisen.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "law-03",
+      "verb": "haften",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "مسؤول عن",
+      "exampleDe": "Eltern haften für ihre Kinder.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "law-04",
+      "verb": "verklagen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يرفع دعوى",
+      "exampleDe": "Auf Schadensersatz verklagen.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "law-05",
+      "verb": "kündigen",
+      "preposition": "wegen",
+      "case": "Genitiv",
+      "meaningAr": "يفصل",
+      "exampleDe": "Wegen Fehlverhaltens kündigen.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "law-06",
+      "verb": "mahnen",
+      "preposition": "zur",
+      "case": "Dativ",
+      "meaningAr": "ينذر لـ",
+      "exampleDe": "Zur Zahlung mahnen.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "law-07",
+      "verb": "sich einigen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يتفق على",
+      "exampleDe": "Wir haben uns auf einen Vergleich geeinigt.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "law-08",
+      "verb": "aussteigen",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "ينسحب من",
+      "exampleDe": "Aus dem Vertrag aussteigen.",
+      "level": "",
+      "topic": "Recht",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "pol-01",
+      "verb": "koalieren",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتحالف مع",
+      "exampleDe": "Die Partei koaliert mit der Opposition.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "id": "pol-02",
+      "verb": "aufrufen",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يدعو لـ",
+      "exampleDe": "Die Gewerkschaft ruft zum Streik auf.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "id": "pol-03",
+      "verb": "sich engagieren",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "ينشط لـ",
+      "exampleDe": "Er engagiert sich für den Klimaschutz.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "id": "pol-04",
+      "verb": "verhandeln",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتفاوض مع",
+      "exampleDe": "Mit den USA verhandeln.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "id": "pol-05",
+      "verb": "austreten",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "ينسحب من",
+      "exampleDe": "Großbritannien ist aus der EU ausgetreten.",
+      "level": "",
+      "topic": "Politik",
+      "tags": [
+        "pol"
+      ]
+    },
+    {
+      "id": "danger-01",
+      "verb": "sorgen",
+      "preposition": "für",
+      "case": "",
+      "meaningAr": "",
+      "exampleDe": "",
+      "level": "",
+      "topic": "Achtung",
+      "tags": [
+        "danger"
+      ],
+      "contrastVerb": "sich sorgen um"
+    },
+    {
+      "id": "danger-02",
+      "verb": "bestehen",
+      "preposition": "aus",
+      "case": "",
+      "meaningAr": "",
+      "exampleDe": "",
+      "level": "",
+      "topic": "Achtung",
+      "tags": [
+        "danger"
+      ],
+      "contrastVerb": "bestehen auf"
+    },
+    {
+      "id": "danger-03",
+      "verb": "schreiben",
+      "preposition": "an",
+      "case": "",
+      "meaningAr": "",
+      "exampleDe": "",
+      "level": "",
+      "topic": "Achtung",
+      "tags": [
+        "danger"
+      ],
+      "contrastVerb": "schreiben über"
+    }
+  ]
+}

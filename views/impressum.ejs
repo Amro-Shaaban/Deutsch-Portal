@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<%- include('partials/head') %>
+
+    <body>
+        <%- include('partials/navbar') %>
+
+            <div class="container page-content">
+                <header class="hero"
+                    style="min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
+                    <h1>Impressum</h1>
+                </header>
+
+                <div class="content-card">
+                    <h2>Angaben zum Betreiber</h2>
+                    <p>
+                        DeutschPortal ist ein persönliches, nicht kommerzielles Lernprojekt
+                        von <strong>Amr Shaaban</strong> (Waiblingen, Deutschland).
+                        Es werden keine Waren oder Dienstleistungen verkauft und keine
+                        Werbung geschaltet.
+                    </p>
+                    <h2>Kontakt</h2>
+                    <p>
+                        Fragen, Korrekturen und Anregungen erreichen den Betreiber über
+                        GitHub: <a href="https://github.com/Amro-Shaaban">github.com/Amro-Shaaban</a>
+                        oder über das <a href="/contact">Kontaktformular</a> dieser Website.
+                    </p>
+                    <!-- TODO(Amr): Bei kommerzieller Nutzung (Werbung, Abos, Verkauf) sind
+                         hier die vollständigen Angaben nach § 5 DDG zu ergänzen:
+                         ladungsfähige Anschrift und E-Mail-Adresse. -->
+                    <h2>Haftung für Inhalte</h2>
+                    <p>
+                        Die Lerninhalte werden sorgfältig erstellt, eine Gewähr für
+                        Richtigkeit und Vollständigkeit (insbesondere bei Präpositionen
+                        und Kasus) kann jedoch nicht übernommen werden. Hinweise auf
+                        Fehler sind über GitHub willkommen.
+                    </p>
+                    <h2>Urheberrecht</h2>
+                    <p>
+                        Der Quellcode ist auf
+                        <a href="https://github.com/Amro-Shaaban/Deutsch-Portal">GitHub</a>
+                        einsehbar. Inhalte dieser Website dürfen für private Lernzwecke
+                        genutzt werden.
+                    </p>
+                </div>
+            </div>
+
+            <%- include('partials/footer') %>
+                <script src="/js/search-data.js"></script>
+                <script src="/js/script.js"></script>
+    </body>
+
+</html>

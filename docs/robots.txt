@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amro-shaaban.github.io/Deutsch-Portal/sitemap.xml

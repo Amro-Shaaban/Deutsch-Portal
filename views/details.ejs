@@ -7,13 +7,13 @@
 
             <div class="container page-content">
                 <div class="page-toolbar">
-                    <a href="/" class="back-btn"><i class="fas fa-arrow-left" aria-hidden="true"></i> Übersicht</a>
+                    <a href="/" class="back-btn"><%- include('partials/icon', { name: 'arrow-left' }) %> Übersicht</a>
                     <div class="search-box search-box-compact" role="search">
                         <label class="visually-hidden" for="searchInput">Verb suchen</label>
                         <input type="search" id="searchInput" placeholder="Verb suchen …" autocomplete="off"
                             enterkeyhint="search" role="combobox" aria-expanded="false"
                             aria-controls="suggestionsList" aria-autocomplete="list">
-                        <i class="fas fa-search search-icon" aria-hidden="true"></i>
+                        <span class="search-icon"><%- include('partials/icon', { name: 'search' }) %></span>
                         <ul class="suggestions-list" id="suggestionsList" role="listbox"
                             aria-label="Suchvorschläge"></ul>
                     </div>
@@ -27,7 +27,7 @@
                 </nav>
 
                 <div class="force-show">
-                    <%- include('partials/' + partialPath) %>
+                    <%- include('partials/section') %>
                 </div>
             </div>
 

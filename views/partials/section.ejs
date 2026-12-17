@@ -1,0 +1,52 @@
+<% // Generated from data/verbs.json via lib/site.js — edit the JSON, not this table. %>
+<div id="<%= slug %>" class="section active">
+    <h3 style="color:<%= page.color %>"><%= page.heading %></h3>
+    <div class="table-wrapper"<% if (slug === 'danger') { %> style="border-color:#ef4444"<% } %>>
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th class="col-audio">🔊</th>
+                    <% if (page.kind === 'contrast') { %>
+                    <th>Verb 1</th><th style="text-align:center">VS</th><th>Verb 2</th>
+                    <% } else if (page.kind === 'form') { %>
+                    <th>Verb</th><th>Form</th><th>Bedeutung</th>
+                    <% } else if (page.kind === 'noun') { %>
+                    <th>Verb</th><th>Nomen</th><th>Bedeutung</th>
+                    <% } else if (page.kind === 'exam') { %>
+                    <th>Ausdruck</th><th>Funktion</th><th>مثال</th>
+                    <% } else { %>
+                    <th>Verb</th><th>Präp + Kasus</th><th>Bedeutung</th>
+                    <% } %>
+                </tr>
+            </thead>
+            <tbody>
+                <% for (const e of items) { %>
+                <tr>
+                    <td></td>
+                    <% if (page.kind === 'contrast') { %>
+                    <td class="verb"><%= e.verb %> <%= e.preposition %></td>
+                    <td style="text-align:center;color:#ef4444;font-weight:bold;">⚡</td>
+                    <td class="verb"><%= e.contrastVerb %></td>
+                    <% } else if (page.kind === 'form') { %>
+                    <td class="verb"><%= e.verb %></td>
+                    <td><%= e.form %></td>
+                    <td class="meaning" lang="ar"><%= e.meaningAr %><% if (e.exampleDe) { %> <span class="example" lang="de"><%= e.exampleDe %></span><% } %></td>
+                    <% } else if (page.kind === 'noun') { %>
+                    <td class="verb"><%= e.verb %></td>
+                    <td><%= e.noun %></td>
+                    <td class="meaning" lang="ar"><%= e.meaningAr %></td>
+                    <% } else if (page.kind === 'exam') { %>
+                    <td class="verb"><%= e.verb %></td>
+                    <td lang="ar"><%= e.meaningAr %></td>
+                    <td class="meaning"><span class="example" lang="de"><%= e.exampleDe %></span></td>
+                    <% } else { %>
+                    <td class="verb"><%= e.verb %></td>
+                    <td class="prep"><%= e.preposition %> <span class="badge <%= e.case === 'Dativ' ? 'dat' : e.case === 'Genitiv' ? 'gen' : 'akk' %>"><%= e.case.charAt(0) %></span></td>
+                    <td class="meaning" lang="ar"><%= e.meaningAr %><% if (e.exampleDe) { %> <span class="example" lang="de"><%= e.exampleDe %></span><% } %></td>
+                    <% } %>
+                </tr>
+                <% } %>
+            </tbody>
+        </table>
+    </div>
+</div>

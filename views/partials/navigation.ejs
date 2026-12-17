@@ -1,4 +1,4 @@
-<h3 class="nav-section-title"><i class="fas fa-layer-group"></i> Niveaus</h3>
+<h3 class="nav-section-title"><%- include('icon', { name: 'layers' }) %> Niveaus</h3>
 <div class="nav-grid">
     <a href="/level-a" class="nav-card">
         <i><svg viewBox="0 0 100 100">
@@ -58,16 +58,12 @@
     </a>
 </div>
 
-<h3 class="nav-section-title"><i class="fas fa-briefcase"></i> Fachsprache</h3>
+<h3 class="nav-section-title"><%- include('icon', { name: 'briefcase' }) %> Fachsprache</h3>
 <div class="nav-grid">
-    <a href="/med" class="nav-card"><i class="fas fa-user-md"
-            style="color:var(--med-color)"></i><span>Medizin</span></a>
-    <a href="/it" class="nav-card"><i class="fas fa-laptop-code" style="color:var(--it-color)"></i><span>IT</span></a>
-    <a href="/eng" class="nav-card"><i class="fas fa-cogs" style="color:var(--eng-color)"></i><span>Ingenieur</span></a>
-    <a href="/law" class="nav-card"><i class="fas fa-balance-scale"
-            style="color:var(--law-color)"></i><span>Recht</span></a>
-    <a href="/pol" class="nav-card"><i class="fas fa-landmark"
-            style="color:var(--pol-color)"></i><span>Politik</span></a>
-    <a href="/danger" class="nav-card"><i class="fas fa-exclamation-triangle"
-            style="color:#ef4444"></i><span>Achtung</span></a>
+    <a href="/med" class="nav-card"><span style="color:var(--med-color)"><%- include('icon', { name: 'stethoscope' }) %></span><span>Medizin</span></a>
+    <a href="/it" class="nav-card"><span style="color:var(--it-color)"><%- include('icon', { name: 'laptop-code' }) %></span><span>IT</span></a>
+    <a href="/eng" class="nav-card"><span style="color:var(--eng-color)"><%- include('icon', { name: 'cogs' }) %></span><span>Ingenieur</span></a>
+    <a href="/law" class="nav-card"><span style="color:var(--law-color)"><%- include('icon', { name: 'scale' }) %></span><span>Recht</span></a>
+    <a href="/pol" class="nav-card"><span style="color:var(--pol-color)"><%- include('icon', { name: 'landmark' }) %></span><span>Politik</span></a>
+    <a href="/danger" class="nav-card"><span style="color:#ef4444"><%- include('icon', { name: 'warning' }) %></span><span>Achtung</span></a>
 </div>

@@ -1,6 +1,7 @@
 import express from "express";
 import path from "path";
 import { fileURLToPath } from "url";
+import { detailPages, staticPages, metaFor, entriesFor } from "./lib/site.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -27,10 +28,26 @@ app.use(express.static(path.join(__dirname, "public")));
 app.use(express.urlencoded({ extended: false, limit: "10kb" }));
 
 // --- Main pages ---
-app.get("/", (req, res) => res.render("index"));
-app.get("/about", (req, res) => res.render("about"));
+app.get("/", (req, res) =>
+  res.render("index", { page: "home", meta: metaFor(staticPages.home, "home") }),
+);
+app.get("/about", (req, res) =>
+  res.render("about", { meta: metaFor(staticPages.about, "about") }),
+);
 app.get("/contact", (req, res) =>
-  res.render("contact", { status: null, form: {} }),
+  res.render("contact", {
+    status: null,
+    form: {},
+    meta: metaFor(staticPages.contact, "contact"),
+  }),
+);
+app.get("/impressum", (req, res) =>
+  res.render("impressum", { meta: metaFor(staticPages.impressum, "impressum") }),
+);
+app.get("/datenschutz", (req, res) =>
+  res.render("datenschutz", {
+    meta: metaFor(staticPages.datenschutz, "datenschutz"),
+  }),
 );
 
 // Contact form: validate on the server. This portfolio build does not send
@@ -43,6 +60,7 @@ app.post("/contact", (req, res) => {
 
   if (!name || !emailOk || message.length < 10) {
     return res.status(400).render("contact", {
+      meta: metaFor(staticPages.contact, "contact"),
       status: {
         type: "error",
         text: "Bitte füllen Sie alle Felder korrekt aus (Nachricht mindestens 10 Zeichen).",
@@ -52,6 +70,7 @@ app.post("/contact", (req, res) => {
   }
 
   return res.render("contact", {
+    meta: metaFor(staticPages.contact, "contact"),
     status: {
       type: "success",
       text: `Vielen Dank, ${name}! Ihre Eingaben sind gültig. Hinweis: Diese Portfolio-Version versendet und speichert noch keine Nachrichten.`,
@@ -60,35 +79,28 @@ app.post("/contact", (req, res) => {
   });
 });
 
-// --- Level and topic pages (one route table instead of repetition) ---
-const detailPages = {
-  "/level-a": "levels/level-a",
-  "/level-b1": "levels/level-b1",
-  "/level-b2": "levels/level-b2",
-  "/level-c1": "levels/level-c1",
-  "/level-c2": "levels/level-c2",
-  "/konjunktiv": "levels/konjunktiv",
-  "/nominalisierung": "levels/nominalisierung",
-  "/exam": "levels/exam",
-  "/med": "topics/med",
-  "/it": "topics/it",
-  "/eng": "topics/eng",
-  "/law": "topics/law",
-  "/pol": "topics/pol",
-  "/danger": "topics/danger",
-};
-
-for (const [route, partialPath] of Object.entries(detailPages)) {
-  app.get(route, (req, res) => res.render("details", { partialPath }));
+// --- Level and topic pages: generated from data/verbs.json (lib/site.js) ---
+for (const [slug, page] of Object.entries(detailPages)) {
+  app.get(`/${slug}`, (req, res) =>
+    res.render("details", {
+      slug,
+      page,
+      items: entriesFor(slug),
+      meta: metaFor({ ...page, file: `${slug}.html` }, slug),
+    }),
+  );
 }
 
 // --- 404 + error handling ---
-app.use((req, res) => res.status(404).render("404"));
+app.use((req, res) =>
+  res.status(404).render("404", { meta: metaFor(staticPages.notFound, "404") }),
+);
 
 // eslint-disable-next-line no-unused-vars
 app.use((err, req, res, next) => {
   console.error(err);
   res.status(500).render("404", {
+    meta: metaFor(staticPages.notFound, "404"),
     heading: "500 – Serverfehler",
     text: "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut.",
   });

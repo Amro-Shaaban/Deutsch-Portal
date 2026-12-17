@@ -9,7 +9,7 @@
         <input type="search" id="searchInput" placeholder="Verb suchen, z. B. anfangen …" autocomplete="off"
             enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="suggestionsList"
             aria-autocomplete="list">
-        <i class="fas fa-search search-icon" aria-hidden="true"></i>
+        <span class="search-icon"><%- include('icon', { name: 'search' }) %></span>
         <ul class="suggestions-list" id="suggestionsList" role="listbox" aria-label="Suchvorschläge"></ul>
     </div>
 </div>

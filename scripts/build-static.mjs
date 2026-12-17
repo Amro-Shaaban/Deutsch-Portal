@@ -1,11 +1,13 @@
 // Static export for GitHub Pages: renders every EJS page into docs/ with
 // relative links so the site works under /Deutsch-Portal/ on a phone.
+// Content comes from data/verbs.json via lib/site.js.
 // Run with: npm run build
 import { cpSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import ejs from "ejs";
 import { execFileSync } from "node:child_process";
+import { detailPages, staticPages, metaFor, entriesFor, SITE_URL } from "../lib/site.js";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const docs = path.join(root, "docs");
@@ -18,28 +20,12 @@ rmSync(docs, { recursive: true, force: true });
 mkdirSync(docs, { recursive: true });
 cpSync(path.join(root, "public"), docs, { recursive: true });
 
-const detailPages = {
-  "level-a": "levels/level-a",
-  "level-b1": "levels/level-b1",
-  "level-b2": "levels/level-b2",
-  "level-c1": "levels/level-c1",
-  "level-c2": "levels/level-c2",
-  konjunktiv: "levels/konjunktiv",
-  nominalisierung: "levels/nominalisierung",
-  exam: "levels/exam",
-  med: "topics/med",
-  it: "topics/it",
-  eng: "topics/eng",
-  law: "topics/law",
-  pol: "topics/pol",
-  danger: "topics/danger",
-};
-
 // Rewrite server-absolute URLs to relative static ones.
 function relativize(html) {
   return html
     .replaceAll('href="/css/', 'href="css/')
     .replaceAll('src="/js/', 'src="js/')
+    .replaceAll('href="/favicon.svg"', 'href="favicon.svg"')
     .replaceAll('href="/"', 'href="index.html"')
     .replace(/href="\/([a-z0-9-]+)"/g, 'href="$1.html"')
     .replaceAll('action="/contact"', 'action="contact.html" data-static-contact="1"');
@@ -53,12 +39,35 @@ async function render(template, data, outFile) {
   console.log("docs/" + outFile);
 }
 
-await render("index.ejs", { page: "home" }, "index.html");
-await render("about.ejs", {}, "about.html");
-await render("contact.ejs", { status: null, form: {} }, "contact.html");
-await render("404.ejs", {}, "404.html");
-for (const [name, partialPath] of Object.entries(detailPages)) {
-  await render("details.ejs", { partialPath }, `${name}.html`);
+await render("index.ejs", { page: "home", meta: metaFor(staticPages.home, "home") }, "index.html");
+await render("about.ejs", { meta: metaFor(staticPages.about, "about") }, "about.html");
+await render("contact.ejs", { status: null, form: {}, meta: metaFor(staticPages.contact, "contact") }, "contact.html");
+await render("impressum.ejs", { meta: metaFor(staticPages.impressum, "impressum") }, "impressum.html");
+await render("datenschutz.ejs", { meta: metaFor(staticPages.datenschutz, "datenschutz") }, "datenschutz.html");
+await render("404.ejs", { meta: metaFor(staticPages.notFound, "404") }, "404.html");
+for (const [slug, page] of Object.entries(detailPages)) {
+  await render(
+    "details.ejs",
+    { slug, page, items: entriesFor(slug), meta: metaFor({ ...page, file: `${slug}.html` }, slug) },
+    `${slug}.html`,
+  );
 }
+
+// SEO: sitemap + robots (absolute URLs for crawlers).
+const urls = [
+  `${SITE_URL}/`,
+  ...["about", "contact", "impressum", "datenschutz"].map((s) => `${SITE_URL}/${s}.html`),
+  ...Object.keys(detailPages).map((s) => `${SITE_URL}/${s}.html`),
+];
+writeFileSync(
+  path.join(docs, "sitemap.xml"),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+    .map((u) => `  <url><loc>${u}</loc></url>`)
+    .join("\n")}\n</urlset>\n`,
+);
+writeFileSync(
+  path.join(docs, "robots.txt"),
+  `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\n`,
+);
 writeFileSync(path.join(docs, ".nojekyll"), "");
 console.log("Static export complete.");

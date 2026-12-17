@@ -26,7 +26,9 @@ version published with GitHub Pages (works on any phone, no install needed).
 
 - Node.js (ES modules), Express 5, EJS templates with shared partials
 - Vanilla JavaScript and CSS on the front end (no framework)
-- Font Awesome and Google Fonts via CDN
+- No external CDNs: system fonts and local inline SVG icons (DSGVO-friendly)
+- Content as structured data in `data/verbs.json` (134 entries), pages and search generated from it
+- SEO per page (unique titles, Open Graph, canonical, sitemap, robots) and GitHub Actions CI
 
 ## Run locally
 
@@ -40,8 +42,10 @@ npm run build    # regenerate the static GitHub Pages export in docs/
 ## Project structure
 
 ```
-app.js              Express server, route table, contact validation, 404/errors
-views/              EJS pages and partials (levels/, topics/)
+app.js              Express server, routes, contact validation, 404/errors
+data/verbs.json     Single source of truth: all verbs/topics as structured data
+lib/site.js         Page metadata (SEO) + content loader
+views/              EJS pages and partials (section table generated from data)
 public/css/         Stylesheet
 public/js/          Search, dark mode, text-to-speech
 test/               Node test-runner tests
@@ -51,6 +55,7 @@ docs/               Generated GitHub Pages site (npm run build)
 
 ## Roadmap
 
+- PWA: installable, offline-capable, own domain
 - Move content into a database with a search API
 - User accounts with saved favourites and learning progress
 - Spaced-repetition flashcards and short quizzes

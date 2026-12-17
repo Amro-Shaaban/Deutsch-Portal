@@ -34,14 +34,13 @@
                                 required><%= form.message || '' %></textarea>
                         </div>
 
-                        <button type="submit" class="submit-btn">Nachricht senden <i
-                                class="fas fa-paper-plane"></i></button>
+                        <button type="submit" class="submit-btn">Nachricht senden <%- include('partials/icon', { name: 'paper-plane' }) %></button>
                     </form>
 
                     <div class="contact-info">
                         <h3>Andere Wege</h3>
-                        <p><i class="fab fa-github"></i> <a href="https://github.com/Amro-Shaaban">github.com/Amro-Shaaban</a></p>
-                        <p><i class="fas fa-map-marker-alt"></i> Waiblingen, Deutschland</p>
+                        <p><%- include('partials/icon', { name: 'github' }) %> <a href="https://github.com/Amro-Shaaban">github.com/Amro-Shaaban</a></p>
+                        <p><%- include('partials/icon', { name: 'map-marker' }) %> Waiblingen, Deutschland</p>
                         </div>
                 </div>
             </div>

@@ -10,13 +10,13 @@
     <div class="footer-content">
         <div class="footer-col brand-col">
             <div class="footer-logo">
-                <i class="fas fa-book-open"></i> DeutschPortal
+                <%- include('icon', { name: 'book-open' }) %> DeutschPortal
             </div>
             <p class="footer-desc">
                 Die ultimative Plattform zum Erlernen der deutschen Sprache. Von A1 bis C2, plus Fachsprache für Profis.
             </p>
             <div class="social-links">
-                <a href="https://github.com/Amro-Shaaban" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://github.com/Amro-Shaaban" aria-label="GitHub"><%- include('icon', { name: 'github' }) %></a>
             </div>
         </div>
 
@@ -53,9 +53,8 @@
         <p>
             &copy; <%= new Date().getFullYear() %> DeutschPortal.
                 Developed by <a href="https://github.com/Amro-Shaaban" class="dev-signature">Amr Shaaban</a>
-                with <i class="fas fa-heart" style="color: #ef4444;"> </i> in Germany.
+                with <span style="color: #ef4444;"><%- include('icon', { name: 'heart' }) %></span> in Germany.
         </p>
-
-        
+        <p class="footer-legal"><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></p>
     </div>
 </footer>
