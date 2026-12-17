@@ -28,6 +28,12 @@ test.describe("DeutschPortal mobile journeys", () => {
     console.log(
       `after tap: aria=${await menu.getAttribute("aria-expanded")} class=${await page.locator("#navLinks").getAttribute("class")}`,
     );
+    const dispatched = await page.evaluate(() => {
+      const btn = document.getElementById("menuToggle");
+      btn.click();
+      return btn.getAttribute("aria-expanded");
+    });
+    console.log(`after dispatched click: aria=${dispatched}`);
     await expect(menu).toHaveAttribute("aria-expanded", "true");
     await expect(page.locator("#navLinks")).toHaveClass(/open/);
     await expect(page.locator("#navLinks a", { hasText: "Lernen" })).toBeVisible();
