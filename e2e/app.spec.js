@@ -13,7 +13,8 @@ test.describe("DeutschPortal mobile journeys", () => {
 
     const menu = page.locator("#menuToggle");
     await expect(menu).toBeVisible();
-    await menu.click();
+    await page.waitForLoadState("networkidle");
+    await menu.tap();
     await expect(menu).toHaveAttribute("aria-expanded", "true");
     await expect(page.locator("#navLinks")).toHaveClass(/open/);
     await expect(page.locator("#navLinks a", { hasText: "Lernen" })).toBeVisible();
