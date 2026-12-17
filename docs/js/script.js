@@ -8,6 +8,7 @@ const ICON_PATHS = {
   sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
   bars: '<path d="M4 6h16M4 12h16M4 18h16"/>',
   times: '<path d="M18 6 6 18M6 6l12 12"/>',
+  star: '<path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8Z"/>',
   volume: '<path d="M11 5 6 9H3v6h3l5 4V5Zm4.5 2.5a5 5 0 0 1 0 9M18 5a9 9 0 0 1 0 14"/>',
 };
 function iconSvg(name) {
@@ -24,6 +25,8 @@ document.addEventListener("DOMContentLoaded", () => {
   initSearch();
   highlightFromQuery();
   initStaticContact();
+  initFavoritesPage();
+  initPwa();
 });
 
 // === Dark mode (persisted) ===
@@ -105,6 +108,8 @@ function setupTableFeatures() {
         button.innerHTML = iconSvg("volume");
         button.addEventListener("click", () => speakText(verbText, exampleText));
         firstCell.replaceChildren(button);
+        const entryId = row.dataset.entryId;
+        if (entryId) firstCell.appendChild(favButton(entryId, verbText));
       }
     });
   });
@@ -307,3 +312,133 @@ function showSection(id) {
   );
 }
 window.showSection = showSection;
+
+// === Favorites (localStorage, no account, works offline) ===
+const FAV_KEY = "dp-favorites";
+function loadFavorites() {
+  try {
+    const ids = JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
+    return Array.isArray(ids) ? ids.filter((id) => typeof id === "string") : [];
+  } catch {
+    return [];
+  }
+}
+function saveFavorites(ids) {
+  try {
+    localStorage.setItem(FAV_KEY, JSON.stringify(ids));
+  } catch {
+    /* storage unavailable */
+  }
+}
+function favButton(entryId, label) {
+  const button = document.createElement("button");
+  button.className = "fav-btn";
+  button.type = "button";
+  const paint = () => {
+    const active = loadFavorites().includes(entryId);
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-pressed", String(active));
+    button.setAttribute(
+      "aria-label",
+      active ? `„${label}“ aus Favoriten entfernen` : `„${label}“ zu Favoriten hinzufügen`,
+    );
+    button.innerHTML = iconSvg("star");
+  };
+  button.addEventListener("click", () => {
+    const ids = loadFavorites();
+    saveFavorites(
+      ids.includes(entryId) ? ids.filter((id) => id !== entryId) : [...ids, entryId],
+    );
+    paint();
+    document.dispatchEvent(new CustomEvent("dp-favorites-changed"));
+  });
+  paint();
+  return button;
+}
+
+function initFavoritesPage() {
+  const list = document.getElementById("favList");
+  if (!list) return;
+  const empty = document.getElementById("favEmpty");
+  const noMatch = document.getElementById("favNoMatch");
+  const search = document.getElementById("favSearch");
+  const data = Array.isArray(window.SEARCH_DATA) ? window.SEARCH_DATA : [];
+  const byId = new Map(data.map((e) => [e.id, e]));
+
+  const render = () => {
+    const query = (search?.value || "").trim().toLowerCase();
+    const favorites = loadFavorites()
+      .map((id) => byId.get(id))
+      .filter(Boolean)
+      .filter(
+        (e) =>
+          !query ||
+          e.verb.toLowerCase().includes(query) ||
+          e.meaning.toLowerCase().includes(query),
+      );
+    list.replaceChildren();
+    if (empty) empty.hidden = loadFavorites().length > 0;
+    if (noMatch) noMatch.hidden = !(loadFavorites().length && !favorites.length);
+    for (const entry of favorites) {
+      const card = document.createElement("article");
+      card.className = "fav-card";
+      const title = document.createElement("h3");
+      title.textContent = entry.verb;
+      const meta = document.createElement("p");
+      meta.className = "fav-meta";
+      meta.textContent = [entry.level, entry.case].filter(Boolean).join(" · ");
+      const meaning = document.createElement("p");
+      meaning.lang = "ar";
+      meaning.textContent = entry.meaning;
+      const example = document.createElement("p");
+      example.className = "example";
+      example.lang = "de";
+      example.textContent = entry.example || "";
+      const actions = document.createElement("div");
+      actions.className = "fav-actions";
+      const speak = document.createElement("button");
+      speak.type = "button";
+      speak.className = "speak-btn";
+      speak.setAttribute("aria-label", `Pronounce ${entry.verb}`);
+      speak.innerHTML = iconSvg("volume");
+      speak.addEventListener("click", () => speakText(entry.verb, entry.example));
+      const open = document.createElement("a");
+      open.href = targetUrl(entry);
+      open.textContent = "Ansehen · عرض";
+      actions.append(speak, favButton(entry.id, entry.verb), open);
+      card.append(title, meta, meaning, example, actions);
+      list.appendChild(card);
+    }
+  };
+  search?.addEventListener("input", render);
+  document.addEventListener("dp-favorites-changed", render);
+  render();
+}
+
+// === PWA: service worker (offline) + install prompt ===
+function initPwa() {
+  if ("serviceWorker" in navigator) {
+    // Relative to the current page: works under /Deutsch-Portal/ and at /.
+    navigator.serviceWorker.register("sw.js").catch(() => {
+      /* offline support is progressive enhancement */
+    });
+  }
+  const installBtn = document.getElementById("installBtn");
+  if (!installBtn) return;
+  let deferredPrompt = null;
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    installBtn.hidden = false;
+  });
+  installBtn.addEventListener("click", async () => {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    await deferredPrompt.userChoice.catch(() => null);
+    deferredPrompt = null;
+    installBtn.hidden = true;
+  });
+  window.addEventListener("appinstalled", () => {
+    installBtn.hidden = true;
+  });
+}

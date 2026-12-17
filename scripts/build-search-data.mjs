@@ -8,6 +8,10 @@ import { entries } from "../lib/site.js";
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 const index = entries.map((e) => ({
+  id: e.id,
+  preposition: e.preposition || "",
+  case: e.case || "",
+  level: e.level || e.topic || "",
   verb: e.preposition && e.topic === "Achtung" ? `${e.verb} ${e.preposition}` : e.verb,
   meaning: e.meaningAr,
   example: e.exampleDe,

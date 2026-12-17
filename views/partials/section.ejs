@@ -21,7 +21,7 @@
             </thead>
             <tbody>
                 <% for (const e of items) { %>
-                <tr>
+                <tr data-entry-id="<%= e.id %>">
                     <td></td>
                     <% if (page.kind === 'contrast') { %>
                     <td class="verb"><%= e.verb %> <%= e.preposition %></td>

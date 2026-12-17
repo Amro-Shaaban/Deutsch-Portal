@@ -16,6 +16,12 @@
             <a href="/" class="nav-link <%= typeof page !== 'undefined' && page === 'home' ? 'active' : '' %>">
                 <%- include('icon', { name: 'home' }) %><span>Startseite</span>
             </a>
+            <a href="/favorites" class="nav-link">
+                <span aria-hidden="true">⭐</span><span>Favoriten · المفضلة</span>
+            </a>
+            <button class="nav-link install-btn" id="installBtn" type="button" hidden>
+                <span aria-hidden="true">📲</span><span>App installieren · ثبّت التطبيق</span>
+            </button>
             <a href="/about" class="nav-link">
                 <%- include('icon', { name: 'info' }) %><span>Über uns</span>
             </a>

@@ -26,6 +26,8 @@ function relativize(html) {
     .replaceAll('href="/css/', 'href="css/')
     .replaceAll('src="/js/', 'src="js/')
     .replaceAll('href="/favicon.svg"', 'href="favicon.svg"')
+    .replaceAll('href="/manifest.webmanifest"', 'href="manifest.webmanifest"')
+    .replaceAll('href="/icons/', 'href="icons/')
     .replaceAll('href="/"', 'href="index.html"')
     .replace(/href="\/([a-z0-9-]+)"/g, 'href="$1.html"')
     .replaceAll('action="/contact"', 'action="contact.html" data-static-contact="1"');
@@ -42,6 +44,8 @@ async function render(template, data, outFile) {
 await render("index.ejs", { page: "home", meta: metaFor(staticPages.home, "home") }, "index.html");
 await render("about.ejs", { meta: metaFor(staticPages.about, "about") }, "about.html");
 await render("contact.ejs", { status: null, form: {}, meta: metaFor(staticPages.contact, "contact") }, "contact.html");
+await render("favorites.ejs", { meta: metaFor(staticPages.favorites, "favorites") }, "favorites.html");
+await render("offline.ejs", { meta: metaFor(staticPages.offline, "offline") }, "offline.html");
 await render("impressum.ejs", { meta: metaFor(staticPages.impressum, "impressum") }, "impressum.html");
 await render("datenschutz.ejs", { meta: metaFor(staticPages.datenschutz, "datenschutz") }, "datenschutz.html");
 await render("404.ejs", { meta: metaFor(staticPages.notFound, "404") }, "404.html");
@@ -56,7 +60,7 @@ for (const [slug, page] of Object.entries(detailPages)) {
 // SEO: sitemap + robots (absolute URLs for crawlers).
 const urls = [
   `${SITE_URL}/`,
-  ...["about", "contact", "impressum", "datenschutz"].map((s) => `${SITE_URL}/${s}.html`),
+  ...["about", "contact", "favorites", "impressum", "datenschutz"].map((s) => `${SITE_URL}/${s}.html`),
   ...Object.keys(detailPages).map((s) => `${SITE_URL}/${s}.html`),
 ];
 writeFileSync(

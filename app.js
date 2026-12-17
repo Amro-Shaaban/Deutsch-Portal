@@ -41,6 +41,12 @@ app.get("/contact", (req, res) =>
     meta: metaFor(staticPages.contact, "contact"),
   }),
 );
+app.get("/favorites", (req, res) =>
+  res.render("favorites", { meta: metaFor(staticPages.favorites, "favorites") }),
+);
+app.get("/offline", (req, res) =>
+  res.render("offline", { meta: metaFor(staticPages.offline, "offline") }),
+);
 app.get("/impressum", (req, res) =>
   res.render("impressum", { meta: metaFor(staticPages.impressum, "impressum") }),
 );

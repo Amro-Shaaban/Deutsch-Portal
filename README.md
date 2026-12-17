@@ -12,12 +12,29 @@ politics — with Arabic meanings and German example sentences.
 **https://amro-shaaban.github.io/Deutsch-Portal/** — mobile-friendly static
 version published with GitHub Pages (works on any phone, no install needed).
 
+## Install as an app (PWA)
+
+DeutschPortal is an installable Progressive Web App: it works offline after
+the first visit, including your favourites.
+
+- **Android (Chrome):** open the live link, tap the **⋮ menu → “Install app”**
+  (or “Add to Home screen”), or use the **“App installieren · ثبّت التطبيق”**
+  button in the site menu when it appears. Confirm with **Install**.
+- **iPhone/iPad (Safari):** open the live link, tap **Share → “Add to Home
+  Screen”**, then **Add**.
+- **Desktop (Chrome/Edge):** click the install icon in the address bar.
+
+Favourites (⭐) and the dark-mode choice are stored only on your device
+(`localStorage`) — no account, no tracking.
+
 ## Features
 
 - **Instant verb search** with suggestions, keyboard navigation (arrow keys +
   Enter) and match highlighting
 - **Pronunciation** of verbs and examples via the Web Speech API
 - **Dark mode** persisted in `localStorage`, working on every page
+- **Installable PWA**: offline-capable via service worker, app icons, install prompt
+- **Favourites** (⭐ per verb) stored locally, with their own searchable page
 - Level pages (A1/A2, B1, B2, C1, C2), grammar topics and specialist sections
 - Server-side validated contact form, custom 404 page, basic security headers
 - Automated route/form tests with Node's built-in test runner
@@ -27,7 +44,7 @@ version published with GitHub Pages (works on any phone, no install needed).
 - Node.js (ES modules), Express 5, EJS templates with shared partials
 - Vanilla JavaScript and CSS on the front end (no framework)
 - No external CDNs: system fonts and local inline SVG icons (DSGVO-friendly)
-- Content as structured data in `data/verbs.json` (134 entries), pages and search generated from it
+- Content as structured data in `data/verbs.json` (158 entries), pages and search generated from it
 - SEO per page (unique titles, Open Graph, canonical, sitemap, robots) and GitHub Actions CI
 
 ## Run locally
@@ -55,10 +72,10 @@ docs/               Generated GitHub Pages site (npm run build)
 
 ## Roadmap
 
-- PWA: installable, offline-capable, own domain
-- Move content into a database with a search API
-- User accounts with saved favourites and learning progress
-- Spaced-repetition flashcards and short quizzes
+- Own domain (decision pending)
+- Expand content further (C2 and specialist topics) with linguistic review
+- Spaced-repetition flashcards and short quizzes (local first)
+- User accounts with sync only if real users ask for it
 
 ## Author
 

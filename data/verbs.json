@@ -1,6 +1,6 @@
 {
   "$schema-note": "Single source of truth for DeutschPortal content. Edit here; pages and search index are generated from this file.",
-  "count": 134,
+  "count": 158,
   "entries": [
     {
       "id": "level-a-01",
@@ -1751,6 +1751,318 @@
         "danger"
       ],
       "contrastVerb": "schreiben über"
+    },
+    {
+      "id": "level-a-17",
+      "verb": "wohnen",
+      "preposition": "in",
+      "case": "Dativ",
+      "meaningAr": "يسكن في",
+      "exampleDe": "Ich wohne in einer kleinen Wohnung in Waiblingen.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-18",
+      "verb": "kommen",
+      "preposition": "aus",
+      "case": "Dativ",
+      "meaningAr": "يأتي من",
+      "exampleDe": "Sie kommt aus Ägypten und lernt Deutsch.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-19",
+      "verb": "fahren",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يسافر بـ / يركب",
+      "exampleDe": "Wir fahren mit dem Zug nach Stuttgart.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-20",
+      "verb": "sprechen",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يتحدث عن",
+      "exampleDe": "Wir sprechen über den neuen Kurs.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-21",
+      "verb": "lernen",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يذاكر من أجل",
+      "exampleDe": "Ich lerne für die Prüfung am Freitag.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-22",
+      "verb": "spielen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يلعب مع",
+      "exampleDe": "Die Kinder spielen mit dem Ball im Garten.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-23",
+      "verb": "gehen",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يذهب إلى",
+      "exampleDe": "Morgen gehe ich zum Arzt.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-24",
+      "verb": "gratulieren",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يهنئ على",
+      "exampleDe": "Ich gratuliere dir zum Geburtstag.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-25",
+      "verb": "sich bedanken",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يشكر على",
+      "exampleDe": "Ich bedanke mich für deine Hilfe.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-26",
+      "verb": "sich treffen",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يلتقي بـ",
+      "exampleDe": "Am Samstag treffe ich mich mit meinen Freunden.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-27",
+      "verb": "passen",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يناسب / يليق بـ",
+      "exampleDe": "Die Jacke passt gut zu deiner Hose.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-a-28",
+      "verb": "riechen",
+      "preposition": "nach",
+      "case": "Dativ",
+      "meaningAr": "تفوح رائحته بـ",
+      "exampleDe": "Die Suppe riecht nach Knoblauch.",
+      "level": "A1/A2",
+      "topic": "",
+      "tags": [
+        "level-a"
+      ]
+    },
+    {
+      "id": "level-b1-20",
+      "verb": "hoffen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يأمل في",
+      "exampleDe": "Wir hoffen auf besseres Wetter.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-21",
+      "verb": "sich sorgen",
+      "preposition": "um",
+      "case": "Akkusativ",
+      "meaningAr": "يقلق على",
+      "exampleDe": "Die Mutter sorgt sich um ihren Sohn.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-22",
+      "verb": "sich wundern",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "يتعجب من",
+      "exampleDe": "Ich wundere mich über die hohen Preise.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-23",
+      "verb": "sich konzentrieren",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يركز على",
+      "exampleDe": "Bitte konzentriere dich auf die Aufgabe.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-24",
+      "verb": "sich entschuldigen",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يعتذر عن",
+      "exampleDe": "Er entschuldigt sich für die Verspätung.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-25",
+      "verb": "sich anmelden",
+      "preposition": "zu",
+      "case": "Dativ",
+      "meaningAr": "يسجل في",
+      "exampleDe": "Ich melde mich zu einem Deutschkurs an.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-26",
+      "verb": "Angst haben",
+      "preposition": "vor",
+      "case": "Dativ",
+      "meaningAr": "يخاف من",
+      "exampleDe": "Das Kind hat Angst vor dem Hund.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-27",
+      "verb": "protestieren",
+      "preposition": "gegen",
+      "case": "Akkusativ",
+      "meaningAr": "يحتج على",
+      "exampleDe": "Viele Menschen protestieren gegen die neuen Regeln.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-28",
+      "verb": "sich verabschieden",
+      "preposition": "von",
+      "case": "Dativ",
+      "meaningAr": "يودّع",
+      "exampleDe": "Wir verabschieden uns von unseren Gästen.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-29",
+      "verb": "bestehen",
+      "preposition": "auf",
+      "case": "Dativ",
+      "meaningAr": "يصرّ على",
+      "exampleDe": "Er besteht auf einer schriftlichen Antwort.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-30",
+      "verb": "sich schützen",
+      "preposition": "vor",
+      "case": "Dativ",
+      "meaningAr": "يحمي نفسه من",
+      "exampleDe": "Mit Sonnencreme schützt man sich vor der Sonne.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
+    },
+    {
+      "id": "level-b1-31",
+      "verb": "sich aufregen",
+      "preposition": "über",
+      "case": "Akkusativ",
+      "meaningAr": "ينفعل / يغضب بسبب",
+      "exampleDe": "Er regt sich über den Verkehr auf.",
+      "level": "B1",
+      "topic": "",
+      "tags": [
+        "level-b1"
+      ]
     }
   ]
 }

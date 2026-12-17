@@ -8,6 +8,12 @@
     <link rel="canonical" href="https://amro-shaaban.github.io/Deutsch-Portal/level-a.html">
     <meta name="theme-color" content="#2563eb">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="DeutschPortal">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="DeutschPortal">
     <meta property="og:locale" content="de_DE">
@@ -44,6 +50,12 @@
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></svg>
 <span>Startseite</span>
             </a>
+            <a href="favorites.html" class="nav-link">
+                <span aria-hidden="true">⭐</span><span>Favoriten · المفضلة</span>
+            </a>
+            <button class="nav-link install-btn" id="installBtn" type="button" hidden>
+                <span aria-hidden="true">📲</span><span>App installieren · ثبّت التطبيق</span>
+            </button>
             <a href="about.html" class="nav-link">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
 <span>Über uns</span>
@@ -100,7 +112,7 @@
             </thead>
             <tbody>
                 
-                <tr>
+                <tr data-entry-id="level-a-01">
                     <td></td>
                     
                     <td class="verb">anfangen</td>
@@ -109,7 +121,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-02">
                     <td></td>
                     
                     <td class="verb">antworten</td>
@@ -118,7 +130,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-03">
                     <td></td>
                     
                     <td class="verb">arbeiten</td>
@@ -127,7 +139,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-04">
                     <td></td>
                     
                     <td class="verb">danken</td>
@@ -136,7 +148,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-05">
                     <td></td>
                     
                     <td class="verb">denken</td>
@@ -145,7 +157,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-06">
                     <td></td>
                     
                     <td class="verb">einladen</td>
@@ -154,7 +166,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-07">
                     <td></td>
                     
                     <td class="verb">erzählen</td>
@@ -163,7 +175,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-08">
                     <td></td>
                     
                     <td class="verb">fragen</td>
@@ -172,7 +184,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-09">
                     <td></td>
                     
                     <td class="verb">glauben</td>
@@ -181,7 +193,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-10">
                     <td></td>
                     
                     <td class="verb">helfen</td>
@@ -190,7 +202,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-11">
                     <td></td>
                     
                     <td class="verb">lachen</td>
@@ -199,7 +211,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-12">
                     <td></td>
                     
                     <td class="verb">schreiben</td>
@@ -208,7 +220,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-13">
                     <td></td>
                     
                     <td class="verb">sprechen</td>
@@ -217,7 +229,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-14">
                     <td></td>
                     
                     <td class="verb">suchen</td>
@@ -226,7 +238,7 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-15">
                     <td></td>
                     
                     <td class="verb">telefonieren</td>
@@ -235,12 +247,120 @@
                     
                 </tr>
                 
-                <tr>
+                <tr data-entry-id="level-a-16">
                     <td></td>
                     
                     <td class="verb">warten</td>
                     <td class="prep">auf <span class="badge akk">A</span></td>
                     <td class="meaning" lang="ar">ينتظر <span class="example" lang="de">Ich warte am Bahnhof auf dich.</span></td>
+                    
+                </tr>
+                
+                <tr data-entry-id="level-a-17">
+                    <td></td>
+                    
+                    <td class="verb">wohnen</td>
+                    <td class="prep">in <span class="badge dat">D</span></td>
+                    <td class="meaning" lang="ar">يسكن في <span class="example" lang="de">Ich wohne in einer kleinen Wohnung in Waiblingen.</span></td>
+                    
+                </tr>
+                
+                <tr data-entry-id="level-a-18">
+                    <td></td>
+                    
+                    <td class="verb">kommen</td>
+                    <td class="prep">aus <span class="badge dat">D</span></td>
+                    <td class="meaning" lang="ar">يأتي من <span class="example" lang="de">Sie kommt aus Ägypten und lernt Deutsch.</span></td>
+                    
+                </tr>
+                
+                <tr data-entry-id="level-a-19">
+                    <td></td>
+                    
+                    <td class="verb">fahren</td>
+                    <td class="prep">mit <span class="badge dat">D</span></td>
+                    <td class="meaning" lang="ar">يسافر بـ / يركب <span class="example" lang="de">Wir fahren mit dem Zug nach Stuttgart.</span></td>
+                    
+                </tr>
+                
+                <tr data-entry-id="level-a-20">
+                    <td></td>
+                    
+                    <td class="verb">sprechen</td>
+                    <td class="prep">über <span class="badge akk">A</span></td>
+                    <td class="meaning" lang="ar">يتحدث عن <span class="example" lang="de">Wir sprechen über den neuen Kurs.</span></td>
+                    
+                </tr>
+                
+                <tr data-entry-id="level-a-21">
+                    <td></td>
+                    
+                    <td class="verb">lernen</td>
+                    <td class="prep">für <span class="badge akk">A</span></td>
+                    <td class="meaning" lang="ar">يذاكر من أجل <span class="example" lang="de">Ich lerne für die Prüfung am Freitag.</span></td>
+                    
+                </tr>
+                
+                <tr data-entry-id="level-a-22">
+                    <td></td>
+                    
+                    <td class="verb">spielen</td>
+                    <td class="prep">mit <span class="badge dat">D</span></td>
+                    <td class="meaning" lang="ar">يلعب مع <span class="example" lang="de">Die Kinder spielen mit dem Ball im Garten.</span></td>
+                    
+                </tr>
+                
+                <tr data-entry-id="level-a-23">
+                    <td></td>
+                    
+                    <td class="verb">gehen</td>
+                    <td class="prep">zu <span class="badge dat">D</span></td>
+                    <td class="meaning" lang="ar">يذهب إلى <span class="example" lang="de">Morgen gehe ich zum Arzt.</span></td>
+                    
+                </tr>
+                
+                <tr data-entry-id="level-a-24">
+                    <td></td>
+                    
+                    <td class="verb">gratulieren</td>
+                    <td class="prep">zu <span class="badge dat">D</span></td>
+                    <td class="meaning" lang="ar">يهنئ على <span class="example" lang="de">Ich gratuliere dir zum Geburtstag.</span></td>
+                    
+                </tr>
+                
+                <tr data-entry-id="level-a-25">
+                    <td></td>
+                    
+                    <td class="verb">sich bedanken</td>
+                    <td class="prep">für <span class="badge akk">A</span></td>
+                    <td class="meaning" lang="ar">يشكر على <span class="example" lang="de">Ich bedanke mich für deine Hilfe.</span></td>
+                    
+                </tr>
+                
+                <tr data-entry-id="level-a-26">
+                    <td></td>
+                    
+                    <td class="verb">sich treffen</td>
+                    <td class="prep">mit <span class="badge dat">D</span></td>
+                    <td class="meaning" lang="ar">يلتقي بـ <span class="example" lang="de">Am Samstag treffe ich mich mit meinen Freunden.</span></td>
+                    
+                </tr>
+                
+                <tr data-entry-id="level-a-27">
+                    <td></td>
+                    
+                    <td class="verb">passen</td>
+                    <td class="prep">zu <span class="badge dat">D</span></td>
+                    <td class="meaning" lang="ar">يناسب / يليق بـ <span class="example" lang="de">Die Jacke passt gut zu deiner Hose.</span></td>
+                    
+                </tr>
+                
+                <tr data-entry-id="level-a-28">
+                    <td></td>
+                    
+                    <td class="verb">riechen</td>
+                    <td class="prep">nach <span class="badge dat">D</span></td>
+                    <td class="meaning" lang="ar">تفوح رائحته بـ <span class="example" lang="de">Die Suppe riecht nach Knoblauch.</span></td>
                     
                 </tr>
                 
