@@ -514,7 +514,10 @@ function initFavoritesPage() {
   document.addEventListener("dp-favorites-changed", render);
 
   // Export / import so favorites survive a device or browser change.
+  // Export/import includes SRS progress when learn.js is loaded (it is on
+  // this page), so one file backs up favorites + learning state together.
   document.getElementById("favExport")?.addEventListener("click", () => {
+    if (typeof exportProgressFile === "function") return exportProgressFile();
     const blob = new Blob(
       [JSON.stringify({ app: "DeutschPortal", favorites: loadFavorites() }, null, 2)],
       { type: "application/json" },
@@ -530,15 +533,20 @@ function initFavoritesPage() {
     const file = importInput.files?.[0];
     if (!file) return;
     try {
-      const parsed = JSON.parse(await file.text());
-      const ids = Array.isArray(parsed) ? parsed : parsed.favorites;
-      if (!Array.isArray(ids)) throw new Error("bad format");
-      const known = knownIds();
-      const valid = ids.filter(
-        (id) => typeof id === "string" && (!known || known.has(id)),
-      );
-      saveFavorites([...new Set([...loadFavorites(), ...valid])]);
-      announce(`Favoriten importiert: ${valid.length}. · تم استيراد المفضلة.`);
+      if (typeof importProgressFile === "function") {
+        const result = await importProgressFile(file);
+        announce(`Importiert: ${result.favorites} Favoriten, ${result.cards} Lernkarten. · تم استيراد المفضلة والتقدم.`);
+      } else {
+        const parsed = JSON.parse(await file.text());
+        const ids = Array.isArray(parsed) ? parsed : parsed.favorites;
+        if (!Array.isArray(ids)) throw new Error("bad format");
+        const known = knownIds();
+        const valid = ids.filter(
+          (id) => typeof id === "string" && (!known || known.has(id)),
+        );
+        saveFavorites([...new Set([...loadFavorites(), ...valid])]);
+        announce(`Favoriten importiert: ${valid.length}. · تم استيراد المفضلة.`);
+      }
       render();
     } catch {
       announce("Import fehlgeschlagen: ungültige Datei. · فشل الاستيراد: ملف غير صالح.");

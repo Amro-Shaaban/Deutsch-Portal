@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<%- include('partials/head') %>
+    <body>
+        <%- include('partials/navbar') %>
+            <div class="container page-content">
+                <header class="hero" style="min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
+                    <h1>✏️ Quiz · <span lang="ar">اختبار قصير</span></h1>
+                    <p lang="ar">أسئلة سريعة في حرف الجر والحالة والمعنى، بتصحيح فوري ومثال — يعمل دون إنترنت.</p>
+                </header>
+
+                <section class="learn-panel" id="quizSetup" aria-labelledby="quizSetupTitle">
+                    <h2 id="quizSetupTitle">Quiz einrichten · <span lang="ar">إعداد الاختبار</span></h2>
+                    <div class="learn-controls">
+                        <label for="quizLevel">Niveau · <span lang="ar">المستوى</span></label>
+                        <select id="quizLevel">
+                            <option value="all" selected>Alle · الكل</option>
+                            <option value="favorites">⭐ Favoriten · المفضلة</option>
+                            <option value="A1/A2">A1/A2</option>
+                            <option value="B1">B1</option>
+                            <option value="B2">B2</option>
+                            <option value="C1">C1</option>
+                            <option value="C2">C2</option>
+                            <option value="topic">Fachsprache · لغة تخصصية</option>
+                        </select>
+                        <label for="quizType">Fragetyp · <span lang="ar">نوع السؤال</span></label>
+                        <select id="quizType">
+                            <option value="mixed" selected>Gemischt · مختلط</option>
+                            <option value="preposition">Präposition · حرف الجر</option>
+                            <option value="case">Kasus · الحالة</option>
+                            <option value="meaning">Bedeutung · المعنى العربي</option>
+                        </select>
+                        <button type="button" id="quizStart" class="submit-btn">10 Fragen starten · ابدأ 10 أسئلة</button>
+                    </div>
+                    <p class="fav-note" id="quizHint" aria-live="polite"></p>
+                </section>
+
+                <section id="quizSession" class="learn-panel" hidden aria-live="polite">
+                    <p class="learn-progress" id="quizProgress"></p>
+                    <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="quizProgressFill"></div></div>
+                    <article class="flashcard" id="quizCard"></article>
+                    <div id="quizOptions" class="quiz-options" role="group" aria-label="Antwortmöglichkeiten · اختيارات الإجابة"></div>
+                    <div id="quizFeedback"></div>
+                </section>
+                <section id="quizResult" class="learn-panel" hidden aria-live="polite"></section>
+                <p class="learn-note"><a href="/learn">Zu den SRS-Karten · إلى بطاقات المراجعة ←</a></p>
+            </div>
+            <%- include('partials/footer') %>
+                <script src="/js/search-data.js"></script>
+                <script src="/js/script.js"></script>
+                <script src="/js/learn.js"></script>
+    </body>
+</html>

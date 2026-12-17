@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<%- include('partials/head') %>
+    <body>
+        <%- include('partials/navbar') %>
+            <div class="container page-content">
+                <header class="hero" style="min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
+                    <h1>🧠 Lernen · <span lang="ar">تعلّم</span></h1>
+                    <p lang="ar">بطاقات مراجعة متباعدة (SRS) من مفضلتك وكل المحتوى — تقدمك محفوظ على جهازك فقط ويعمل دون إنترنت.</p>
+                </header>
+
+                <section class="learn-panel" aria-labelledby="srsStatsTitle">
+                    <h2 id="srsStatsTitle" class="visually-hidden">Lernstand · حالة التعلم</h2>
+                    <div class="learn-stats" id="srsStats" aria-live="polite"></div>
+                    <div class="learn-controls">
+                        <label for="srsScope">Bereich · <span lang="ar">النطاق</span></label>
+                        <select id="srsScope">
+                            <option value="favorites">⭐ Favoriten · المفضلة</option>
+                            <option value="all" selected>Alle Inhalte · كل المحتوى</option>
+                            <option value="A1/A2">A1/A2</option>
+                            <option value="B1">B1</option>
+                            <option value="B2">B2</option>
+                            <option value="C1">C1</option>
+                            <option value="C2">C2</option>
+                            <option value="topic">Fachsprache · لغة تخصصية</option>
+                        </select>
+                        <button type="button" id="srsStart" class="submit-btn">Wiederholung starten · ابدأ المراجعة</button>
+                    </div>
+                    <div class="fav-tools">
+                        <button type="button" id="srsExport" class="back-btn">Fortschritt exportieren · تصدير التقدم</button>
+                        <label class="back-btn fav-import-label" for="srsImport">Importieren · استيراد</label>
+                        <input type="file" id="srsImport" accept="application/json,.json" hidden>
+                        <p class="fav-note">Export enthält Favoriten + Lernfortschritt. <span lang="ar">التصدير يشمل المفضلة وتقدم التعلم معًا.</span></p>
+                    </div>
+                </section>
+
+                <section id="srsSession" class="learn-panel" hidden aria-live="polite">
+                    <p class="learn-progress" id="srsProgress"></p>
+                    <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="srsProgressFill"></div></div>
+                    <article class="flashcard" id="srsCard"></article>
+                    <div id="srsActions"></div>
+                </section>
+                <section id="srsDone" class="learn-panel" hidden aria-live="polite"></section>
+                <p class="learn-note"><a href="/quiz">Zum Quiz · إلى الاختبار القصير ←</a></p>
+            </div>
+            <%- include('partials/footer') %>
+                <script src="/js/search-data.js"></script>
+                <script src="/js/script.js"></script>
+                <script src="/js/learn.js"></script>
+    </body>
+</html>

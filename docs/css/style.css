@@ -1023,3 +1023,49 @@ html.dark-mode .form-warning { background: #451a03; color: #fde68a; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Phase 2: SRS flashcards + quiz (mobile first, 48px targets) */
+.learn-panel { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 20px 16px; box-shadow: var(--shadow-md); margin-bottom: 20px; }
+.learn-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 16px; }
+.learn-stat { background: var(--bg-body); border: 1px solid var(--border-color); border-radius: 12px; padding: 12px 6px; text-align: center; }
+.learn-stat strong { display: block; font-size: 1.6rem; color: var(--primary); }
+.learn-stat span { font-size: .8rem; color: var(--text-secondary); }
+.learn-controls { display: grid; gap: 10px; }
+.learn-controls label { font-weight: 600; }
+.learn-controls select { min-height: 52px; font-size: 16px; padding: 10px 12px; border: 2px solid var(--border-color); border-radius: 10px; background: var(--bg-body); color: var(--text-main); width: 100%; }
+.learn-wide { width: 100%; margin-top: 14px; }
+.learn-progress { font-weight: 600; margin: 0 0 8px; }
+.progress-track { height: 10px; border-radius: 999px; background: var(--bg-body); border: 1px solid var(--border-color); overflow: hidden; margin-bottom: 16px; }
+.progress-fill { height: 100%; width: 0; background: var(--primary); transition: width .3s ease; }
+.flashcard { text-align: center; padding: 12px 4px; }
+.flashcard-verb { font-size: clamp(1.8rem, 8vw, 2.6rem); margin: 8px 0; overflow-wrap: break-word; }
+.flashcard-answer { border-top: 1px solid var(--border-color); margin-top: 14px; padding-top: 14px; }
+.flashcard-phrase { font-size: 1.3rem; font-weight: 700; margin: 0 0 6px; }
+.flashcard-meaning { font-size: 1.2rem; margin: 0 0 6px; }
+.flashcard .fav-actions { justify-content: center; }
+.grade-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 14px; }
+.grade-btn { min-height: 56px; border: none; border-radius: 12px; color: #fff; font: inherit; font-weight: 700; cursor: pointer; padding: 10px 6px; }
+.grade-again { background: #991b1b; }
+.grade-hard { background: #9a3412; }
+.grade-good { background: #166534; }
+.grade-easy { background: #1e40af; }
+.quiz-options { display: grid; gap: 10px; margin-top: 8px; }
+.quiz-option { min-height: 56px; font: inherit; font-size: 1.05rem; font-weight: 600; padding: 12px; border-radius: 12px; border: 2px solid var(--border-color); background: var(--bg-body); color: var(--text-main); cursor: pointer; overflow-wrap: break-word; }
+.quiz-option.correct { background: #166534; border-color: #166534; color: #fff; }
+.quiz-option.wrong { background: #991b1b; border-color: #991b1b; color: #fff; }
+.quiz-option:disabled { cursor: default; opacity: 1; }
+.quiz-verdict { font-weight: 700; font-size: 1.1rem; text-align: center; }
+.quiz-verdict.ok { color: #15803d; }
+html.dark-mode .quiz-verdict.ok { color: #4ade80; }
+.quiz-verdict.bad { color: #b91c1c; }
+html.dark-mode .quiz-verdict.bad { color: #f87171; }
+.learn-note { text-align: center; }
+.learn-note a { min-height: 44px; display: inline-flex; align-items: center; }
+@media (min-width: 640px) {
+  .grade-row { grid-template-columns: repeat(4, 1fr); }
+  .quiz-options { grid-template-columns: 1fr 1fr; }
+  .learn-panel { padding: 28px 24px; }
+}
+@media (max-width: 400px) {
+  .learn-stats { grid-template-columns: repeat(2, 1fr); }
+}

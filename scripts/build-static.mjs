@@ -46,6 +46,8 @@ await render("index.ejs", { page: "home", meta: metaFor(staticPages.home, "home"
 await render("about.ejs", { meta: metaFor(staticPages.about, "about") }, "about.html");
 await render("contact.ejs", { status: null, form: {}, meta: metaFor(staticPages.contact, "contact") }, "contact.html");
 await render("favorites.ejs", { meta: metaFor(staticPages.favorites, "favorites") }, "favorites.html");
+await render("learn.ejs", { meta: metaFor(staticPages.learn, "learn") }, "learn.html");
+await render("quiz.ejs", { meta: metaFor(staticPages.quiz, "quiz") }, "quiz.html");
 await render("offline.ejs", { meta: metaFor(staticPages.offline, "offline") }, "offline.html");
 await render("impressum.ejs", { meta: metaFor(staticPages.impressum, "impressum") }, "impressum.html");
 await render("datenschutz.ejs", { meta: metaFor(staticPages.datenschutz, "datenschutz") }, "datenschutz.html");
@@ -72,7 +74,7 @@ writeFileSync(
 );
 writeFileSync(
   path.join(docs, "robots.txt"),
-  `User-agent: *\nAllow: /\nDisallow: /favorites.html\nDisallow: /offline.html\nSitemap: ${SITE_URL}/sitemap.xml\n`,
+  `User-agent: *\nAllow: /\nDisallow: /favorites.html\nDisallow: /offline.html\nDisallow: /learn.html\nDisallow: /quiz.html\nSitemap: ${SITE_URL}/sitemap.xml\n`,
 );
 writeFileSync(path.join(docs, ".nojekyll"), "");
 

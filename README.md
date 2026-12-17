@@ -24,9 +24,10 @@ the first visit, including your favourites.
   Screen”**, then **Add**.
 - **Desktop (Chrome/Edge):** click the install icon in the address bar.
 
-Favourites (⭐) and the dark-mode choice are stored only on your device
-(`localStorage`) — no account, no tracking. Favourites can be exported and
-imported as JSON from the favourites page.
+Favourites (⭐), SRS learning progress and the dark-mode choice are stored only
+on your device (`localStorage`) — no account, no tracking. Favourites and
+learning progress can be exported and imported together as one JSON file from
+the favourites or learn page.
 
 ## Features
 
@@ -36,6 +37,12 @@ imported as JSON from the favourites page.
 - **Dark mode** persisted in `localStorage`, working on every page
 - **Installable PWA**: offline-capable via service worker, app icons, install prompt
 - **Favourites** (⭐ per verb) stored locally, with their own searchable page
+- **SRS flashcards** (`/learn`): simplified SM-2 spaced repetition over your
+  favourites or all 164 entries, due-today counter, recall grading
+  (again/hard/good/easy), progress export/import — fully offline
+- **Short quizzes** (`/quiz`): 10 generated questions on preposition, case or
+  Arabic meaning, filterable by level, instant correction with the example
+  sentence, score + mistake review (mistakes can be saved to favourites)
 - Level pages (A1/A2, B1, B2, C1, C2), grammar topics and specialist sections
 - Contact form that honestly opens a public GitHub issue (no private inbox, no email collected), custom 404 page, CSP + security headers
 - Automated route/form tests with Node's built-in test runner
@@ -65,7 +72,7 @@ data/verbs.json     Single source of truth: all verbs/topics as structured data
 lib/site.js         Page metadata (SEO) + content loader
 views/              EJS pages and partials (section table generated from data)
 public/css/         Stylesheet
-public/js/          Search, dark mode, text-to-speech
+public/js/          Search, dark mode, TTS, SRS + quiz (learn.js)
 test/               Node test-runner tests
 scripts/            Search-index generator + static export (docs/)
 docs/               Generated GitHub Pages site (npm run build)
@@ -75,8 +82,8 @@ docs/               Generated GitHub Pages site (npm run build)
 
 - Own domain (decision pending)
 - Expand content further (C2 and specialist topics) with linguistic review
-- Spaced-repetition flashcards and short quizzes (local first)
 - User accounts with sync only if real users ask for it
+- Store app via Capacitor only after the PWA proves itself with real users
 
 ## Author
 

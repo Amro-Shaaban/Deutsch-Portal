@@ -21,8 +21,8 @@
                     <button type="button" id="favExport" class="back-btn">Exportieren · تصدير</button>
                     <label class="back-btn fav-import-label" for="favImport">Importieren · استيراد</label>
                     <input type="file" id="favImport" accept="application/json,.json" hidden>
-                    <p class="fav-note">Favoriten sind nur lokal auf diesem Gerät gespeichert. Exportiere sie als Sicherung.
-                    <span lang="ar">المفضلة محفوظة على جهازك فقط؛ صدّرها كنسخة احتياطية.</span></p>
+                    <p class="fav-note">Favoriten und Lernfortschritt sind nur lokal auf diesem Gerät gespeichert. Der Export sichert beides.
+                    <span lang="ar">المفضلة وتقدم التعلم على جهازك فقط؛ التصدير يحفظهما معًا.</span></p>
                 </div>
                 <div id="favList" class="fav-list" aria-live="polite"></div>
                 <div id="favEmpty" class="content-card fav-empty" hidden>
@@ -38,6 +38,7 @@
             <%- include('partials/footer') %>
                 <script src="/js/search-data.js"></script>
                 <script src="/js/script.js"></script>
+                <script src="/js/learn.js"></script>
     </body>
 
 </html>

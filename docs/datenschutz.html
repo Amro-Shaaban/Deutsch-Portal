@@ -55,6 +55,12 @@
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></svg>
 <span>Startseite</span>
             </a>
+            <a href="learn.html" class="nav-link">
+                <span aria-hidden="true">🧠</span><span>Lernen · تعلّم</span>
+            </a>
+            <a href="quiz.html" class="nav-link">
+                <span aria-hidden="true">✏️</span><span>Quiz · اختبار</span>
+            </a>
             <a href="favorites.html" class="nav-link">
                 <span aria-hidden="true">⭐</span><span>Favoriten · المفضلة</span>
             </a>
@@ -109,13 +115,18 @@
                     </p>
                     <h2>Lokale Speicherung</h2>
                     <p>
-                        Die gewählte Darstellung (hell/dunkel, Schlüssel „theme“) und
-                        Ihre Favoriten (Schlüssel „dp-favorites“) werden ausschließlich
+                        Die gewählte Darstellung (hell/dunkel, Schlüssel „theme“), Ihre
+                        Favoriten (Schlüssel „dp-favorites“) und Ihr Lernfortschritt aus
+                        den SRS-Karten (Schlüssel „dp-srs“: Wiederholungsintervalle und
+                        Fälligkeiten) werden ausschließlich
                         lokal in Ihrem Browser gespeichert (localStorage) und nicht an
                         einen Server übertragen. Als installierte App (PWA) speichert
                         ein Service Worker die Seiten und Dateien der Website lokal im
                         Browser-Cache, damit sie auch offline funktionieren. Sie können
-                        diese Einträge jederzeit in den Browser-Einstellungen löschen.
+                        diese Einträge jederzeit in den Browser-Einstellungen löschen. Quiz-Antworten
+                        werden nicht gespeichert. Favoriten und Lernfortschritt können Sie auf
+                        den Seiten „Favoriten“ und „Lernen“ als JSON-Datei exportieren und
+                        wieder importieren; diese Datei bleibt in Ihrer Hand.
                     </p>
                     <h2>Hosting (GitHub Pages)</h2>
                     <p>

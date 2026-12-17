@@ -43,7 +43,7 @@ test("SEO: unique titles, OG, canonical, sitemap, robots, favicon", () => {
   const pages = readdirSync(path.join(root, "docs")).filter((f) =>
     f.endsWith(".html"),
   );
-  assert.equal(pages.length, 22);
+  assert.equal(pages.length, 24); // + learn/quiz (Phase 2)
   const titles = new Set();
   for (const page of pages) {
     const html = read(`docs/${page}`);

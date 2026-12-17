@@ -16,6 +16,12 @@
             <a href="/" class="nav-link <%= typeof page !== 'undefined' && page === 'home' ? 'active' : '' %>">
                 <%- include('icon', { name: 'home' }) %><span>Startseite</span>
             </a>
+            <a href="/learn" class="nav-link">
+                <span aria-hidden="true">🧠</span><span>Lernen · تعلّم</span>
+            </a>
+            <a href="/quiz" class="nav-link">
+                <span aria-hidden="true">✏️</span><span>Quiz · اختبار</span>
+            </a>
             <a href="/favorites" class="nav-link">
                 <span aria-hidden="true">⭐</span><span>Favoriten · المفضلة</span>
             </a>

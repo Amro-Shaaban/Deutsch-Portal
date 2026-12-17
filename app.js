@@ -47,6 +47,12 @@ app.get("/contact", (req, res) =>
 app.get("/favorites", (req, res) =>
   res.render("favorites", { meta: metaFor(staticPages.favorites, "favorites") }),
 );
+app.get("/learn", (req, res) =>
+  res.render("learn", { meta: metaFor(staticPages.learn, "learn") }),
+);
+app.get("/quiz", (req, res) =>
+  res.render("quiz", { meta: metaFor(staticPages.quiz, "quiz") }),
+);
 app.get("/offline", (req, res) =>
   res.render("offline", { meta: metaFor(staticPages.offline, "offline") }),
 );
