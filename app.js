@@ -15,6 +15,9 @@ app.use((req, res, next) => {
     "X-Content-Type-Options": "nosniff",
     "X-Frame-Options": "SAMEORIGIN",
     "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Content-Security-Policy":
+      "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self' https://github.com; frame-ancestors 'self'",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
   });
   next();
 });
@@ -56,42 +59,41 @@ app.get("/datenschutz", (req, res) =>
   }),
 );
 
-// Contact form: validate on the server. This portfolio build does not send
-// or store messages yet, and the page says so honestly after submitting.
+// Contact: there is no private inbox. A valid submission redirects to a
+// PUBLIC GitHub issue (the page warns about this in DE/AR); no email is
+// collected, nothing is stored or sent by this server.
+const contactHits = new Map();
 app.post("/contact", (req, res) => {
-  const name = String(req.body.name || "").trim();
-  const email = String(req.body.email || "").trim();
-  const message = String(req.body.message || "").trim();
-  const [localPart, domain, ...rest] = email.split("@");
-  const emailOk =
-    email.length <= 254 &&
-    rest.length === 0 &&
-    Boolean(localPart) &&
-    Boolean(domain) &&
-    !/\s/.test(email) &&
-    domain.includes(".") &&
-    !domain.startsWith(".") &&
-    !domain.endsWith(".");
+  const now = Date.now();
+  const hits = (contactHits.get(req.ip) || []).filter((t) => now - t < 10 * 60_000);
+  if (hits.length >= 5) {
+    return res.status(429).render("contact", {
+      meta: metaFor(staticPages.contact, "contact"),
+      status: { type: "error", text: "Zu viele Anfragen. Bitte später erneut versuchen." },
+      form: {},
+    });
+  }
+  hits.push(now);
+  contactHits.set(req.ip, hits);
 
-  if (!name || !emailOk || message.length < 10) {
+  const name = String(req.body.name || "").trim().slice(0, 100);
+  const message = String(req.body.message || "").trim();
+  if (message.length < 10 || message.length > 2000) {
     return res.status(400).render("contact", {
       meta: metaFor(staticPages.contact, "contact"),
       status: {
         type: "error",
-        text: "Bitte füllen Sie alle Felder korrekt aus (Nachricht mindestens 10 Zeichen).",
+        text: "Bitte eine Nachricht mit 10 bis 2000 Zeichen eingeben.",
       },
-      form: { name, email, message },
+      form: { name, message },
     });
   }
-
-  return res.render("contact", {
-    meta: metaFor(staticPages.contact, "contact"),
-    status: {
-      type: "success",
-      text: `Vielen Dank, ${name}! Ihre Eingaben sind gültig. Hinweis: Diese Portfolio-Version versendet und speichert noch keine Nachrichten.`,
-    },
-    form: {},
-  });
+  const title = encodeURIComponent(`Kontakt von ${name || "Besucher"}`);
+  const body = encodeURIComponent(`${message}\n\n— ${name || "Besucher"}`);
+  return res.redirect(
+    303,
+    `https://github.com/Amro-Shaaban/Deutsch-Portal/issues/new?title=${title}&body=${body}`,
+  );
 });
 
 // --- Level and topic pages: generated from data/verbs.json (lib/site.js) ---
@@ -113,6 +115,13 @@ app.use((req, res) =>
 
 // eslint-disable-next-line no-unused-vars
 app.use((err, req, res, next) => {
+  if (err.type === "entity.too.large" || err.status === 413) {
+    return res.status(413).render("contact", {
+      meta: metaFor(staticPages.contact, "contact"),
+      status: { type: "error", text: "Die Nachricht ist zu groß (max. 10 KB)." },
+      form: {},
+    });
+  }
   console.error(err);
   res.status(500).render("404", {
     meta: metaFor(staticPages.notFound, "404"),

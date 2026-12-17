@@ -9,7 +9,7 @@
                 <header class="hero"
                     style="min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
                     <h1>Kontakt</h1>
-                    <p>Wir freuen uns auf Ihre Nachricht!</p>
+                    <p>Fragen und Korrekturen sind willkommen!</p>
                 </header>
                 <hr>
                 <hr>
@@ -17,28 +17,31 @@
                     <% if (status) { %>
                         <p class="form-status form-status-<%= status.type %>" role="status"><%= status.text %></p>
                     <% } %>
-                    <form class="contact-form" action="/contact" method="POST">
+                    <p class="form-warning" role="note">
+                        <strong>Wichtig:</strong> DeutschPortal hat kein privates Postfach.
+                        Dieses Formular öffnet ein <strong>öffentliches GitHub-Issue</strong> –
+                        Ihr Text wird für alle sichtbar. Bitte keine privaten Daten oder
+                        E-Mail-Adressen eintragen.<br>
+                        <span lang="ar"><strong>تنبيه:</strong> لا يوجد بريد خاص هنا؛ النموذج يفتح بلاغًا عامًا على GitHub
+                        يراه الجميع، فلا تكتب بيانات خاصة أو بريدك الإلكتروني.</span>
+                    </p>
+                    <form class="contact-form" action="/contact" method="POST" data-contact-form="1">
                         <div class="form-group">
                             <label for="name">Name</label>
-                            <input type="text" id="name" name="name" placeholder="Ihr Name" value="<%= form.name || '' %>" required>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="email">E-Mail</label>
-                            <input type="email" id="email" name="email" placeholder="Ihre E-Mail-Adresse" value="<%= form.email || '' %>" required>
+                            <input type="text" id="name" name="name" placeholder="Ihr Name (optional)" value="<%= form.name || '' %>" maxlength="100">
                         </div>
 
                         <div class="form-group">
                             <label for="message">Nachricht</label>
                             <textarea id="message" name="message" rows="5" placeholder="Wie können wir Ihnen helfen?"
-                                required><%= form.message || '' %></textarea>
+                                required minlength="10" maxlength="2000"><%= form.message || '' %></textarea>
                         </div>
 
-                        <button type="submit" class="submit-btn">Nachricht senden <%- include('partials/icon', { name: 'paper-plane' }) %></button>
+                        <button type="submit" class="submit-btn">Öffentliches GitHub-Issue öffnen · فتح بلاغ عام <%- include('partials/icon', { name: 'paper-plane' }) %></button>
                     </form>
 
                     <div class="contact-info">
-                        <h3>Andere Wege</h3>
+                        <h3>Direkt auf GitHub</h3>
                         <p><%- include('partials/icon', { name: 'github' }) %> <a href="https://github.com/Amro-Shaaban">github.com/Amro-Shaaban</a></p>
                         <p><%- include('partials/icon', { name: 'map-marker' }) %> Waiblingen, Deutschland</p>
                         </div>
@@ -46,7 +49,6 @@
             </div>
 
             <%- include('partials/footer') %>
-                <script src="/js/search-data.js"></script>
                 <script src="/js/script.js"></script>
     </body>
 

@@ -17,6 +17,21 @@ function iconSvg(name) {
 function setButtonIcon(button, name) {
   if (button) button.innerHTML = iconSvg(name);
 }
+function announce(message) {
+  let toast = document.getElementById("dpToast");
+  if (!toast) {
+    toast = document.createElement("div");
+    toast.id = "dpToast";
+    toast.className = "dp-toast";
+    toast.setAttribute("role", "status");
+    toast.setAttribute("aria-live", "polite");
+    document.body.appendChild(toast);
+  }
+  toast.textContent = message;
+  toast.hidden = false;
+  clearTimeout(announce.timer);
+  announce.timer = setTimeout(() => { toast.hidden = true; }, 4500);
+}
 
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
@@ -24,30 +39,22 @@ document.addEventListener("DOMContentLoaded", () => {
   setupTableFeatures();
   initSearch();
   highlightFromQuery();
-  initStaticContact();
+  initContact();
   initFavoritesPage();
   initPwa();
 });
 
-// === Dark mode (persisted) ===
+// === Dark mode (persisted; initial class set inline in <head>, no flash) ===
 function initTheme() {
   const toggle = document.getElementById("themeToggle");
   const apply = (dark) => {
-    document.body.classList.toggle("dark-mode", dark);
+    document.documentElement.classList.toggle("dark-mode", dark);
     setButtonIcon(toggle, dark ? "sun" : "moon");
     toggle?.setAttribute("aria-pressed", String(dark));
   };
-  let saved = null;
-  try {
-    saved = localStorage.getItem("theme");
-  } catch {
-    /* storage unavailable */
-  }
-  apply(
-    saved ? saved === "dark" : window.matchMedia?.("(prefers-color-scheme: dark)").matches,
-  );
+  apply(document.documentElement.classList.contains("dark-mode"));
   toggle?.addEventListener("click", () => {
-    const dark = !document.body.classList.contains("dark-mode");
+    const dark = !document.documentElement.classList.contains("dark-mode");
     apply(dark);
     try {
       localStorage.setItem("theme", dark ? "dark" : "light");
@@ -106,7 +113,9 @@ function setupTableFeatures() {
         button.title = `„${verbText}“ anhören`;
         button.setAttribute("aria-label", `Pronounce ${verbText}`);
         button.innerHTML = iconSvg("volume");
-        button.addEventListener("click", () => speakText(verbText, exampleText));
+        button.addEventListener("click", () =>
+          speakText(row.dataset.speak || verbText, exampleText),
+        );
         firstCell.replaceChildren(button);
         const entryId = row.dataset.entryId;
         if (entryId) firstCell.appendChild(favButton(entryId, verbText));
@@ -115,29 +124,95 @@ function setupTableFeatures() {
   });
 }
 
-// === Text to speech ===
+// === Text to speech (German voice when available, failures announced) ===
 function speakText(verb, example) {
-  if (!("speechSynthesis" in window)) return;
-  window.speechSynthesis.cancel();
-  const utterVerb = new SpeechSynthesisUtterance(verb);
-  utterVerb.lang = "de-DE";
-  utterVerb.rate = 0.8;
-  window.speechSynthesis.speak(utterVerb);
-  if (example) {
-    const utterExample = new SpeechSynthesisUtterance(example);
-    utterExample.lang = "de-DE";
-    utterExample.rate = 0.9;
-    window.speechSynthesis.speak(utterExample);
+  if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
+    announce("Sprachausgabe wird von diesem Browser nicht unterstützt. · النطق غير مدعوم في هذا المتصفح.");
+    return;
   }
+  const synth = window.speechSynthesis;
+  synth.cancel();
+  const germanVoice = synth
+    .getVoices()
+    .find((v) => v.lang && v.lang.toLowerCase().startsWith("de"));
+  const speak = (text, rate) => {
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = "de-DE";
+    if (germanVoice) utter.voice = germanVoice;
+    utter.rate = rate;
+    utter.onerror = () =>
+      announce("Sprachausgabe fehlgeschlagen. · تعذّر تشغيل النطق.");
+    synth.speak(utter);
+  };
+  speak(verb, 0.8);
+  if (example) speak(example, 0.9);
 }
 
-// === Instant search over the generated index (all levels/topics) ===
+// === Search: German/Arabic normalisation, preposition/case fields, ranking ===
+// Folds ä->ae, ß->ss, accents and Arabic hamza/taa-marbuta variants so
+// "argern", "fur" and "يبدا" find "ärgern", "für" and "يبدأ".
+function normalizeText(text) {
+  return String(text || "")
+    .toLowerCase()
+    .replaceAll("ß", "ss")
+    .replaceAll("ä", "a")
+    .replaceAll("ö", "o")
+    .replaceAll("ü", "u")
+    .replaceAll("ae", "a")
+    .replaceAll("oe", "o")
+    .replaceAll("ue", "u")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[إأآٱ]/g, "ا")
+    .replaceAll("ة", "ه")
+    .replaceAll("ى", "ي")
+    .replaceAll("ؤ", "و")
+    .replaceAll("ئ", "ي")
+    .replace(/[\u0640\u064b-\u065f]/g, "")
+    .trim();
+}
+
+function searchEntries(data, rawQuery, limit = 8) {
+  const query = normalizeText(rawQuery);
+  if (!query) return [];
+  const scored = [];
+  for (const item of data) {
+    const verb = normalizeText(item.verb);
+    const meaning = normalizeText(item.meaning);
+    const prep = normalizeText(item.preposition);
+    const caseName = normalizeText(item.case);
+    const meta = normalizeText(`${item.level || ""} ${item.topic || ""}`);
+    const example = normalizeText(item.example);
+    let score = -1;
+    if (verb === query) score = 100;
+    else if (verb.startsWith(query)) score = 90;
+    else if (verb.split(/\s+/).some((w) => w.startsWith(query))) score = 80;
+    else if (verb.includes(query)) score = 70;
+    else if (prep && prep === query) score = 60;
+    else if (caseName && (caseName === query || caseName[0] === query)) score = 55;
+    else if (meaning.startsWith(query)) score = 50;
+    else if (meaning.includes(query)) score = 45;
+    else if (prep && prep.includes(query)) score = 40;
+    else if (meta.includes(query)) score = 30;
+    else if (example.includes(query)) score = 20;
+    if (score >= 0) scored.push({ item, score });
+  }
+  return scored
+    .sort((a, b) => b.score - a.score || a.item.verb.localeCompare(b.item.verb))
+    .slice(0, limit)
+    .map((s) => s.item);
+}
+
 function escapeRegExp(text) {
   return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
 function highlighted(text, query) {
   const fragment = document.createDocumentFragment();
+  if (!query || !text.toLowerCase().includes(query.toLowerCase())) {
+    fragment.appendChild(document.createTextNode(text));
+    return fragment;
+  }
   text.split(new RegExp(`(${escapeRegExp(query)})`, "ig")).forEach((part) => {
     if (part.toLowerCase() === query.toLowerCase()) {
       const mark = document.createElement("mark");
@@ -154,8 +229,15 @@ const isStaticPage = () => /\.html$/.test(window.location.pathname) ||
   window.location.pathname.includes("/Deutsch-Portal");
 
 function targetUrl(entry) {
-  const q = `?q=${encodeURIComponent(entry.verb)}`;
+  const q = `?id=${encodeURIComponent(entry.id)}`;
   return isStaticPage() ? `${entry.route.slice(1)}.html${q}` : `${entry.route}${q}`;
+}
+
+function scrollToRow(row) {
+  const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  row.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" });
+  row.classList.add("highlight-row");
+  setTimeout(() => row.classList.remove("highlight-row"), 2500);
 }
 
 function initSearch() {
@@ -169,6 +251,7 @@ function initSearch() {
   const close = () => {
     list.style.display = "none";
     input.setAttribute("aria-expanded", "false");
+    input.removeAttribute("aria-activedescendant");
     selected = -1;
   };
   const open = () => {
@@ -179,57 +262,48 @@ function initSearch() {
   const go = (entry) => {
     close();
     input.value = entry.verb;
-    // Same page already shows the row: jump instead of navigating.
-    const row = [...document.querySelectorAll("tbody tr")].find(
-      (tr) => tr.querySelector(".verb")?.textContent.trim() === entry.verb,
-    );
-    if (row) {
-      row.scrollIntoView({ behavior: "smooth", block: "center" });
-      row.classList.add("highlight-row");
-      setTimeout(() => row.classList.remove("highlight-row"), 2500);
-    } else {
-      window.location.href = targetUrl(entry);
-    }
+    const row = document.querySelector(`tbody tr[data-entry-id="${entry.id}"]`);
+    if (row) scrollToRow(row);
+    else window.location.href = targetUrl(entry);
   };
 
   input.addEventListener("input", () => {
-    const query = input.value.trim().toLowerCase();
+    const raw = input.value.trim();
     list.replaceChildren();
     selected = -1;
-    if (!query) return close();
+    input.removeAttribute("aria-activedescendant");
+    if (!raw) return close();
 
-    current = data
-      .filter(
-        (item) =>
-          item.verb.toLowerCase().includes(query) ||
-          item.meaning.toLowerCase().includes(query),
-      )
-      .sort((a, b) => {
-        const aStart = a.verb.toLowerCase().startsWith(query) ? 0 : 1;
-        const bStart = b.verb.toLowerCase().startsWith(query) ? 0 : 1;
-        return aStart - bStart || a.verb.localeCompare(b.verb);
-      })
-      .slice(0, 8);
+    current = searchEntries(data, raw);
 
     if (!current.length) {
       const li = document.createElement("li");
       li.className = "suggestion-empty";
-      li.setAttribute("role", "option");
-      li.textContent = `Keine Treffer für „${input.value.trim()}“ – anderes Verb versuchen.`;
+      li.textContent = `Keine Treffer für „${raw}“ – anderes Verb versuchen.`;
       list.appendChild(li);
       return open();
     }
 
     current.forEach((entry, i) => {
       const li = document.createElement("li");
-      li.setAttribute("role", "option");
-      li.id = `suggestion-${i}`;
+      const main = document.createElement("button");
+      main.type = "button";
+      main.className = "suggestion-main";
+      main.id = `suggestion-${i}`;
+      main.setAttribute("role", "option");
+      main.setAttribute("aria-selected", "false");
+      main.tabIndex = -1;
       const verbSpan = document.createElement("span");
       verbSpan.className = "suggestion-verb";
-      verbSpan.appendChild(highlighted(entry.verb, query));
+      verbSpan.appendChild(highlighted(entry.verb, raw));
+      const detail = [entry.preposition, entry.case].filter(Boolean).join(" + ");
+      if (detail) verbSpan.append(` ${detail}`);
       const meaningSpan = document.createElement("span");
       meaningSpan.className = "suggestion-meaning";
-      meaningSpan.appendChild(highlighted(entry.meaning.slice(0, 40), query));
+      meaningSpan.lang = "ar";
+      meaningSpan.appendChild(highlighted((entry.meaning || "").slice(0, 40), raw));
+      main.append(verbSpan, meaningSpan);
+      main.addEventListener("click", () => go(entry));
       const speak = document.createElement("button");
       speak.type = "button";
       speak.className = "suggestion-speak";
@@ -237,17 +311,19 @@ function initSearch() {
       speak.innerHTML = iconSvg("volume");
       speak.addEventListener("click", (e) => {
         e.stopPropagation();
-        speakText(entry.verb, entry.example);
+        speakText(
+          [entry.verb, entry.preposition, entry.case].filter(Boolean).join(" "),
+          entry.example,
+        );
       });
-      li.append(verbSpan, meaningSpan, speak);
-      li.addEventListener("click", () => go(entry));
+      li.append(main, speak);
       list.appendChild(li);
     });
     open();
   });
 
   input.addEventListener("keydown", (e) => {
-    const items = [...list.querySelectorAll("li:not(.suggestion-empty)")];
+    const items = [...list.querySelectorAll(".suggestion-main")];
     if (e.key === "Escape") return close();
     if (!items.length) return;
     if (e.key === "ArrowDown") selected = (selected + 1) % items.length;
@@ -259,8 +335,14 @@ function initSearch() {
       else if (current[0]) go(current[0]);
       return;
     } else return;
-    items.forEach((li, i) => li.classList.toggle("highlight-li", i === selected));
-    items[selected]?.scrollIntoView({ block: "nearest" });
+    items.forEach((btn, i) => {
+      btn.setAttribute("aria-selected", String(i === selected));
+      btn.closest("li")?.classList.toggle("highlight-li", i === selected);
+    });
+    if (items[selected]) {
+      input.setAttribute("aria-activedescendant", items[selected].id);
+      items[selected].scrollIntoView({ block: "nearest" });
+    }
     e.preventDefault();
   });
 
@@ -269,34 +351,39 @@ function initSearch() {
   });
 }
 
-// Arriving from search (?q=verb): highlight and scroll to the row.
+// Arriving from search (?id=entry-id, legacy ?q=verb): highlight the row.
 function highlightFromQuery() {
-  const q = new URLSearchParams(window.location.search).get("q");
-  if (!q) return;
-  const row = [...document.querySelectorAll("tbody tr")].find(
-    (tr) =>
-      tr.querySelector(".verb")?.textContent.trim().toLowerCase() === q.toLowerCase(),
-  );
-  if (!row) return;
-  setTimeout(() => {
-    row.scrollIntoView({ behavior: "smooth", block: "center" });
-    row.classList.add("highlight-row");
-    setTimeout(() => row.classList.remove("highlight-row"), 3000);
-  }, 150);
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get("id");
+  const q = params.get("q");
+  let row = id
+    ? document.querySelector(`tbody tr[data-entry-id="${CSS.escape(id)}"]`)
+    : null;
+  if (!row && q) {
+    row = [...document.querySelectorAll("tbody tr")].find(
+      (tr) =>
+        tr.querySelector(".verb")?.textContent.trim().toLowerCase() === q.toLowerCase(),
+    );
+  }
+  if (row) setTimeout(() => scrollToRow(row), 150);
 }
 
-// Static (GitHub Pages) contact form: no server, so compose a GitHub issue
-// instead of pretending the message was sent.
-function initStaticContact() {
-  const form = document.querySelector("form[data-static-contact]");
+// Contact: there is no private inbox. The form composes a PUBLIC GitHub
+// issue (the page warns about this in DE/AR) and never includes an email.
+function initContact() {
+  const form = document.querySelector("form[data-contact-form]");
   if (!form) return;
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const name = form.elements.name?.value.trim() || "";
-    const email = form.elements.email?.value.trim() || "";
     const message = form.elements.message?.value.trim() || "";
+    if (message.length < 10) {
+      announce("Bitte eine Nachricht mit mindestens 10 Zeichen eingeben. · اكتب رسالة من 10 أحرف على الأقل.");
+      form.elements.message?.focus();
+      return;
+    }
     const title = encodeURIComponent(`Kontakt von ${name || "Besucher"}`);
-    const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
+    const body = encodeURIComponent(`${message}\n\n— ${name || "Besucher"}`);
     window.open(
       `https://github.com/Amro-Shaaban/Deutsch-Portal/issues/new?title=${title}&body=${body}`,
       "_blank",
@@ -315,10 +402,19 @@ window.showSection = showSection;
 
 // === Favorites (localStorage, no account, works offline) ===
 const FAV_KEY = "dp-favorites";
+function knownIds() {
+  const data = Array.isArray(window.SEARCH_DATA) ? window.SEARCH_DATA : null;
+  return data ? new Set(data.map((e) => e.id)) : null;
+}
 function loadFavorites() {
   try {
     const ids = JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
-    return Array.isArray(ids) ? ids.filter((id) => typeof id === "string") : [];
+    if (!Array.isArray(ids)) return [];
+    const clean = [...new Set(ids.filter((id) => typeof id === "string"))];
+    const known = knownIds();
+    const pruned = known ? clean.filter((id) => known.has(id)) : clean;
+    if (pruned.length !== clean.length) saveFavorites(pruned);
+    return pruned;
   } catch {
     return [];
   }
@@ -366,27 +462,26 @@ function initFavoritesPage() {
   const byId = new Map(data.map((e) => [e.id, e]));
 
   const render = () => {
-    const query = (search?.value || "").trim().toLowerCase();
-    const favorites = loadFavorites()
-      .map((id) => byId.get(id))
-      .filter(Boolean)
-      .filter(
-        (e) =>
-          !query ||
-          e.verb.toLowerCase().includes(query) ||
-          e.meaning.toLowerCase().includes(query),
-      );
+    const query = normalizeText(search?.value || "");
+    const all = loadFavorites().map((id) => byId.get(id)).filter(Boolean);
+    const favorites = all.filter(
+      (e) =>
+        !query ||
+        normalizeText(e.verb).includes(query) ||
+        normalizeText(e.meaning).includes(query) ||
+        normalizeText(e.preposition).includes(query),
+    );
     list.replaceChildren();
-    if (empty) empty.hidden = loadFavorites().length > 0;
-    if (noMatch) noMatch.hidden = !(loadFavorites().length && !favorites.length);
+    if (empty) empty.hidden = all.length > 0;
+    if (noMatch) noMatch.hidden = !(all.length && !favorites.length);
     for (const entry of favorites) {
       const card = document.createElement("article");
       card.className = "fav-card";
       const title = document.createElement("h3");
-      title.textContent = entry.verb;
+      title.textContent = [entry.verb, entry.preposition].filter(Boolean).join(" ");
       const meta = document.createElement("p");
       meta.className = "fav-meta";
-      meta.textContent = [entry.level, entry.case].filter(Boolean).join(" · ");
+      meta.textContent = [entry.level, entry.topic, entry.case].filter(Boolean).join(" · ");
       const meaning = document.createElement("p");
       meaning.lang = "ar";
       meaning.textContent = entry.meaning;
@@ -401,7 +496,12 @@ function initFavoritesPage() {
       speak.className = "speak-btn";
       speak.setAttribute("aria-label", `Pronounce ${entry.verb}`);
       speak.innerHTML = iconSvg("volume");
-      speak.addEventListener("click", () => speakText(entry.verb, entry.example));
+      speak.addEventListener("click", () =>
+        speakText(
+          [entry.verb, entry.preposition, entry.case].filter(Boolean).join(" "),
+          entry.example,
+        ),
+      );
       const open = document.createElement("a");
       open.href = targetUrl(entry);
       open.textContent = "Ansehen · عرض";
@@ -412,18 +512,75 @@ function initFavoritesPage() {
   };
   search?.addEventListener("input", render);
   document.addEventListener("dp-favorites-changed", render);
+
+  // Export / import so favorites survive a device or browser change.
+  document.getElementById("favExport")?.addEventListener("click", () => {
+    const blob = new Blob(
+      [JSON.stringify({ app: "DeutschPortal", favorites: loadFavorites() }, null, 2)],
+      { type: "application/json" },
+    );
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "deutschportal-favoriten.json";
+    a.click();
+    URL.revokeObjectURL(a.href);
+  });
+  const importInput = document.getElementById("favImport");
+  importInput?.addEventListener("change", async () => {
+    const file = importInput.files?.[0];
+    if (!file) return;
+    try {
+      const parsed = JSON.parse(await file.text());
+      const ids = Array.isArray(parsed) ? parsed : parsed.favorites;
+      if (!Array.isArray(ids)) throw new Error("bad format");
+      const known = knownIds();
+      const valid = ids.filter(
+        (id) => typeof id === "string" && (!known || known.has(id)),
+      );
+      saveFavorites([...new Set([...loadFavorites(), ...valid])]);
+      announce(`Favoriten importiert: ${valid.length}. · تم استيراد المفضلة.`);
+      render();
+    } catch {
+      announce("Import fehlgeschlagen: ungültige Datei. · فشل الاستيراد: ملف غير صالح.");
+    }
+    importInput.value = "";
+  });
   render();
 }
 
-// === PWA: service worker (offline) + install prompt ===
+// === PWA: service worker (offline) + install prompt + iOS instructions ===
 function initPwa() {
   if ("serviceWorker" in navigator) {
-    // Relative to the current page: works under /Deutsch-Portal/ and at /.
-    navigator.serviceWorker.register("sw.js").catch(() => {
-      /* offline support is progressive enhancement */
-    });
+    navigator.serviceWorker
+      .register("sw.js")
+      .then((registration) => {
+        registration.addEventListener("updatefound", () => {
+          const worker = registration.installing;
+          worker?.addEventListener("statechange", () => {
+            if (worker.state === "installed" && navigator.serviceWorker.controller) {
+              announce("Neue Version verfügbar – Seite neu laden. · يوجد تحديث جديد، حدّث الصفحة.");
+            }
+          });
+        });
+      })
+      .catch(() => {
+        /* offline support is progressive enhancement */
+      });
   }
   const installBtn = document.getElementById("installBtn");
+  const iosBtn = document.getElementById("iosInstallBtn");
+  const iosHelp = document.getElementById("iosInstallHelp");
+  const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const standalone =
+    window.matchMedia?.("(display-mode: standalone)").matches ||
+    window.navigator.standalone === true;
+  if (isIos && !standalone && iosBtn) {
+    iosBtn.hidden = false;
+    iosBtn.addEventListener("click", () => {
+      if (iosHelp) iosHelp.hidden = !iosHelp.hidden;
+    });
+  }
   if (!installBtn) return;
   let deferredPrompt = null;
   window.addEventListener("beforeinstallprompt", (e) => {

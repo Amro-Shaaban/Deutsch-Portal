@@ -7,11 +7,20 @@ import { entries } from "../lib/site.js";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 
+const DA_FORMS = {
+  an: "daran/woran", auf: "darauf/worauf", aus: "daraus/woraus",
+  bei: "dabei/wobei", für: "dafür/wofür", gegen: "dagegen/wogegen",
+  in: "darin/worin", mit: "damit/womit", nach: "danach/wonach",
+  über: "darüber/worüber", um: "darum/worum", unter: "darunter/worunter",
+  von: "davon/wovon", vor: "davor/wovor", zu: "dazu/wozu",
+};
 const index = entries.map((e) => ({
   id: e.id,
   preposition: e.preposition || "",
   case: e.case || "",
-  level: e.level || e.topic || "",
+  level: e.level || "",
+  topic: e.topic || "",
+  daForm: DA_FORMS[e.preposition] || "",
   verb: e.preposition && e.topic === "Achtung" ? `${e.verb} ${e.preposition}` : e.verb,
   meaning: e.meaningAr,
   example: e.exampleDe,

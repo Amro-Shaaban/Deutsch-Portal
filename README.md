@@ -2,7 +2,7 @@
 
 A German-learning reference platform built with **Node.js, Express and EJS** —
 created by a German learner, for German learners. It collects verbs with
-prepositions and cases (Akkusativ/Dativ), level content from **A1 to C2**,
+prepositions and cases (Akkusativ/Dativ), growing level content from **A1 to C2**,
 grammar topics such as Konjunktiv and Nominalisierung, exam preparation, and
 specialist vocabulary (Fachsprache) for medicine, IT, engineering, law and
 politics — with Arabic meanings and German example sentences.
@@ -25,7 +25,8 @@ the first visit, including your favourites.
 - **Desktop (Chrome/Edge):** click the install icon in the address bar.
 
 Favourites (⭐) and the dark-mode choice are stored only on your device
-(`localStorage`) — no account, no tracking.
+(`localStorage`) — no account, no tracking. Favourites can be exported and
+imported as JSON from the favourites page.
 
 ## Features
 
@@ -36,7 +37,7 @@ Favourites (⭐) and the dark-mode choice are stored only on your device
 - **Installable PWA**: offline-capable via service worker, app icons, install prompt
 - **Favourites** (⭐ per verb) stored locally, with their own searchable page
 - Level pages (A1/A2, B1, B2, C1, C2), grammar topics and specialist sections
-- Server-side validated contact form, custom 404 page, basic security headers
+- Contact form that honestly opens a public GitHub issue (no private inbox, no email collected), custom 404 page, CSP + security headers
 - Automated route/form tests with Node's built-in test runner
 
 ## Tech stack
@@ -44,7 +45,7 @@ Favourites (⭐) and the dark-mode choice are stored only on your device
 - Node.js (ES modules), Express 5, EJS templates with shared partials
 - Vanilla JavaScript and CSS on the front end (no framework)
 - No external CDNs: system fonts and local inline SVG icons (DSGVO-friendly)
-- Content as structured data in `data/verbs.json` (158 entries), pages and search generated from it
+- Content as structured data in `data/verbs.json` (164 entries), pages and search generated from it
 - SEO per page (unique titles, Open Graph, canonical, sitemap, robots) and GitHub Actions CI
 
 ## Run locally

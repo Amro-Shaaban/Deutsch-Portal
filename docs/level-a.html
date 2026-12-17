@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self' https://github.com">
+    <script>try{var t=localStorage.getItem('theme');if(t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark-mode')}catch(e){}</script>
     <title>Deutsche Verben A1/A2 mit Präpositionen | DeutschPortal</title>
     <meta name="description" content="Grundlegende deutsche Verben mit Präposition und Kasus (Dativ/Akkusativ), arabischer Bedeutung, Beispielsätzen und Aussprache – Niveau A1/A2.">
     <link rel="canonical" href="https://amro-shaaban.github.io/Deutsch-Portal/level-a.html">
@@ -20,9 +22,12 @@
     <meta property="og:title" content="Deutsche Verben A1/A2 mit Präpositionen | DeutschPortal">
     <meta property="og:description" content="Grundlegende deutsche Verben mit Präposition und Kasus (Dativ/Akkusativ), arabischer Bedeutung, Beispielsätzen und Aussprache – Niveau A1/A2.">
     <meta property="og:url" content="https://amro-shaaban.github.io/Deutsch-Portal/level-a.html">
-    <meta name="twitter:card" content="summary">
+    <meta property="og:image" content="https://amro-shaaban.github.io/Deutsch-Portal/og-image.png">
+    
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Deutsche Verben A1/A2 mit Präpositionen | DeutschPortal">
     <meta name="twitter:description" content="Grundlegende deutsche Verben mit Präposition und Kasus (Dativ/Akkusativ), arabischer Bedeutung, Beispielsätzen und Aussprache – Niveau A1/A2.">
+    <meta name="twitter:image" content="https://amro-shaaban.github.io/Deutsch-Portal/og-image.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -56,6 +61,9 @@
             <button class="nav-link install-btn" id="installBtn" type="button" hidden>
                 <span aria-hidden="true">📲</span><span>App installieren · ثبّت التطبيق</span>
             </button>
+            <button class="nav-link install-btn" id="iosInstallBtn" type="button" hidden>
+                <span aria-hidden="true">📲</span><span>App installieren · ثبّت التطبيق</span>
+            </button>
             <a href="about.html" class="nav-link">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
 <span>Über uns</span>
@@ -69,6 +77,10 @@
 <span>Kurs starten</span>
             </a>
         </div>
+    </div>
+    <div class="ios-install-help" id="iosInstallHelp" hidden>
+        <p><strong>iPhone/iPad:</strong> Tippe auf <strong>Teilen</strong> und dann auf
+        <strong>„Zum Home-Bildschirm“</strong>. <span lang="ar">على آيفون: دوس «مشاركة» ثم «إضافة إلى الشاشة الرئيسية».</span></p>
     </div>
 </nav>
 
@@ -94,17 +106,18 @@
                     <a href="nominalisierung.html">Nomen</a><a href="exam.html">Prüfung</a><a href="med.html">Medizin</a>
                     <a href="it.html">IT</a><a href="eng.html">Ingenieur</a><a href="law.html">Recht</a>
                     <a href="pol.html">Politik</a>
+                    <a href="danger.html">Achtung</a>
                 </nav>
 
                 <div class="force-show">
                     
 <div id="level-a" class="section active">
-    <h3 style="color:#4285F4">A1–A2: Grundlagen</h3>
+    <h3 class="section-heading" style="--page-color:#4285F4">A1–A2: Grundlagen</h3>
     <div class="table-wrapper">
         <table class="data-table">
             <thead>
                 <tr>
-                    <th class="col-audio">🔊</th>
+                    <th class="col-audio"><span aria-hidden="true">🔊</span><span class="visually-hidden">Audio und Favorit</span></th>
                     
                     <th>Verb</th><th>Präp + Kasus</th><th>Bedeutung</th>
                     
@@ -112,254 +125,254 @@
             </thead>
             <tbody>
                 
-                <tr data-entry-id="level-a-01">
+                <tr data-entry-id="level-a-01" data-speak="anfangen mit Dativ">
                     <td></td>
                     
                     <td class="verb">anfangen</td>
-                    <td class="prep">mit <span class="badge dat">D</span></td>
+                    <td class="prep">mit <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يبدأ بـ <span class="example" lang="de">Wann fängst du mit der Arbeit an?</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-02">
+                <tr data-entry-id="level-a-02" data-speak="antworten auf Akkusativ">
                     <td></td>
                     
                     <td class="verb">antworten</td>
-                    <td class="prep">auf <span class="badge akk">A</span></td>
+                    <td class="prep">auf <span class="badge akk" aria-label="Kasus: Akkusativ">Akkusativ</span></td>
                     <td class="meaning" lang="ar">يجيب على <span class="example" lang="de">Antworten Sie bitte auf meine Frage.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-03">
+                <tr data-entry-id="level-a-03" data-speak="arbeiten bei Dativ">
                     <td></td>
                     
                     <td class="verb">arbeiten</td>
-                    <td class="prep">bei <span class="badge dat">D</span></td>
+                    <td class="prep">bei <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يعمل لدى <span class="example" lang="de">Ich arbeite bei Siemens.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-04">
+                <tr data-entry-id="level-a-04" data-speak="danken für Akkusativ">
                     <td></td>
                     
                     <td class="verb">danken</td>
-                    <td class="prep">für <span class="badge akk">A</span></td>
+                    <td class="prep">für <span class="badge akk" aria-label="Kasus: Akkusativ">Akkusativ</span> <span class="person-case">Person: Dativ</span></td>
                     <td class="meaning" lang="ar">يشكر على <span class="example" lang="de">Ich danke dir für die Blumen.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-05">
+                <tr data-entry-id="level-a-05" data-speak="denken an Akkusativ">
                     <td></td>
                     
                     <td class="verb">denken</td>
-                    <td class="prep">an <span class="badge akk">A</span></td>
+                    <td class="prep">an <span class="badge akk" aria-label="Kasus: Akkusativ">Akkusativ</span></td>
                     <td class="meaning" lang="ar">يفكر في <span class="example" lang="de">Denkst du oft an deine Heimat?</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-06">
+                <tr data-entry-id="level-a-06" data-speak="einladen zu Dativ">
                     <td></td>
                     
                     <td class="verb">einladen</td>
-                    <td class="prep">zu <span class="badge dat">D</span></td>
+                    <td class="prep">zu <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يدعو إلى <span class="example" lang="de">Ich lade dich zu meiner Party ein.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-07">
+                <tr data-entry-id="level-a-07" data-speak="erzählen von Dativ">
                     <td></td>
                     
                     <td class="verb">erzählen</td>
-                    <td class="prep">von <span class="badge dat">D</span></td>
+                    <td class="prep">von <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يحكي عن <span class="example" lang="de">Erzähl mir von deiner Reise!</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-08">
+                <tr data-entry-id="level-a-08" data-speak="fragen nach Dativ">
                     <td></td>
                     
                     <td class="verb">fragen</td>
-                    <td class="prep">nach <span class="badge dat">D</span></td>
+                    <td class="prep">nach <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يسأل عن <span class="example" lang="de">Ein Mann hat nach dir gefragt.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-09">
+                <tr data-entry-id="level-a-09" data-speak="glauben an Akkusativ">
                     <td></td>
                     
                     <td class="verb">glauben</td>
-                    <td class="prep">an <span class="badge akk">A</span></td>
+                    <td class="prep">an <span class="badge akk" aria-label="Kasus: Akkusativ">Akkusativ</span></td>
                     <td class="meaning" lang="ar">يؤمن بـ <span class="example" lang="de">Glaubst du an Gott?</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-10">
+                <tr data-entry-id="level-a-10" data-speak="helfen bei Dativ">
                     <td></td>
                     
                     <td class="verb">helfen</td>
-                    <td class="prep">bei <span class="badge dat">D</span></td>
+                    <td class="prep">bei <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span> <span class="person-case">Person: Dativ</span></td>
                     <td class="meaning" lang="ar">يساعد في <span class="example" lang="de">Kannst du mir beim Kochen helfen?</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-11">
+                <tr data-entry-id="level-a-11" data-speak="lachen über Akkusativ">
                     <td></td>
                     
                     <td class="verb">lachen</td>
-                    <td class="prep">über <span class="badge akk">A</span></td>
+                    <td class="prep">über <span class="badge akk" aria-label="Kasus: Akkusativ">Akkusativ</span></td>
                     <td class="meaning" lang="ar">يضحك على <span class="example" lang="de">Wir haben über den Witz gelacht.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-12">
+                <tr data-entry-id="level-a-12" data-speak="schreiben an Akkusativ">
                     <td></td>
                     
                     <td class="verb">schreiben</td>
-                    <td class="prep">an <span class="badge akk">A</span></td>
+                    <td class="prep">an <span class="badge akk" aria-label="Kasus: Akkusativ">Akkusativ</span></td>
                     <td class="meaning" lang="ar">يكتب لـ <span class="example" lang="de">Ich schreibe einen Brief an meine Mutter.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-13">
+                <tr data-entry-id="level-a-13" data-speak="sprechen mit Dativ">
                     <td></td>
                     
                     <td class="verb">sprechen</td>
-                    <td class="prep">mit <span class="badge dat">D</span></td>
+                    <td class="prep">mit <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يتحدث مع <span class="example" lang="de">Darf ich mit Ihnen sprechen?</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-14">
+                <tr data-entry-id="level-a-14" data-speak="suchen nach Dativ">
                     <td></td>
                     
                     <td class="verb">suchen</td>
-                    <td class="prep">nach <span class="badge dat">D</span></td>
+                    <td class="prep">nach <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يبحث عن <span class="example" lang="de">Wir suchen nach einer Lösung.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-15">
+                <tr data-entry-id="level-a-15" data-speak="telefonieren mit Dativ">
                     <td></td>
                     
                     <td class="verb">telefonieren</td>
-                    <td class="prep">mit <span class="badge dat">D</span></td>
+                    <td class="prep">mit <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يهاتف <span class="example" lang="de">Sie telefoniert mit ihrer Freundin.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-16">
+                <tr data-entry-id="level-a-16" data-speak="warten auf Akkusativ">
                     <td></td>
                     
                     <td class="verb">warten</td>
-                    <td class="prep">auf <span class="badge akk">A</span></td>
+                    <td class="prep">auf <span class="badge akk" aria-label="Kasus: Akkusativ">Akkusativ</span></td>
                     <td class="meaning" lang="ar">ينتظر <span class="example" lang="de">Ich warte am Bahnhof auf dich.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-17">
+                <tr data-entry-id="level-a-17" data-speak="wohnen in Dativ">
                     <td></td>
                     
                     <td class="verb">wohnen</td>
-                    <td class="prep">in <span class="badge dat">D</span></td>
+                    <td class="prep">in <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يسكن في <span class="example" lang="de">Ich wohne in einer kleinen Wohnung in Waiblingen.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-18">
+                <tr data-entry-id="level-a-18" data-speak="kommen aus Dativ">
                     <td></td>
                     
                     <td class="verb">kommen</td>
-                    <td class="prep">aus <span class="badge dat">D</span></td>
+                    <td class="prep">aus <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يأتي من <span class="example" lang="de">Sie kommt aus Ägypten und lernt Deutsch.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-19">
+                <tr data-entry-id="level-a-19" data-speak="fahren mit Dativ">
                     <td></td>
                     
                     <td class="verb">fahren</td>
-                    <td class="prep">mit <span class="badge dat">D</span></td>
+                    <td class="prep">mit <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يسافر بـ / يركب <span class="example" lang="de">Wir fahren mit dem Zug nach Stuttgart.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-20">
+                <tr data-entry-id="level-a-20" data-speak="sprechen über Akkusativ">
                     <td></td>
                     
                     <td class="verb">sprechen</td>
-                    <td class="prep">über <span class="badge akk">A</span></td>
+                    <td class="prep">über <span class="badge akk" aria-label="Kasus: Akkusativ">Akkusativ</span></td>
                     <td class="meaning" lang="ar">يتحدث عن <span class="example" lang="de">Wir sprechen über den neuen Kurs.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-21">
+                <tr data-entry-id="level-a-21" data-speak="lernen für Akkusativ">
                     <td></td>
                     
                     <td class="verb">lernen</td>
-                    <td class="prep">für <span class="badge akk">A</span></td>
+                    <td class="prep">für <span class="badge akk" aria-label="Kasus: Akkusativ">Akkusativ</span></td>
                     <td class="meaning" lang="ar">يذاكر من أجل <span class="example" lang="de">Ich lerne für die Prüfung am Freitag.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-22">
+                <tr data-entry-id="level-a-22" data-speak="spielen mit Dativ">
                     <td></td>
                     
                     <td class="verb">spielen</td>
-                    <td class="prep">mit <span class="badge dat">D</span></td>
+                    <td class="prep">mit <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يلعب مع <span class="example" lang="de">Die Kinder spielen mit dem Ball im Garten.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-23">
+                <tr data-entry-id="level-a-23" data-speak="gehen zu Dativ">
                     <td></td>
                     
                     <td class="verb">gehen</td>
-                    <td class="prep">zu <span class="badge dat">D</span></td>
+                    <td class="prep">zu <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يذهب إلى <span class="example" lang="de">Morgen gehe ich zum Arzt.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-24">
+                <tr data-entry-id="level-a-24" data-speak="gratulieren zu Dativ">
                     <td></td>
                     
                     <td class="verb">gratulieren</td>
-                    <td class="prep">zu <span class="badge dat">D</span></td>
+                    <td class="prep">zu <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span> <span class="person-case">Person: Dativ</span></td>
                     <td class="meaning" lang="ar">يهنئ على <span class="example" lang="de">Ich gratuliere dir zum Geburtstag.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-25">
+                <tr data-entry-id="level-a-25" data-speak="sich bedanken für Akkusativ">
                     <td></td>
                     
                     <td class="verb">sich bedanken</td>
-                    <td class="prep">für <span class="badge akk">A</span></td>
+                    <td class="prep">für <span class="badge akk" aria-label="Kasus: Akkusativ">Akkusativ</span></td>
                     <td class="meaning" lang="ar">يشكر على <span class="example" lang="de">Ich bedanke mich für deine Hilfe.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-26">
+                <tr data-entry-id="level-a-26" data-speak="sich treffen mit Dativ">
                     <td></td>
                     
                     <td class="verb">sich treffen</td>
-                    <td class="prep">mit <span class="badge dat">D</span></td>
+                    <td class="prep">mit <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يلتقي بـ <span class="example" lang="de">Am Samstag treffe ich mich mit meinen Freunden.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-27">
+                <tr data-entry-id="level-a-27" data-speak="passen zu Dativ">
                     <td></td>
                     
                     <td class="verb">passen</td>
-                    <td class="prep">zu <span class="badge dat">D</span></td>
+                    <td class="prep">zu <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">يناسب / يليق بـ <span class="example" lang="de">Die Jacke passt gut zu deiner Hose.</span></td>
                     
                 </tr>
                 
-                <tr data-entry-id="level-a-28">
+                <tr data-entry-id="level-a-28" data-speak="riechen nach Dativ">
                     <td></td>
                     
                     <td class="verb">riechen</td>
-                    <td class="prep">nach <span class="badge dat">D</span></td>
+                    <td class="prep">nach <span class="badge dat" aria-label="Kasus: Dativ">Dativ</span></td>
                     <td class="meaning" lang="ar">تفوح رائحته بـ <span class="example" lang="de">Die Suppe riecht nach Knoblauch.</span></td>
                     
                 </tr>
@@ -388,7 +401,7 @@
  DeutschPortal
             </div>
             <p class="footer-desc">
-                Die ultimative Plattform zum Erlernen der deutschen Sprache. Von A1 bis C2, plus Fachsprache für Profis.
+                Ein wachsendes Lernprojekt: deutsche Verben mit Präpositionen und arabischen Bedeutungen, von A1 bis C2 plus Fachsprache.
             </p>
             <div class="social-links">
                 <a href="https://github.com/Amro-Shaaban" aria-label="GitHub"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 19c-4 1.2-4-2-6-2.5M15 21v-3.5c0-.8.3-1.3.6-1.6C17.8 15.6 21 14 21 9.5c0-1.6-.6-2.9-1.5-3.9.2-.4.7-2-.1-4.1 0 0-1.2-.4-4 1.5a13.6 13.6 0 0 0-7 0C5.6.7 4.4 1.1 4.4 1.1c-.8 2.1-.3 3.7-.1 4.1C3.4 6.6 2.8 7.9 2.8 9.5c0 4.5 3.2 6.1 5.4 6.4.3.3.6.9.6 1.7V21"/></svg>
@@ -407,7 +420,7 @@
         </div>
 
         <div class="footer-col">
-            <h4>Unternehmen</h4>
+            <h4>Projekt</h4>
             <ul>
                 <li><a href="about.html">Über uns</a></li>
                 <li><a href="contact.html">Kontakt</a></li>
@@ -417,7 +430,7 @@
         </div>
 
         <div class="footer-col">
-            <h4>Projekt</h4>
+            <h4>Quellcode</h4>
             <ul>
                 <li><a href="https://github.com/Amro-Shaaban/Deutsch-Portal">Quellcode auf GitHub</a></li>
                 <li><a href="https://github.com/Amro-Shaaban">Weitere Projekte</a></li>

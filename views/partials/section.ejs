@@ -1,11 +1,11 @@
 <% // Generated from data/verbs.json via lib/site.js — edit the JSON, not this table. %>
 <div id="<%= slug %>" class="section active">
-    <h3 style="color:<%= page.color %>"><%= page.heading %></h3>
+    <h3 class="section-heading" style="--page-color:<%= page.color %>"><%= page.heading %></h3>
     <div class="table-wrapper"<% if (slug === 'danger') { %> style="border-color:#ef4444"<% } %>>
         <table class="data-table">
             <thead>
                 <tr>
-                    <th class="col-audio">🔊</th>
+                    <th class="col-audio"><span aria-hidden="true">🔊</span><span class="visually-hidden">Audio und Favorit</span></th>
                     <% if (page.kind === 'contrast') { %>
                     <th>Verb 1</th><th style="text-align:center">VS</th><th>Verb 2</th>
                     <% } else if (page.kind === 'form') { %>
@@ -21,7 +21,7 @@
             </thead>
             <tbody>
                 <% for (const e of items) { %>
-                <tr data-entry-id="<%= e.id %>">
+                <tr data-entry-id="<%= e.id %>" data-speak="<%= [e.verb, e.preposition, e.case].filter(Boolean).join(' ') %>">
                     <td></td>
                     <% if (page.kind === 'contrast') { %>
                     <td class="verb"><%= e.verb %> <%= e.preposition %></td>
@@ -41,7 +41,7 @@
                     <td class="meaning"><span class="example" lang="de"><%= e.exampleDe %></span></td>
                     <% } else { %>
                     <td class="verb"><%= e.verb %></td>
-                    <td class="prep"><%= e.preposition %> <span class="badge <%= e.case === 'Dativ' ? 'dat' : e.case === 'Genitiv' ? 'gen' : 'akk' %>"><%= e.case.charAt(0) %></span></td>
+                    <td class="prep"><%= e.preposition || 'ohne Präposition' %> <span class="badge <%= e.case === 'Dativ' ? 'dat' : e.case === 'Genitiv' ? 'gen' : 'akk' %>" aria-label="Kasus: <%= e.case %>"><%= e.case %></span><% if (e.personCase) { %> <span class="person-case">Person: <%= e.personCase %></span><% } %></td>
                     <td class="meaning" lang="ar"><%= e.meaningAr %><% if (e.exampleDe) { %> <span class="example" lang="de"><%= e.exampleDe %></span><% } %></td>
                     <% } %>
                 </tr>

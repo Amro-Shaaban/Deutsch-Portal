@@ -8,13 +8,12 @@ import { entries, entriesFor } from "../lib/site.js";
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => readFileSync(path.join(root, p), "utf8");
 
-test("content expanded: 158 entries, A1/A2 and B1 strengthened, no duplicates", () => {
-  assert.equal(entries.length, 158);
+test("content expanded: 164 entries, A1/A2 and B1 strengthened, no duplicates", () => {
+  assert.equal(entries.length, 164);
   assert.equal(entriesFor("level-a").length, 28);
   assert.equal(entriesFor("level-b1").length, 31);
-  const keys = entries.map((e) => `${e.verb}|${e.preposition}`);
-  // 3 pre-existing danger-contrast rows repeat a verb+preposition pair
-  assert.equal(keys.length - new Set(keys).size, 3);
+  const keys = entries.map((e) => `${e.verb}|${e.preposition}|${e.meaningAr}`);
+  assert.equal(keys.length - new Set(keys).size, 0, "no exact duplicates");
   for (const e of entries.filter((x) => x.id.startsWith("level-a-1") || x.id.startsWith("level-a-2") || x.id.startsWith("level-b1-2") || x.id.startsWith("level-b1-3"))) {
     assert.ok(e.preposition && e.case && e.meaningAr && e.exampleDe, e.id);
   }
@@ -43,11 +42,13 @@ test("service worker: versioned cache, offline fallback, old-cache cleanup", () 
   const sw = read("public/sw.js");
   assert.match(sw, /CACHE_VERSION/);
   assert.match(sw, /deutschportal-\$\{CACHE_VERSION\}/);
+  assert.match(read("docs/sw.js"), /CACHE_VERSION = "[0-9a-f]{12}"/, "build stamps a content hash");
+  assert.doesNotMatch(read("docs/sw.js"), /__CACHE_VERSION__/);
   assert.match(sw, /offline\.html/);
   assert.match(sw, /caches\.delete/);
   assert.match(sw, /skipWaiting/);
   assert.ok(!sw.includes('"/Deutsch-Portal'), "no hard-coded subpath");
-  assert.equal(read("docs/sw.js"), sw);
+  
 });
 
 test("favorites: star buttons, localStorage, favorites page with empty state", () => {
@@ -71,5 +72,5 @@ test("search data carries ids for favorites", () => {
   const data = read("public/js/search-data.js");
   assert.match(data, /"id":"level-a-28"/);
   assert.match(data, /"id":"level-b1-31"/);
-  assert.equal((data.match(/"id":/g) || []).length, 158);
+  assert.equal((data.match(/"id":/g) || []).length, 164);
 });

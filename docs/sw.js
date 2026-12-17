@@ -1,20 +1,17 @@
-// DeutschPortal service worker: offline-first for the whole (small) site.
-// Bump CACHE_VERSION on every release that changes pages or assets; old
-// caches are deleted on activate. All URLs are relative to the SW scope,
-// so this works on GitHub Pages (/Deutsch-Portal/) and on localhost alike.
-const CACHE_VERSION = "v1";
+// DeutschPortal service worker: offline support for the whole (small) site.
+// CACHE_VERSION is replaced at build time with a content hash
+// (scripts/build-static.mjs), so every publish invalidates old caches
+// automatically — installed users can never get stuck on stale JS/CSS.
+// All URLs are relative to the SW scope (GitHub Pages subpath + localhost).
+const CACHE_VERSION = "77f8e29b2bde";
 const CACHE = `deutschportal-${CACHE_VERSION}`;
 
 const PAGES = [
-  "", "index.html", "about", "about.html", "contact", "contact.html",
-  "favorites", "favorites.html", "offline", "offline.html",
-  "impressum", "impressum.html", "datenschutz", "datenschutz.html",
-  "level-a", "level-a.html", "level-b1", "level-b1.html",
-  "level-b2", "level-b2.html", "level-c1", "level-c1.html",
-  "level-c2", "level-c2.html", "konjunktiv", "konjunktiv.html",
-  "nominalisierung", "nominalisierung.html", "exam", "exam.html",
-  "med", "med.html", "it", "it.html", "eng", "eng.html",
-  "law", "law.html", "pol", "pol.html", "danger", "danger.html",
+  "index.html", "about.html", "contact.html", "favorites.html",
+  "offline.html", "impressum.html", "datenschutz.html",
+  "level-a.html", "level-b1.html", "level-b2.html", "level-c1.html",
+  "level-c2.html", "konjunktiv.html", "nominalisierung.html", "exam.html",
+  "med.html", "it.html", "eng.html", "law.html", "pol.html", "danger.html",
 ];
 const ASSETS = [
   "css/style.css", "js/script.js", "js/search-data.js", "favicon.svg",
@@ -24,14 +21,17 @@ const ASSETS = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE).then(async (cache) => {
-      // Server routes ("/level-a") and static files ("level-a.html") are
-      // both listed; whichever 404s on this host is simply skipped.
-      await Promise.allSettled(
-        [...PAGES, ...ASSETS].map((url) => cache.add(url)),
-      );
-      await self.skipWaiting();
-    }),
+    caches
+      .open(CACHE)
+      .then((cache) =>
+        Promise.allSettled(
+          [...PAGES, ...ASSETS].map(async (url) => {
+            const response = await fetch(url);
+            if (response.ok) await cache.put(url, response);
+          }),
+        ),
+      )
+      .then(() => self.skipWaiting()),
   );
 });
 
@@ -52,31 +52,42 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   if (request.mode === "navigate") {
-    // Pages: network first (fresh content), cache fallback, offline page last.
+    // Pages: network first (fresh content); only successful responses are
+    // cached (never 404/500); offline falls back to cache, then offline page.
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(request, copy));
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put(request, copy));
+          }
           return response;
         })
         .catch(async () => {
-          const cached = await caches.match(request, { ignoreSearch: true });
-          return cached || caches.match("offline.html") || caches.match("offline");
+          const url = new URL(request.url);
+          const cached =
+            (await caches.match(request, { ignoreSearch: true })) ||
+            (await caches.match(`${url.pathname.replace(/\/$/, "")}.html`.split("/").pop())) ||
+            (await caches.match("index.html"));
+          return cached || caches.match("offline.html");
         }),
     );
     return;
   }
-  // Assets: cache first, then network (and remember it).
+  // Assets: stale-while-revalidate — instant from cache, refreshed in the
+  // background, so fixes reach installed users on the next visit at latest.
   event.respondWith(
-    caches.match(request).then(
-      (cached) =>
-        cached ||
-        fetch(request).then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(request, copy));
+    caches.match(request).then((cached) => {
+      const network = fetch(request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put(request, copy));
+          }
           return response;
-        }),
-    ),
+        })
+        .catch(() => cached);
+      return cached || network;
+    }),
   );
 });

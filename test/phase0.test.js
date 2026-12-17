@@ -10,8 +10,8 @@ const read = (p) => readFileSync(path.join(root, p), "utf8");
 
 test("data/verbs.json is the complete structured content source", () => {
   const data = JSON.parse(read("data/verbs.json"));
-  assert.equal(data.count, 158);
-  assert.equal(entries.length, 158);
+  assert.equal(data.count, 164);
+  assert.equal(entries.length, 164);
   const ids = new Set(entries.map((e) => e.id));
   assert.equal(ids.size, entries.length, "ids must be unique");
   for (const e of entries) {
@@ -25,7 +25,7 @@ test("data/verbs.json is the complete structured content source", () => {
     (sum, slug) => sum + entriesFor(slug).length,
     0,
   );
-  assert.equal(rendered, 158);
+  assert.equal(rendered, 164);
   const anfangen = entries.find((e) => e.verb === "anfangen");
   assert.deepEqual(
     [anfangen.preposition, anfangen.case, anfangen.level],
@@ -61,7 +61,7 @@ test("SEO: unique titles, OG, canonical, sitemap, robots, favicon", () => {
     assert.match(html, /name="description" content="[^"]{30,}"/, page);
   }
   const sitemap = read("docs/sitemap.xml");
-  assert.equal((sitemap.match(/<url>/g) || []).length, 20);
+  assert.equal((sitemap.match(/<url>/g) || []).length, 19);
   assert.match(read("docs/robots.txt"), /Sitemap: https:\/\/amro-shaaban\.github\.io/);
   assert.ok(existsSync(path.join(root, "docs/favicon.svg")));
   assert.ok(existsSync(path.join(root, "public/favicon.svg")));

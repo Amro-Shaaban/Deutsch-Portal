@@ -1,6 +1,6 @@
 {
-  "$schema-note": "Single source of truth for DeutschPortal content. Edit here; pages and search index are generated from this file.",
-  "count": 158,
+  "$schema-note": "entries: id, verb, preposition, case, meaningAr, exampleDe, level/topic, tags; optional: form, noun, contrastVerb, transitive, personCase. Validated by test/review-fixes.test.js.",
+  "count": 164,
   "entries": [
     {
       "id": "level-a-01",
@@ -52,7 +52,8 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "personCase": "Dativ"
     },
     {
       "id": "level-a-05",
@@ -130,7 +131,8 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "personCase": "Dativ"
     },
     {
       "id": "level-a-11",
@@ -642,9 +644,9 @@
     {
       "id": "level-b2-15",
       "verb": "leiden",
-      "preposition": "an/unter",
+      "preposition": "unter",
       "case": "Dativ",
-      "meaningAr": "يعاني من",
+      "meaningAr": "يعاني من (ظروف مزعجة)",
       "exampleDe": "Er leidet unter dem Lärm.",
       "level": "B2",
       "topic": "",
@@ -801,7 +803,7 @@
       "preposition": "auf",
       "case": "Dativ",
       "meaningAr": "يرتكز على",
-      "exampleDe": "Diese Theorie beruht auf Tatsachen.",
+      "exampleDe": "Diese Theorie basiert auf Tatsachen.",
       "level": "C1",
       "topic": "",
       "tags": [
@@ -1033,40 +1035,43 @@
       "id": "level-c2-01",
       "verb": "bejahen",
       "preposition": "",
-      "case": "",
+      "case": "Akkusativ",
       "meaningAr": "يؤكد",
       "exampleDe": "Er bejahte die Forderung ohne Zögern.",
       "level": "C2",
       "topic": "",
       "tags": [
         "level-c2"
-      ]
+      ],
+      "transitive": true
     },
     {
       "id": "level-c2-02",
       "verb": "verneinen",
       "preposition": "",
-      "case": "",
+      "case": "Akkusativ",
       "meaningAr": "ينفي",
       "exampleDe": "Sie verneinte jede Beteiligung.",
       "level": "C2",
       "topic": "",
       "tags": [
         "level-c2"
-      ]
+      ],
+      "transitive": true
     },
     {
       "id": "level-c2-03",
       "verb": "annehmen",
       "preposition": "",
-      "case": "",
+      "case": "Akkusativ",
       "meaningAr": "يفترض",
       "exampleDe": "Man nahm die Hypothese als korrekt an.",
       "level": "C2",
       "topic": "",
       "tags": [
         "level-c2"
-      ]
+      ],
+      "transitive": true
     },
     {
       "id": "konjunktiv-01",
@@ -1102,7 +1107,7 @@
       "preposition": "",
       "case": "",
       "meaningAr": "القرار",
-      "exampleDe": "",
+      "exampleDe": "Die Entscheidung war nicht leicht.",
       "level": "Nominalisierung",
       "topic": "",
       "tags": [
@@ -1116,7 +1121,7 @@
       "preposition": "",
       "case": "",
       "meaningAr": "المناقشة",
-      "exampleDe": "",
+      "exampleDe": "Die Diskussion dauerte eine Stunde.",
       "level": "Nominalisierung",
       "topic": "",
       "tags": [
@@ -1129,8 +1134,8 @@
       "verb": "prüfen",
       "preposition": "",
       "case": "",
-      "meaningAr": "الامتحان",
-      "exampleDe": "",
+      "meaningAr": "الفحص / الامتحان",
+      "exampleDe": "Die Prüfung beginnt um neun Uhr.",
       "level": "Nominalisierung",
       "topic": "",
       "tags": [
@@ -1208,7 +1213,7 @@
       "verb": "leiden",
       "preposition": "an",
       "case": "Dativ",
-      "meaningAr": "يعاني من",
+      "meaningAr": "يعاني من (مرض)",
       "exampleDe": "Sie leidet an Migräne.",
       "level": "",
       "topic": "Medizin",
@@ -1222,7 +1227,7 @@
       "preposition": "gegen",
       "case": "Akkusativ",
       "meaningAr": "يطعم ضد",
-      "exampleDe": "Gegen Grippe impfen.",
+      "exampleDe": "Der Arzt impft das Kind gegen Grippe.",
       "level": "",
       "topic": "Medizin",
       "tags": [
@@ -1286,8 +1291,8 @@
       "verb": "versorgen",
       "preposition": "mit",
       "case": "Dativ",
-      "meaningAr": "يزود/يضمد",
-      "exampleDe": "Die Wunde mit einem Verband versorgen.",
+      "meaningAr": "يضمّد / يزوّد طبيًا بـ",
+      "exampleDe": "Der Arzt versorgt die Wunde mit einem Verband.",
       "level": "",
       "topic": "Medizin",
       "tags": [
@@ -1455,7 +1460,7 @@
       "verb": "versorgen",
       "preposition": "mit",
       "case": "Dativ",
-      "meaningAr": "يزود بـ",
+      "meaningAr": "يزوّد بـ (طاقة أو إمداد)",
       "exampleDe": "Die Anlage wird mit Strom versorgt.",
       "level": "",
       "topic": "Ingenieur",
@@ -1547,7 +1552,7 @@
       "preposition": "in",
       "case": "Akkusativ",
       "meaningAr": "يستثمر في",
-      "exampleDe": "In Aktien investieren.",
+      "exampleDe": "Er investiert sein Geld in Aktien.",
       "level": "",
       "topic": "Recht",
       "tags": [
@@ -1560,7 +1565,7 @@
       "preposition": "auf",
       "case": "Akkusativ",
       "meaningAr": "يحول لـ",
-      "exampleDe": "Geld auf das Konto überweisen.",
+      "exampleDe": "Sie überweist das Geld auf mein Konto.",
       "level": "",
       "topic": "Recht",
       "tags": [
@@ -1586,7 +1591,7 @@
       "preposition": "auf",
       "case": "Akkusativ",
       "meaningAr": "يرفع دعوى",
-      "exampleDe": "Auf Schadensersatz verklagen.",
+      "exampleDe": "Er verklagt die Firma auf Schadensersatz.",
       "level": "",
       "topic": "Recht",
       "tags": [
@@ -1599,7 +1604,7 @@
       "preposition": "wegen",
       "case": "Genitiv",
       "meaningAr": "يفصل",
-      "exampleDe": "Wegen Fehlverhaltens kündigen.",
+      "exampleDe": "Die Firma kündigt ihm wegen Fehlverhaltens.",
       "level": "",
       "topic": "Recht",
       "tags": [
@@ -1609,10 +1614,10 @@
     {
       "id": "law-06",
       "verb": "mahnen",
-      "preposition": "zur",
+      "preposition": "zu",
       "case": "Dativ",
-      "meaningAr": "ينذر لـ",
-      "exampleDe": "Zur Zahlung mahnen.",
+      "meaningAr": "يُطالب رسميًا بـ",
+      "exampleDe": "Die Bank mahnt den Kunden zur Zahlung.",
       "level": "",
       "topic": "Recht",
       "tags": [
@@ -1651,7 +1656,7 @@
       "preposition": "mit",
       "case": "Dativ",
       "meaningAr": "يتحالف مع",
-      "exampleDe": "Die Partei koaliert mit der Opposition.",
+      "exampleDe": "Die Partei koaliert mit einer kleineren Partei.",
       "level": "",
       "topic": "Politik",
       "tags": [
@@ -1714,9 +1719,9 @@
       "id": "danger-01",
       "verb": "sorgen",
       "preposition": "für",
-      "case": "",
-      "meaningAr": "",
-      "exampleDe": "",
+      "case": "Akkusativ",
+      "meaningAr": "يعتني بـ — أما sich sorgen um: يقلق بشأن",
+      "exampleDe": "Sie sorgt für ihre Kinder, aber sie sorgt sich um ihre Gesundheit.",
       "level": "",
       "topic": "Achtung",
       "tags": [
@@ -1728,9 +1733,9 @@
       "id": "danger-02",
       "verb": "bestehen",
       "preposition": "aus",
-      "case": "",
-      "meaningAr": "",
-      "exampleDe": "",
+      "case": "Dativ",
+      "meaningAr": "يتكوّن من — أما bestehen auf: يصرّ على",
+      "exampleDe": "Das Team besteht aus fünf Personen und besteht auf einer Pause.",
       "level": "",
       "topic": "Achtung",
       "tags": [
@@ -1742,9 +1747,9 @@
       "id": "danger-03",
       "verb": "schreiben",
       "preposition": "an",
-      "case": "",
-      "meaningAr": "",
-      "exampleDe": "",
+      "case": "Akkusativ",
+      "meaningAr": "يكتب إلى — أما schreiben über: يكتب عن",
+      "exampleDe": "Ich schreibe an meine Mutter über meine Reise.",
       "level": "",
       "topic": "Achtung",
       "tags": [
@@ -1854,7 +1859,8 @@
       "topic": "",
       "tags": [
         "level-a"
-      ]
+      ],
+      "personCase": "Dativ"
     },
     {
       "id": "level-a-25",
@@ -2062,6 +2068,84 @@
       "topic": "",
       "tags": [
         "level-b1"
+      ]
+    },
+    {
+      "id": "level-c2-04",
+      "verb": "sich abfinden",
+      "preposition": "mit",
+      "case": "Dativ",
+      "meaningAr": "يتقبّل / يتصالح مع",
+      "exampleDe": "Er musste sich mit der Entscheidung abfinden.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ]
+    },
+    {
+      "id": "level-c2-05",
+      "verb": "beharren",
+      "preposition": "auf",
+      "case": "Dativ",
+      "meaningAr": "يصرّ على",
+      "exampleDe": "Sie beharrt auf ihrem Standpunkt.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ]
+    },
+    {
+      "id": "level-c2-06",
+      "verb": "sich berufen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يستند إلى / يحتجّ بـ",
+      "exampleDe": "Er beruft sich auf seine Erfahrung.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ]
+    },
+    {
+      "id": "level-c2-07",
+      "verb": "einwilligen",
+      "preposition": "in",
+      "case": "Akkusativ",
+      "meaningAr": "يوافق على",
+      "exampleDe": "Sie willigte in die Operation ein.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ]
+    },
+    {
+      "id": "level-c2-08",
+      "verb": "plädieren",
+      "preposition": "für",
+      "case": "Akkusativ",
+      "meaningAr": "يدافع عن / ينادي بـ",
+      "exampleDe": "Er plädiert für eine Reform.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
+      ]
+    },
+    {
+      "id": "level-c2-09",
+      "verb": "verzichten",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "meaningAr": "يتنازل عن / يستغني عن",
+      "exampleDe": "Sie verzichtet auf den Bonus.",
+      "level": "C2",
+      "topic": "",
+      "tags": [
+        "level-c2"
       ]
     }
   ]

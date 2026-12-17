@@ -2,7 +2,8 @@
 // relative links so the site works under /Deutsch-Portal/ on a phone.
 // Content comes from data/verbs.json via lib/site.js.
 // Run with: npm run build
-import { cpSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, readdirSync, readFileSync, statSync, rmSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import ejs from "ejs";
@@ -60,7 +61,7 @@ for (const [slug, page] of Object.entries(detailPages)) {
 // SEO: sitemap + robots (absolute URLs for crawlers).
 const urls = [
   `${SITE_URL}/`,
-  ...["about", "contact", "favorites", "impressum", "datenschutz"].map((s) => `${SITE_URL}/${s}.html`),
+  ...["about", "contact", "impressum", "datenschutz"].map((s) => `${SITE_URL}/${s}.html`),
   ...Object.keys(detailPages).map((s) => `${SITE_URL}/${s}.html`),
 ];
 writeFileSync(
@@ -71,7 +72,21 @@ writeFileSync(
 );
 writeFileSync(
   path.join(docs, "robots.txt"),
-  `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\n`,
+  `User-agent: *\nAllow: /\nDisallow: /favorites.html\nDisallow: /offline.html\nSitemap: ${SITE_URL}/sitemap.xml\n`,
 );
 writeFileSync(path.join(docs, ".nojekyll"), "");
+
+// Automatic PWA cache version: hash of every generated file (except sw.js
+// itself), so any content change busts installed users' caches.
+const hash = createHash("sha256");
+for (const file of readdirSync(docs, { recursive: true }).sort()) {
+  const full = path.join(docs, file);
+  if (file === "sw.js" || !statSync(full).isFile()) continue;
+  hash.update(file).update(readFileSync(full));
+}
+const sw = readFileSync(path.join(docs, "sw.js"), "utf8").replaceAll(
+  "__CACHE_VERSION__",
+  hash.digest("hex").slice(0, 12),
+);
+writeFileSync(path.join(docs, "sw.js"), sw);
 console.log("Static export complete.");

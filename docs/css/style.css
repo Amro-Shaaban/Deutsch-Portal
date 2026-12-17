@@ -11,25 +11,25 @@
   --footer-bg: #0b1120;
 
   /* ألوان الأقسام */
-  --law-color: #94a3b8;
-  --eng-color: #f97316;
-  --pol-color: #a855f7;
-  --med-color: #0ea5e9;
+  --law-color: #cbd5e1;
+  --eng-color: #fdba74;
+  --pol-color: #d8b4fe;
+  --med-color: #7dd3fc;
   --it-color: #f1f5f9;
 
   /* ألوان المستويات (Levels) */
-  --konj-color: #0d9488;
-  --nom-color: #4338ca;
-  --exam-color: #ca8a04;
-  --c2-color: #475569; /* لون رمادي غامق ليظهر النص الأبيض داخله */
-  --akk-color: #0ea5e9;
-  --dat-color: #f97316;
+  --konj-color: #5eead4;
+  --nom-color: #a5b4fc;
+  --exam-color: #fde047;
+  --c2-color: #cbd5e1; /* لون رمادي غامق ليظهر النص الأبيض داخله */
+  --akk-color: #0369a1;
+  --dat-color: #c2410c;
   --akk-bg: rgba(14, 165, 233, 0.15);
   --dat-bg: rgba(249, 115, 22, 0.15);
 }
 
 /* الوضع النهاري (Light Mode) */
-body:not(.dark-mode) {
+html:not(.dark-mode) body {
   --bg-body: #f8fafc;
   --bg-card: #ffffff;
   --text-main: #0f172a;
@@ -42,9 +42,15 @@ body:not(.dark-mode) {
   --dat-bg: #fff7ed;
 
   /* تعديل ألوان التخصصات للوضع الفاتح */
-  --c2-color: #000000;
+  --c2-color: #334155;
   --it-color: #0f172a;
   --law-color: #475569;
+  --eng-color: #c2410c;
+  --pol-color: #7e22ce;
+  --med-color: #0369a1;
+  --konj-color: #0f766e;
+  --nom-color: #4338ca;
+  --exam-color: #854d0e;
 }
 
 /* ============ الأساسيات (General) ============ */
@@ -340,7 +346,7 @@ a.nav-card,
 }
 
 /* تعديل خلفية البطاقات في الوضع النهاري */
-body:not(.dark-mode) a.nav-card {
+html:not(.dark-mode) body a.nav-card {
   background: #ffffff;
   border: 1px solid #e2e8f0;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
@@ -369,7 +375,7 @@ a.nav-card:hover {
   background: rgba(30, 41, 59, 1);
 }
 
-body:not(.dark-mode) a.nav-card:hover {
+html:not(.dark-mode) body a.nav-card:hover {
   background: #ffffff;
   box-shadow: 0 15px 30px rgba(37, 99, 235, 0.15);
   border-color: var(--primary);
@@ -506,7 +512,7 @@ a.nav-card:hover i {
   background: var(--dat-color);
 }
 .gen {
-  background: #8e44ad;
+  background: #7e22ce;
 }
 tr.row-akk {
   border-left: 4px solid var(--akk-color);
@@ -812,9 +818,6 @@ mark {
   .nav-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  .nav-links span {
-    display: none;
-  } /* إخفاء النص في الموبايل */
   .logo-text {
     font-size: 1.2rem;
   }
@@ -858,7 +861,7 @@ mark {
 }
 
 /* في الوضع النهاري نجعل التدرج أغمق قليلاً ليظهر بوضوح */
-body:not(.dark-mode) .dev-signature {
+html:not(.dark-mode) body .dev-signature {
   background: linear-gradient(90deg, var(--primary-dark), #7e22ce);
   background-clip: text;
   -webkit-background-clip: text;
@@ -1003,3 +1006,20 @@ img, svg, video { max-width: 100%; }
 .fav-actions { display: flex; align-items: center; gap: .5rem; margin-top: .75rem; }
 .fav-actions a { min-height: 44px; display: inline-flex; align-items: center; }
 .fav-empty { text-align: center; padding: 2rem 1rem; }
+
+/* Review fixes (2026-12-17): a11y, contrast, contact warning, iOS, toast */
+.section-heading { color: color-mix(in srgb, var(--page-color) 60%, var(--text-main)); }
+.person-case { color: var(--text-secondary); font-size: .85rem; }
+.form-warning { background: #fef3c7; color: #78350f; border: 1px solid #f59e0b; border-radius: 10px; padding: 12px 16px; line-height: 1.6; }
+html.dark-mode .form-warning { background: #451a03; color: #fde68a; }
+.ios-install-help { max-width: 1200px; margin: 8px auto 0; padding: 10px 16px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; line-height: 1.6; }
+.suggestion-main { flex: 1; display: flex; justify-content: space-between; align-items: center; gap: 10px; background: none; border: none; cursor: pointer; font: inherit; text-align: start; padding: 6px 0; min-height: 44px; color: inherit; }
+.fav-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 1.5rem; }
+.fav-import-label { cursor: pointer; }
+.fav-note { flex-basis: 100%; text-align: center; color: var(--text-secondary); margin: 0; }
+.dp-toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: 24px; z-index: 4000; max-width: min(92vw, 560px); background: var(--text-main); color: var(--bg-body); padding: 12px 18px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.3); line-height: 1.5; }
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

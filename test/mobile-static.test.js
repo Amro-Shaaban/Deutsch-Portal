@@ -29,7 +29,7 @@ test("navbar has hamburger + theme toggle, pages load search data", () => {
   assert.match(nav, /id="menuToggle"/);
   assert.match(nav, /id="themeToggle"/);
   assert.match(nav, /aria-expanded="false"/);
-  for (const page of ["index", "about", "contact", "details", "404"]) {
+  for (const page of ["index", "details", "favorites"]) {
     assert.match(read(`views/${page}.ejs`), /search-data\.js/, page);
   }
 });

@@ -37,27 +37,39 @@ test("contact form rejects invalid input", async () => {
   const res = await fetch(base + "/contact", {
     method: "POST",
     headers: { "content-type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams({ name: "", email: "nope", message: "hi" }),
+    body: new URLSearchParams({ name: "", message: "hi" }),
   });
   assert.equal(res.status, 400);
 });
 
-test("contact form accepts valid input", async () => {
+test("contact form oversized body returns 413, not 500", async () => {
   const res = await fetch(base + "/contact", {
     method: "POST",
     headers: { "content-type": "application/x-www-form-urlencoded" },
+    body: "message=" + "x".repeat(20_000),
+  });
+  assert.equal(res.status, 413);
+});
+
+test("contact form redirects to a public GitHub issue without email", async () => {
+  const res = await fetch(base + "/contact", {
+    method: "POST",
+    redirect: "manual",
+    headers: { "content-type": "application/x-www-form-urlencoded" },
     body: new URLSearchParams({
       name: "Test",
-      email: "test@example.com",
       message: "This is a long enough message.",
     }),
   });
-  assert.equal(res.status, 200);
-  assert.match(await res.text(), /Vielen Dank/);
+  assert.equal(res.status, 303);
+  const location = res.headers.get("location");
+  assert.match(location, /^https:\/\/github\.com\/Amro-Shaaban\/Deutsch-Portal\/issues\/new/);
+  assert.doesNotMatch(decodeURIComponent(location), /@/);
 });
 
 test("security headers are set and x-powered-by is hidden", async () => {
   const res = await fetch(base + "/");
   assert.equal(res.headers.get("x-content-type-options"), "nosniff");
   assert.equal(res.headers.get("x-powered-by"), null);
+  assert.match(res.headers.get("content-security-policy"), /default-src 'self'/);
 });
