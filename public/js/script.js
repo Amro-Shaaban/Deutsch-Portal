@@ -116,9 +116,13 @@ function setupTableFeatures() {
         button.addEventListener("click", () =>
           speakText(row.dataset.speak || verbText, exampleText),
         );
-        firstCell.replaceChildren(button);
+        const actions = document.createElement("div");
+        actions.className = "card-actions";
+        actions.appendChild(button);
         const entryId = row.dataset.entryId;
-        if (entryId) firstCell.appendChild(favButton(entryId, verbText));
+        if (entryId) actions.appendChild(favButton(entryId, verbText));
+        firstCell.classList.add("col-audio");
+        firstCell.replaceChildren(actions);
       }
     });
   });
@@ -312,6 +316,8 @@ function initSearch() {
       main.setAttribute("aria-selected", "false");
       main.tabIndex = -1;
       const verbSpan = document.createElement("span");
+      verbSpan.lang = "de";
+      verbSpan.dir = "ltr";
       verbSpan.className = "suggestion-verb";
       verbSpan.appendChild(highlighted(entry.verb, raw));
       const detail = [entry.preposition, entry.case].filter(Boolean).join(" + ");
@@ -326,6 +332,7 @@ function initSearch() {
       const meaningSpan = document.createElement("span");
       meaningSpan.className = "suggestion-meaning";
       meaningSpan.lang = "ar";
+      meaningSpan.dir = "rtl";
       meaningSpan.appendChild(highlighted((entry.meaning || "").slice(0, 40), raw));
       main.append(verbSpan, meaningSpan);
       main.addEventListener("click", () => go(entry));
@@ -504,19 +511,28 @@ function initFavoritesPage() {
       const card = document.createElement("article");
       card.className = "fav-card";
       const title = document.createElement("h3");
+      title.lang = "de";
+      title.dir = "ltr";
       title.textContent = [entry.verb, entry.preposition].filter(Boolean).join(" ");
       const meta = document.createElement("p");
       meta.className = "fav-meta";
+      meta.lang = "de";
+      meta.dir = "ltr";
       meta.textContent = [entry.level, entry.topic, entry.case].filter(Boolean).join(" · ");
       const principal = document.createElement("p");
       principal.className = "principal-parts";
+      principal.lang = "de";
+      principal.dir = "ltr";
       principal.textContent = formatPrincipalParts(entry);
       const meaning = document.createElement("p");
+      meaning.className = "meaning-ar";
       meaning.lang = "ar";
+      meaning.dir = "rtl";
       meaning.textContent = entry.meaning;
       const example = document.createElement("p");
       example.className = "example";
       example.lang = "de";
+      example.dir = "ltr";
       example.textContent = entry.example || "";
       const actions = document.createElement("div");
       actions.className = "fav-actions";

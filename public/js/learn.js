@@ -562,11 +562,13 @@ function speakButton(entry) {
 function answerBlock(entry) {
   const box = el("div", "flashcard-answer");
   const phrase = el("p", "flashcard-phrase", entryPhrase(entry));
+  phrase.lang = "de"; phrase.dir = "ltr";
   const meaning = el("p", "flashcard-meaning", entry.meaning);
-  meaning.lang = "ar";
+  meaning.lang = "ar"; meaning.dir = "rtl";
   const principal = el("p", "flashcard-principal", formatPrincipalParts(entry));
+  principal.lang = "de"; principal.dir = "ltr";
   const example = el("p", "example", entry.example || "");
-  example.lang = "de";
+  example.lang = "de"; example.dir = "ltr";
   const actions = el("div", "fav-actions");
   actions.append(speakButton(entry), favButton(entry.id, entry.verb));
   const open = el("a", "", "Ansehen · عرض");
@@ -823,7 +825,8 @@ function initQuizPage() {
       ...question.options.map((option) => {
         const button = el("button", "quiz-option", option);
         button.type = "button";
-        if (question.type === "meaning") button.lang = "ar";
+        button.lang = question.type === "meaning" ? "ar" : "de";
+        button.dir = question.type === "meaning" ? "rtl" : "ltr";
         button.addEventListener("click", () => answer(button, option));
         return button;
       }),
@@ -876,8 +879,11 @@ function initQuizPage() {
           el("p", "", `Deine Antwort: ${chosen} · Richtig: ${question.answer}`),
         );
         const meaning = el("p", "", entry.meaning);
-        meaning.lang = "ar";
-        card.append(meaning, el("p", "example", entry.example || ""));
+        meaning.lang = "ar"; meaning.dir = "rtl";
+        const example = el("p", "example", entry.example || "");
+        example.lang = "de"; example.dir = "ltr";
+        meaning.className = "meaning-ar";
+        card.append(meaning, example);
         list.appendChild(card);
       }
       result.appendChild(list);
@@ -991,7 +997,7 @@ function initDiktatPage() {
 
   const diffLine = (comparison) => {
     const line = el("p", "dictation-diff");
-    line.lang = "de";
+    line.lang = "de"; line.dir = "ltr";
     for (const part of comparison.parts) {
       const span = el("span", `dictation-word ${part.status}`, part.word);
       span.title = part.status === "correct" ? "richtig · صح"
@@ -1114,7 +1120,7 @@ function initSatzbauPage() {
     const chip = (token, onTap, label) => {
       const button = el("button", "word-chip", token.word);
       button.type = "button";
-      button.lang = "de";
+      button.lang = "de"; button.dir = "ltr";
       button.disabled = finished;
       button.setAttribute("aria-label", `${label}: ${token.word}`);
       button.addEventListener("click", onTap);
@@ -1149,7 +1155,7 @@ function initSatzbauPage() {
     progressLabel.textContent = `Satz ${index + 1} von ${round.length} · جملة ${index + 1} من ${round.length}`;
     progressFill.style.width = `${Math.round((index / round.length) * 100)}%`;
     const meaning = el("p", "flashcard-meaning", entry.meaning);
-    meaning.lang = "ar";
+    meaning.lang = "ar"; meaning.dir = "rtl";
     cardBox.replaceChildren(
       el("p", "fav-meta", [entry.level, entry.topic].filter(Boolean).join(" · ")),
       el("h2", "flashcard-verb", entry.verb),
@@ -1309,7 +1315,8 @@ function initExamPage() {
       ...question.options.map((option) => {
         const button = el("button", "quiz-option", option);
         button.type = "button";
-        if (question.type === "meaning") button.lang = "ar";
+        button.lang = question.type === "meaning" ? "ar" : "de";
+        button.dir = question.type === "meaning" ? "rtl" : "ltr";
         button.addEventListener("click", () => answer(option));
         return button;
       }),
@@ -1360,8 +1367,11 @@ function initExamPage() {
           el("p", "", `Deine Antwort: ${chosen || "—"} · Richtig: ${question.answer}`),
         );
         const meaning = el("p", "", entry.meaning);
-        meaning.lang = "ar";
-        card.append(meaning, el("p", "example", entry.example || ""));
+        meaning.lang = "ar"; meaning.dir = "rtl";
+        const example = el("p", "example", entry.example || "");
+        example.lang = "de"; example.dir = "ltr";
+        meaning.className = "meaning-ar";
+        card.append(meaning, example);
         list.appendChild(card);
       }
       children.push(list);
