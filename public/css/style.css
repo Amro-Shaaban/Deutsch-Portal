@@ -1075,3 +1075,27 @@ html.dark-mode .quiz-verdict.bad { color: #f87171; }
 .suggestion-principal { display: block; font-size: .82rem; font-weight: 400; color: var(--text-secondary); }
 .flashcard-principal { color: var(--text-secondary); margin: 0 0 6px; }
 .learn-stats-title { margin: 4px 0 10px; font-size: 1.05rem; }
+
+/* Practice modes: Diktat, Satzbau, Prüfung (mobile first, 48px targets) */
+.practice-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 14px; }
+.practice-actions .submit-btn, .practice-actions .back-btn { min-height: 52px; }
+.practice-label { display: block; font-weight: 700; margin: 18px 0 8px; font-size: 1.05rem; }
+.practice-input { width: 100%; box-sizing: border-box; min-height: 96px; font: inherit; font-size: 16px; line-height: 1.6; padding: 12px; border: 2px solid var(--border-color); border-radius: 12px; background: var(--bg-body); color: var(--text-main); resize: vertical; }
+.practice-input:focus { border-color: var(--primary); }
+.dictation-diff { font-size: 1.15rem; line-height: 2; text-align: center; overflow-wrap: break-word; }
+.dictation-word { border-radius: 6px; padding: 2px 5px; font-weight: 600; }
+.dictation-word.correct { background: #166534; color: #fff; }
+.dictation-word.missing { background: #991b1b; color: #fff; text-decoration: underline dotted; }
+.dictation-word.extra { background: #9a3412; color: #fff; text-decoration: line-through; }
+.word-tray { display: flex; flex-wrap: wrap; gap: 10px; min-height: 64px; padding: 12px; border: 2px dashed var(--border-color); border-radius: 14px; background: var(--bg-body); align-items: center; }
+.word-tray-empty { color: var(--text-secondary); }
+.word-chip { min-height: 52px; font: inherit; font-size: 1.05rem; font-weight: 700; padding: 10px 16px; border-radius: 999px; border: 2px solid var(--primary); background: var(--bg-card); color: var(--text-main); cursor: pointer; overflow-wrap: break-word; }
+.word-chip:active { transform: scale(.97); }
+.word-chip:disabled { cursor: default; opacity: .75; }
+.exam-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.exam-timer { font-size: 1.5rem; font-weight: 800; font-variant-numeric: tabular-nums; margin: 0 0 8px; color: var(--primary); }
+.exam-timer.urgent { color: #b91c1c; }
+html.dark-mode .exam-timer.urgent { color: #f87171; }
+@media (max-width: 400px) {
+  .practice-actions .submit-btn, .practice-actions .back-btn { flex: 1 1 100%; justify-content: center; }
+}

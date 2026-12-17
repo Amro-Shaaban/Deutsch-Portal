@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<%- include('partials/head') %>
+    <body>
+        <%- include('partials/navbar') %>
+            <div class="container page-content">
+                <header class="hero" style="min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
+                    <h1>🏁 Prüfung · <span lang="ar">امتحان تدريبي</span></h1>
+                    <p lang="ar">20 سؤالًا مختلطًا في 10 دقائق من كل المستويات، بنتيجة وتقدير تقريبي ومراجعة أخطاء.</p>
+                </header>
+
+                <section class="learn-panel" id="examSetup" aria-labelledby="examSetupTitle">
+                    <h2 id="examSetupTitle">Bereit? · <span lang="ar">جاهز؟</span></h2>
+                    <p>20 Fragen zu Präposition, Kasus und arabischer Bedeutung, gemischt aus A1/A2 bis C2 und Fachsprache, mit 10 Minuten Zeit. Das Ergebnis ist eine ehrliche Übungseinschätzung nur zu diesen Verben – <strong>kein Zertifikat und keine offizielle Niveaubestätigung</strong>.</p>
+                    <p lang="ar">النتيجة تقدير تدريبي تقريبي على أفعال هذا التطبيق فقط، وليست شهادة ولا إثبات مستوى رسمي.</p>
+                    <p class="fav-note" id="examBest" aria-live="polite"></p>
+                    <button type="button" id="examStart" class="submit-btn learn-wide">Prüfung starten · ابدأ الامتحان</button>
+                </section>
+
+                <section id="examSession" class="learn-panel" hidden>
+                    <div class="exam-head">
+                        <p class="learn-progress" id="examProgress"></p>
+                        <p class="exam-timer" id="examTimer" role="timer" aria-label="Verbleibende Zeit · الوقت المتبقي">10:00</p>
+                    </div>
+                    <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="examProgressFill"></div></div>
+                    <article class="flashcard" id="examCard"></article>
+                    <div id="examOptions" class="quiz-options" role="group" aria-label="Antwortmöglichkeiten · اختيارات الإجابة"></div>
+                    <div class="practice-actions">
+                        <button type="button" id="examSkip" class="back-btn">Überspringen · تخطَّ</button>
+                    </div>
+                </section>
+                <section id="examResult" class="learn-panel" hidden aria-live="polite"></section>
+                <p class="learn-note"><a href="/learn">Zu den SRS-Karten · إلى بطاقات المراجعة ←</a></p>
+            </div>
+            <%- include('partials/footer') %>
+                <script src="/js/search-data.js"></script>
+                <script src="/js/script.js"></script>
+                <script src="/js/learn.js"></script>
+    </body>
+</html>

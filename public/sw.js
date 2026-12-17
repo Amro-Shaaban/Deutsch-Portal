@@ -9,6 +9,7 @@ const CACHE = `deutschportal-${CACHE_VERSION}`;
 const PAGES = [
   "index.html", "about.html", "contact.html", "favorites.html",
   "offline.html", "impressum.html", "datenschutz.html", "learn.html", "quiz.html",
+  "diktat.html", "satzbau.html", "pruefung.html",
   "level-a.html", "level-b1.html", "level-b2.html", "level-c1.html",
   "level-c2.html", "konjunktiv.html", "nominalisierung.html", "exam.html",
   "med.html", "it.html", "eng.html", "law.html", "pol.html", "danger.html",

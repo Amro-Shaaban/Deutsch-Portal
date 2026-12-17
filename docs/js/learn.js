@@ -1,8 +1,8 @@
-// DeutschPortal: local spaced repetition (SRS), short quizzes, Anki export
-// and simple learning statistics (Phase 2 + content deepening).
+// DeutschPortal: local spaced repetition (SRS), short quizzes, dictation,
+// sentence building, a timed mock exam, Anki export and learning statistics.
 // Everything runs on SEARCH_DATA (generated from data/verbs.json) and
 // localStorage — no account, no network, works offline in the PWA.
-// Loaded only on /learn, /quiz and /favorites (export/import of progress).
+// Loaded only on /learn, /quiz, /diktat, /satzbau, /pruefung and /favorites.
 
 const SRS_KEY = "dp-srs";
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -346,6 +346,196 @@ function makeQuiz(data, { scope = "all", type = "mixed", count = 10, favorites =
   return questions;
 }
 
+
+// === Dictation + sentence building =======================================
+// Tokenisation ignores punctuation/quotes; comparison ignores letter case
+// and ß/ss spelling, but umlauts still count (ä is not a in a Diktat).
+function sentenceTokens(text) {
+  return String(text || "")
+    .replace(/[„“”"«»‚‘’'()[\]{}:;,.!?…–—-]/g, " ")
+    .split(/\s+/)
+    .filter(Boolean);
+}
+function dictationKey(word) {
+  return String(word || "").toLowerCase().replaceAll("ß", "ss");
+}
+// Word alignment via longest common subsequence, so one missing/extra word
+// does not mark the whole rest of the sentence wrong.
+function compareDictation(expectedText, inputText) {
+  const expected = sentenceTokens(expectedText);
+  const given = sentenceTokens(inputText);
+  const eKeys = expected.map(dictationKey);
+  const gKeys = given.map(dictationKey);
+  const dp = Array.from({ length: expected.length + 1 },
+    () => new Array(given.length + 1).fill(0));
+  for (let i = expected.length - 1; i >= 0; i--) {
+    for (let j = given.length - 1; j >= 0; j--) {
+      dp[i][j] = eKeys[i] === gKeys[j]
+        ? dp[i + 1][j + 1] + 1
+        : Math.max(dp[i + 1][j], dp[i][j + 1]);
+    }
+  }
+  const parts = [];
+  let i = 0, j = 0, correct = 0;
+  while (i < expected.length && j < given.length) {
+    if (eKeys[i] === gKeys[j]) {
+      parts.push({ word: expected[i], status: "correct" });
+      correct += 1; i += 1; j += 1;
+    } else if (dp[i + 1][j] >= dp[i][j + 1]) {
+      parts.push({ word: expected[i], status: "missing" });
+      i += 1;
+    } else {
+      parts.push({ word: given[j], status: "extra" });
+      j += 1;
+    }
+  }
+  while (i < expected.length) parts.push({ word: expected[i++], status: "missing" });
+  while (j < given.length) parts.push({ word: given[j++], status: "extra" });
+  return {
+    parts, correct, total: expected.length, given: given.length,
+    percent: expected.length ? Math.round((correct / expected.length) * 100) : 0,
+    exact: correct === expected.length && given.length === expected.length,
+  };
+}
+function practicePool(data, scope, favorites) {
+  return entriesInScope(data, scope, favorites)
+    .filter((e) => sentenceTokens(e.example).length >= 3);
+}
+function makePracticeRound(data, { scope = "all", favorites = [], count = 5, rng = Math.random } = {}) {
+  return shuffle(practicePool(data, scope, favorites), rng).slice(0, count);
+}
+// Shuffle sentence words (as {word, index} so duplicates stay distinct);
+// never hand back the already-solved order when another order exists.
+function shuffleSentence(text, rng = Math.random) {
+  const tokens = sentenceTokens(text).map((word, index) => ({ word, index }));
+  if (tokens.length < 2) return tokens;
+  for (let attempt = 0; attempt < 12; attempt++) {
+    const mixed = shuffle(tokens, rng);
+    if (mixed.some((t, i) => t.index !== i)) return mixed;
+  }
+  return [...tokens.slice(1), tokens[0]];
+}
+function checkSentenceOrder(selected, expectedText) {
+  const expected = sentenceTokens(expectedText);
+  const given = (selected || []).map((t) => (typeof t === "string" ? t : t.word));
+  let correctPositions = 0;
+  for (let i = 0; i < Math.min(given.length, expected.length); i++) {
+    if (dictationKey(given[i]) === dictationKey(expected[i])) correctPositions += 1;
+  }
+  const exact = given.length === expected.length && correctPositions === expected.length;
+  // Hint: first position where the built sentence leaves the solution.
+  let hintIndex = -1;
+  for (let i = 0; i < expected.length; i++) {
+    if (dictationKey(given[i] || "") !== dictationKey(expected[i])) { hintIndex = i; break; }
+  }
+  return {
+    exact, correctPositions, total: expected.length, given: given.length,
+    hintIndex, hintWord: hintIndex >= 0 ? expected[hintIndex] : "",
+  };
+}
+
+// === Mock exam (Prüfung) =================================================
+// 20 mixed questions, stratified across levels so the estimate below rests
+// on B2/C1 performance too, not only easy wins. Types rotate for balance.
+const EXAM_PLAN = [
+  ["A1/A2", 3], ["B1", 4], ["B2", 5], ["C1", 5], ["C2", 2], ["topic", 1],
+];
+function makeExam(data, { count = 20, rng = Math.random } = {}) {
+  const types = shuffle(["preposition", "case", "meaning"], rng);
+  const questions = [];
+  const used = new Set();
+  const addFrom = (pool, wanted) => {
+    for (const entry of shuffle(pool, rng)) {
+      if (wanted <= 0 || questions.length >= count) break;
+      if (used.has(entry.id)) continue;
+      const possible = questionTypesFor(entry, "mixed");
+      if (!possible.length) continue;
+      const preferred = types[questions.length % types.length];
+      const type = possible.includes(preferred) ? preferred : possible[0];
+      const question = makeQuestion(data, entry, type, rng);
+      if (!question) continue;
+      used.add(entry.id);
+      questions.push({ ...question, level: entry.level || "Fachsprache" });
+      wanted -= 1;
+    }
+  };
+  for (const [scope, wanted] of EXAM_PLAN) {
+    addFrom(entriesInScope(data, scope, []), Math.min(wanted, count));
+  }
+  if (questions.length < count) addFrom(data, count - questions.length);
+  return shuffle(questions, rng).slice(0, count);
+}
+// Honest training estimate for THIS verb set only — never a certificate.
+function gradeExam(questions, answers) {
+  const total = questions.length;
+  let score = 0;
+  const byLevel = {};
+  const mistakes = [];
+  questions.forEach((question, i) => {
+    const level = question.level || "Fachsprache";
+    byLevel[level] = byLevel[level] || { correct: 0, total: 0 };
+    byLevel[level].total += 1;
+    if (answers && answers[i] === question.answer) {
+      score += 1;
+      byLevel[level].correct += 1;
+    } else {
+      mistakes.push({ question, chosen: (answers && answers[i]) || "" });
+    }
+  });
+  const percent = total ? Math.round((score / total) * 100) : 0;
+  const strongAt = (level) => {
+    const row = byLevel[level];
+    return row && row.total >= 2 && row.correct / row.total >= 0.7;
+  };
+  let estimate = "A2/B1-Training";
+  if (percent >= 90 && strongAt("C1")) estimate = "C1-Training";
+  else if (percent >= 75 && strongAt("B2")) estimate = "B2/C1-Training";
+  else if (percent >= 60) estimate = "B2-Training";
+  else if (percent >= 40) estimate = "B1-Training";
+  return { score, total, percent, estimate, byLevel, mistakes };
+}
+
+// Best mock-exam result, local only (dp-exam-best).
+const EXAM_BEST_KEY = "dp-exam-best";
+function sanitizeExamBest(raw) {
+  if (!raw || typeof raw !== "object") return null;
+  const total = Math.trunc(Number.isFinite(raw.total) ? raw.total : 0);
+  const score = Math.trunc(Number.isFinite(raw.score) ? raw.score : -1);
+  if (total <= 0 || score < 0 || score > total) return null;
+  return {
+    score, total,
+    percent: Math.round((score / total) * 100),
+    estimate: typeof raw.estimate === "string" ? raw.estimate.slice(0, 40) : "",
+    date: Number.isFinite(raw.date) ? raw.date : 0,
+  };
+}
+function loadExamBest() {
+  try {
+    return sanitizeExamBest(JSON.parse(localStorage.getItem(EXAM_BEST_KEY) || "null"));
+  } catch {
+    return null;
+  }
+}
+function recordExamBest(result, now = Date.now()) {
+  const candidate = sanitizeExamBest({ ...result, date: now });
+  const current = loadExamBest();
+  const best = candidate && (!current || candidate.percent > current.percent)
+    ? candidate : current;
+  try {
+    if (best) localStorage.setItem(EXAM_BEST_KEY, JSON.stringify(best));
+  } catch {
+    /* storage unavailable */
+  }
+  return best;
+}
+function mergeExamBest(current, imported) {
+  const a = sanitizeExamBest(current);
+  const b = sanitizeExamBest(imported);
+  if (!a) return b;
+  if (!b) return a;
+  return b.percent > a.percent ? b : a;
+}
+
 // === Shared UI helpers ===================================================
 const learnData = () => (Array.isArray(window.SEARCH_DATA) ? window.SEARCH_DATA : []);
 const entryPhrase = (e) => [
@@ -388,8 +578,9 @@ function answerBlock(entry) {
 
 function exportProgressFile() {
   const payload = {
-    app: "DeutschPortal", version: 3,
+    app: "DeutschPortal", version: 4,
     favorites: loadFavorites(), srs: loadProgress(), activity: loadActivity(),
+    examBest: loadExamBest(),
   };
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
   const a = document.createElement("a");
@@ -413,6 +604,12 @@ async function importProgressFile(file) {
   saveProgress(mergeProgress(loadProgress(), imported));
   const activity = mergeActivity(loadActivity(), parsed && parsed.activity);
   saveActivity(activity);
+  const examBest = mergeExamBest(loadExamBest(), parsed && parsed.examBest);
+  try {
+    if (examBest) localStorage.setItem(EXAM_BEST_KEY, JSON.stringify(examBest));
+  } catch {
+    /* storage unavailable */
+  }
   document.dispatchEvent(new CustomEvent("dp-favorites-changed"));
   return {
     favorites: favCount, cards: Object.keys(imported).length,
@@ -450,6 +647,12 @@ function initLearnPage() {
           `Quiz-Trefferquote (7 Tage) · دقة الاختبارات (${s.correct7}/${s.quiz7})`],
         [`${s.streak}`, "Tage Serie · سلسلة أيام"],
         [`${s.activeDays7}/7`, "aktive Tage · أيام نشطة"],
+        ...(() => {
+          const best = loadExamBest();
+          return best
+            ? [[`${best.percent}%`, `beste Prüfung · أفضل امتحان (${best.score}/${best.total})`]]
+            : [];
+        })(),
       ].map(([num, label]) => {
         const stat = el("div", "learn-stat");
         stat.append(el("strong", "", num), el("span", "", label));
@@ -717,8 +920,507 @@ function initQuizPage() {
   updateHint();
 }
 
+// === Dictation page ======================================================
+function practiceScopeHint(select, hint) {
+  const pool = practicePool(learnData(), select.value, loadFavorites());
+  hint.textContent = pool.length
+    ? `${pool.length} Sätze in dieser Auswahl. · ${pool.length} جملة في هذا الاختيار.`
+    : "Keine Sätze in dieser Auswahl – Favoriten hinzufügen oder anderes Niveau wählen. · لا توجد جمل هنا.";
+  return pool;
+}
+
+function initDiktatPage() {
+  const setup = document.getElementById("diktatSetup");
+  if (!setup) return;
+  const scopeSelect = document.getElementById("diktatScope");
+  const targetSelect = document.getElementById("diktatTarget");
+  const hint = document.getElementById("diktatHint");
+  const session = document.getElementById("diktatSession");
+  const result = document.getElementById("diktatResult");
+  const cardBox = document.getElementById("diktatCard");
+  const input = document.getElementById("diktatInput");
+  const feedback = document.getElementById("diktatFeedback");
+  const progressLabel = document.getElementById("diktatProgress");
+  const progressFill = document.getElementById("diktatProgressFill");
+  const checkBtn = document.getElementById("diktatCheck");
+  const revealBtn = document.getElementById("diktatReveal");
+  const nextBtn = document.getElementById("diktatNext");
+
+  let round = [];
+  let index = 0;
+  let wordsCorrect = 0;
+  let wordsTotal = 0;
+  let checked = false;
+
+  const targetText = (entry) =>
+    targetSelect.value === "phrase" ? entryPhrase(entry) : entry.example;
+  const play = (rate) => {
+    const entry = round[index];
+    if (!entry) return;
+    if (!speakText(targetText(entry), null, rate)) {
+      feedback.replaceChildren(el("p", "quiz-verdict bad",
+        "Sprachausgabe nicht verfügbar – bitte Browser/Gerät prüfen oder „Lösung zeigen“ nutzen. · النطق غير متاح على هذا الجهاز."));
+    }
+  };
+
+  const showItem = () => {
+    const entry = round[index];
+    if (!entry) return showResult();
+    checked = false;
+    session.hidden = false;
+    result.hidden = true;
+    progressLabel.textContent = `Diktat ${index + 1} von ${round.length} · جملة ${index + 1} من ${round.length}`;
+    progressFill.style.width = `${Math.round((index / round.length) * 100)}%`;
+    cardBox.replaceChildren(
+      el("p", "fav-meta", [entry.level, entry.topic].filter(Boolean).join(" · ")),
+      el("h2", "flashcard-verb", "🎧"),
+      el("p", "", targetSelect.value === "phrase"
+        ? "Hör den Ausdruck und schreib ihn. · اسمع التركيب واكتبه."
+        : "Hör den Satz und schreib ihn. · اسمع الجملة واكتبها."),
+    );
+    input.value = "";
+    input.disabled = false;
+    feedback.replaceChildren();
+    checkBtn.hidden = false;
+    revealBtn.hidden = false;
+    nextBtn.hidden = true;
+    nextBtn.textContent = index + 1 < round.length ? "Weiter · التالي" : "Ergebnis · النتيجة";
+    play(0.85);
+    input.focus();
+  };
+
+  const diffLine = (comparison) => {
+    const line = el("p", "dictation-diff");
+    line.lang = "de";
+    for (const part of comparison.parts) {
+      const span = el("span", `dictation-word ${part.status}`, part.word);
+      span.title = part.status === "correct" ? "richtig · صح"
+        : part.status === "missing" ? "fehlt · ناقصة" : "zu viel / falsch · زائدة أو خطأ";
+      line.append(span, document.createTextNode(" "));
+    }
+    return line;
+  };
+
+  const finishItem = (comparison, revealed) => {
+    const entry = round[index];
+    checked = true;
+    wordsCorrect += comparison.correct;
+    wordsTotal += comparison.total;
+    recordActivity({ quiz: comparison.total, correct: comparison.correct });
+    input.disabled = true;
+    checkBtn.hidden = true;
+    revealBtn.hidden = true;
+    nextBtn.hidden = false;
+    const verdict = el("p",
+      comparison.exact && !revealed ? "quiz-verdict ok" : "quiz-verdict bad",
+      revealed
+        ? "Lösung: · الحل:"
+        : comparison.exact
+          ? "Perfekt! ✅ · ممتاز، كله صح!"
+          : `${comparison.correct}/${comparison.total} Wörter richtig (${comparison.percent}%). · ${comparison.correct} من ${comparison.total} كلمات صح.`);
+    feedback.replaceChildren(verdict, diffLine(comparison), answerBlock(entry));
+    nextBtn.focus();
+  };
+
+  const showResult = () => {
+    session.hidden = true;
+    result.hidden = false;
+    const percent = wordsTotal ? Math.round((wordsCorrect / wordsTotal) * 100) : 0;
+    const again = el("button", "submit-btn learn-wide", "Nochmal · العب تاني");
+    again.type = "button";
+    again.addEventListener("click", start);
+    const satzbau = el("a", "back-btn", "Weiter zum Satzbau · كمّل ببناء الجملة");
+    satzbau.href = isStaticPage() ? "satzbau.html" : "/satzbau";
+    result.replaceChildren(
+      el("h2", "", `Ergebnis: ${wordsCorrect}/${wordsTotal} Wörter (${percent}%) · نتيجتك`),
+      el("p", "", percent >= 85 ? "Starkes Ohr! 🎉 · سمع ممتاز!" : percent >= 55 ? "Gut unterwegs. · كويس، كمّل." : "Langsam anhören und wiederholen hilft. · اسمع ببطء وكرر."),
+      again, satzbau,
+    );
+    result.scrollIntoView({ block: "start" });
+  };
+
+  const start = () => {
+    round = makePracticeRound(learnData(), {
+      scope: scopeSelect.value, favorites: loadFavorites(), count: 5,
+    });
+    index = 0;
+    wordsCorrect = 0;
+    wordsTotal = 0;
+    if (!round.length) {
+      announce("Keine Sätze in dieser Auswahl. · لا جمل في هذا الاختيار.");
+      practiceScopeHint(scopeSelect, hint);
+      return;
+    }
+    showItem();
+    session.scrollIntoView({ block: "start" });
+  };
+
+  document.querySelectorAll("[data-diktat-rate]").forEach((button) =>
+    button.addEventListener("click", () => play(Number(button.dataset.diktatRate))));
+  checkBtn.addEventListener("click", () => {
+    if (checked || !round[index]) return;
+    if (!input.value.trim()) {
+      announce("Bitte erst schreiben, was du gehört hast. · اكتب اللي سمعته الأول.");
+      input.focus();
+      return;
+    }
+    finishItem(compareDictation(targetText(round[index]), input.value), false);
+  });
+  revealBtn.addEventListener("click", () => {
+    if (checked || !round[index]) return;
+    finishItem(compareDictation(targetText(round[index]), input.value), true);
+  });
+  nextBtn.addEventListener("click", () => {
+    index += 1;
+    showItem();
+  });
+  input.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" && (event.ctrlKey || event.metaKey)) checkBtn.click();
+  });
+  document.getElementById("diktatStart").addEventListener("click", start);
+  scopeSelect.addEventListener("change", () => practiceScopeHint(scopeSelect, hint));
+  practiceScopeHint(scopeSelect, hint);
+}
+
+// === Sentence-building page ==============================================
+function initSatzbauPage() {
+  const setup = document.getElementById("satzbauSetup");
+  if (!setup) return;
+  const scopeSelect = document.getElementById("satzbauScope");
+  const hint = document.getElementById("satzbauHint");
+  const session = document.getElementById("satzbauSession");
+  const result = document.getElementById("satzbauResult");
+  const cardBox = document.getElementById("satzbauCard");
+  const answerTray = document.getElementById("satzbauAnswer");
+  const bankTray = document.getElementById("satzbauBank");
+  const feedback = document.getElementById("satzbauFeedback");
+  const progressLabel = document.getElementById("satzbauProgress");
+  const progressFill = document.getElementById("satzbauProgressFill");
+  const checkBtn = document.getElementById("satzbauCheck");
+  const hintBtn = document.getElementById("satzbauHintBtn");
+  const clearBtn = document.getElementById("satzbauClear");
+  const revealBtn = document.getElementById("satzbauReveal");
+  const nextBtn = document.getElementById("satzbauNext");
+
+  let round = [];
+  let index = 0;
+  let bank = [];
+  let selected = [];
+  let solved = 0;
+  let hintsUsed = 0;
+  let finished = false;
+
+  const renderTrays = () => {
+    const chip = (token, onTap, label) => {
+      const button = el("button", "word-chip", token.word);
+      button.type = "button";
+      button.lang = "de";
+      button.disabled = finished;
+      button.setAttribute("aria-label", `${label}: ${token.word}`);
+      button.addEventListener("click", onTap);
+      return button;
+    };
+    answerTray.replaceChildren(
+      ...(selected.length
+        ? selected.map((token, i) => chip(token, () => {
+            selected.splice(i, 1);
+            bank.push(token);
+            renderTrays();
+          }, "Wort zurücklegen · رجّع الكلمة"))
+        : [el("span", "word-tray-empty", "Tippe unten auf die Wörter in der richtigen Reihenfolge. · دوس الكلمات بالترتيب الصح.")]),
+    );
+    bankTray.replaceChildren(
+      ...bank.map((token, i) => chip(token, () => {
+        bank.splice(i, 1);
+        selected.push(token);
+        renderTrays();
+      }, "Wort wählen · اختر الكلمة")),
+    );
+  };
+
+  const showItem = () => {
+    const entry = round[index];
+    if (!entry) return showResult();
+    finished = false;
+    bank = shuffleSentence(entry.example);
+    selected = [];
+    session.hidden = false;
+    result.hidden = true;
+    progressLabel.textContent = `Satz ${index + 1} von ${round.length} · جملة ${index + 1} من ${round.length}`;
+    progressFill.style.width = `${Math.round((index / round.length) * 100)}%`;
+    const meaning = el("p", "flashcard-meaning", entry.meaning);
+    meaning.lang = "ar";
+    cardBox.replaceChildren(
+      el("p", "fav-meta", [entry.level, entry.topic].filter(Boolean).join(" · ")),
+      el("h2", "flashcard-verb", entry.verb),
+      meaning,
+      el("p", "", "Baue den Beispielsatz. · رتّب جملة المثال."),
+    );
+    feedback.replaceChildren();
+    checkBtn.hidden = false;
+    hintBtn.hidden = false;
+    clearBtn.hidden = false;
+    revealBtn.hidden = false;
+    nextBtn.hidden = true;
+    nextBtn.textContent = index + 1 < round.length ? "Weiter · التالي" : "Ergebnis · النتيجة";
+    renderTrays();
+  };
+
+  const finishItem = (wasSolved, revealed) => {
+    const entry = round[index];
+    finished = true;
+    if (wasSolved) solved += 1;
+    recordActivity({ quiz: 1, correct: wasSolved ? 1 : 0 });
+    checkBtn.hidden = true;
+    hintBtn.hidden = true;
+    clearBtn.hidden = true;
+    revealBtn.hidden = true;
+    nextBtn.hidden = false;
+    renderTrays();
+    feedback.replaceChildren(
+      el("p", wasSolved ? "quiz-verdict ok" : "quiz-verdict bad",
+        revealed ? "Lösung: · الحل:" : "Richtig gebaut! ✅ · ترتيب صح!"),
+      answerBlock(entry),
+    );
+    nextBtn.focus();
+  };
+
+  const showResult = () => {
+    session.hidden = true;
+    result.hidden = false;
+    const again = el("button", "submit-btn learn-wide", "Nochmal · العب تاني");
+    again.type = "button";
+    again.addEventListener("click", start);
+    const pruefung = el("a", "back-btn", "Weiter zur Prüfung · كمّل بالامتحان");
+    pruefung.href = isStaticPage() ? "pruefung.html" : "/pruefung";
+    result.replaceChildren(
+      el("h2", "", `Ergebnis: ${solved}/${round.length} Sätze · نتيجتك`),
+      el("p", "", `Hinweise benutzt: ${hintsUsed}. · استخدمت ${hintsUsed} تلميح.`),
+      again, pruefung,
+    );
+    result.scrollIntoView({ block: "start" });
+  };
+
+  const start = () => {
+    round = makePracticeRound(learnData(), {
+      scope: scopeSelect.value, favorites: loadFavorites(), count: 5,
+    });
+    index = 0;
+    solved = 0;
+    hintsUsed = 0;
+    if (!round.length) {
+      announce("Keine Sätze in dieser Auswahl. · لا جمل في هذا الاختيار.");
+      practiceScopeHint(scopeSelect, hint);
+      return;
+    }
+    showItem();
+    session.scrollIntoView({ block: "start" });
+  };
+
+  checkBtn.addEventListener("click", () => {
+    const entry = round[index];
+    if (finished || !entry) return;
+    const check = checkSentenceOrder(selected, entry.example);
+    if (check.exact) return finishItem(true, false);
+    feedback.replaceChildren(el("p", "quiz-verdict bad",
+      check.given < check.total
+        ? `Noch ${check.total - check.given} Wörter übrig. · لسه ${check.total - check.given} كلمات.`
+        : `${check.correctPositions}/${check.total} Wörter stehen schon richtig. · ${check.correctPositions} من ${check.total} في مكانها الصح.`));
+  });
+  hintBtn.addEventListener("click", () => {
+    const entry = round[index];
+    if (finished || !entry) return;
+    const check = checkSentenceOrder(selected, entry.example);
+    if (check.exact) return finishItem(true, false);
+    hintsUsed += 1;
+    feedback.replaceChildren(el("p", "",
+      `Hinweis: An Position ${check.hintIndex + 1} gehört „${check.hintWord}“. · تلميح: الكلمة رقم ${check.hintIndex + 1} هي «${check.hintWord}».`));
+  });
+  clearBtn.addEventListener("click", () => {
+    if (finished) return;
+    bank = shuffleSentence(round[index].example);
+    selected = [];
+    feedback.replaceChildren();
+    renderTrays();
+  });
+  revealBtn.addEventListener("click", () => {
+    if (!finished && round[index]) finishItem(false, true);
+  });
+  nextBtn.addEventListener("click", () => {
+    index += 1;
+    showItem();
+  });
+  document.getElementById("satzbauStart").addEventListener("click", start);
+  scopeSelect.addEventListener("change", () => practiceScopeHint(scopeSelect, hint));
+  practiceScopeHint(scopeSelect, hint);
+}
+
+// === Mock-exam page ======================================================
+function initExamPage() {
+  const setup = document.getElementById("examSetup");
+  if (!setup) return;
+  const data = learnData();
+  const byId = new Map(data.map((e) => [e.id, e]));
+  const bestBox = document.getElementById("examBest");
+  const session = document.getElementById("examSession");
+  const result = document.getElementById("examResult");
+  const cardBox = document.getElementById("examCard");
+  const optionsBox = document.getElementById("examOptions");
+  const progressLabel = document.getElementById("examProgress");
+  const progressFill = document.getElementById("examProgressFill");
+  const timerBox = document.getElementById("examTimer");
+  const skipBtn = document.getElementById("examSkip");
+  const EXAM_SECONDS = 10 * 60;
+
+  let questions = [];
+  let answers = [];
+  let index = 0;
+  let secondsLeft = EXAM_SECONDS;
+  let timer = null;
+  let finished = false;
+
+  const renderBest = () => {
+    const best = loadExamBest();
+    bestBox.textContent = best
+      ? `Dein bestes Ergebnis: ${best.score}/${best.total} (${best.percent}%)${best.estimate ? ` · ${best.estimate}` : ""}. · أفضل نتيجة ليك: ${best.percent}%`
+      : "Noch kein Ergebnis gespeichert. · لسه ما عندكش نتيجة محفوظة.";
+  };
+  const renderTimer = () => {
+    const mm = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
+    const ss = String(secondsLeft % 60).padStart(2, "0");
+    timerBox.textContent = `${mm}:${ss}`;
+    timerBox.classList.toggle("urgent", secondsLeft <= 60);
+  };
+
+  const showQuestion = () => {
+    const question = questions[index];
+    if (!question) return finish(false);
+    const entry = byId.get(question.entryId);
+    session.hidden = false;
+    result.hidden = true;
+    progressLabel.textContent = `Frage ${index + 1} von ${questions.length} · سؤال ${index + 1} من ${questions.length}`;
+    progressFill.style.width = `${Math.round((index / questions.length) * 100)}%`;
+    cardBox.replaceChildren(
+      el("p", "fav-meta", [entry.level, entry.topic].filter(Boolean).join(" · ")),
+      el("h2", "flashcard-verb", entry.verb),
+      el("p", "", QUIZ_PROMPTS[question.type](entry)),
+    );
+    optionsBox.replaceChildren(
+      ...question.options.map((option) => {
+        const button = el("button", "quiz-option", option);
+        button.type = "button";
+        if (question.type === "meaning") button.lang = "ar";
+        button.addEventListener("click", () => answer(option));
+        return button;
+      }),
+    );
+    optionsBox.querySelector(".quiz-option")?.focus();
+  };
+
+  const answer = (chosen) => {
+    if (finished) return;
+    answers[index] = chosen;
+    index += 1;
+    showQuestion();
+  };
+
+  const finish = (timeUp) => {
+    if (finished) return;
+    finished = true;
+    clearInterval(timer);
+    timer = null;
+    const graded = gradeExam(questions, answers);
+    recordActivity({ quiz: graded.total, correct: graded.score });
+    const previousBest = loadExamBest();
+    const best = recordExamBest(graded);
+    session.hidden = true;
+    result.hidden = false;
+    const children = [
+      el("h2", "", `Ergebnis: ${graded.score}/${graded.total} (${graded.percent}%) · نتيجتك`),
+      el("p", "", timeUp ? "Zeit um! ⏰ · الوقت خلص!" : "Fertig! · خلصت!"),
+      el("p", "", `Übungseinschätzung: ${graded.estimate} – nur für diese Verben, kein Zertifikat. · تقدير تدريبي تقريبي على أفعال التطبيق فقط، مش شهادة.`),
+    ];
+    if (best) {
+      children.push(el("p", "", previousBest && best.percent > previousBest.percent
+        ? `Neues bestes Ergebnis: ${best.percent}% 🎉 · رقم قياسي جديد!`
+        : `Bestes Ergebnis: ${best.score}/${best.total} (${best.percent}%). · أفضل نتيجة محفوظة: ${best.percent}%`));
+    }
+    const levelRows = Object.entries(graded.byLevel)
+      .map(([level, row]) => `${level}: ${row.correct}/${row.total}`)
+      .join(" · ");
+    if (levelRows) children.push(el("p", "fav-note", levelRows));
+    if (graded.mistakes.length) {
+      children.push(el("h3", "", "Deine Fehler · أخطاؤك"));
+      const list = el("div", "fav-list");
+      for (const { question, chosen } of graded.mistakes) {
+        const entry = byId.get(question.entryId);
+        const card = el("article", "fav-card");
+        card.append(
+          el("h3", "", entryPhrase(entry)),
+          el("p", "", `Deine Antwort: ${chosen || "—"} · Richtig: ${question.answer}`),
+        );
+        const meaning = el("p", "", entry.meaning);
+        meaning.lang = "ar";
+        card.append(meaning, el("p", "example", entry.example || ""));
+        list.appendChild(card);
+      }
+      children.push(list);
+      const saveMistakes = el("button", "back-btn",
+        "⭐ Fehler zu Favoriten (SRS) · أضف الأخطاء للمفضلة والمراجعة");
+      saveMistakes.type = "button";
+      saveMistakes.addEventListener("click", () => {
+        saveFavorites([...new Set([
+          ...loadFavorites(),
+          ...graded.mistakes.map((m) => m.question.entryId),
+        ])]);
+        announce("Fehler zu Favoriten hinzugefügt – sie erscheinen in der SRS-Wiederholung. · أُضيفت الأخطاء للمفضلة.");
+        saveMistakes.disabled = true;
+      });
+      children.push(saveMistakes);
+    }
+    const again = el("button", "submit-btn learn-wide", "Nochmal · امتحان تاني");
+    again.type = "button";
+    again.addEventListener("click", start);
+    const learn = el("a", "back-btn", "Zu den SRS-Karten · إلى بطاقات المراجعة");
+    learn.href = isStaticPage() ? "learn.html" : "/learn";
+    children.push(again, learn);
+    result.replaceChildren(...children);
+    renderBest();
+    result.scrollIntoView({ block: "start" });
+  };
+
+  const start = () => {
+    questions = makeExam(data, { count: 20 });
+    answers = new Array(questions.length).fill("");
+    index = 0;
+    secondsLeft = EXAM_SECONDS;
+    finished = false;
+    if (!questions.length) {
+      announce("Keine Fragen verfügbar. · لا أسئلة متاحة.");
+      return;
+    }
+    renderTimer();
+    clearInterval(timer);
+    timer = setInterval(() => {
+      secondsLeft -= 1;
+      renderTimer();
+      if (secondsLeft <= 0) finish(true);
+    }, 1000);
+    showQuestion();
+    session.scrollIntoView({ block: "start" });
+  };
+
+  skipBtn.addEventListener("click", () => answer(""));
+  document.getElementById("examStart").addEventListener("click", start);
+  renderBest();
+  renderTimer();
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initLearnPage();
   initQuizPage();
+  initDiktatPage();
+  initSatzbauPage();
+  initExamPage();
   initAnkiButtons();
 });

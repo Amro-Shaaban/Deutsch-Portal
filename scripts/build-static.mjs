@@ -48,6 +48,9 @@ await render("contact.ejs", { status: null, form: {}, meta: metaFor(staticPages.
 await render("favorites.ejs", { meta: metaFor(staticPages.favorites, "favorites") }, "favorites.html");
 await render("learn.ejs", { meta: metaFor(staticPages.learn, "learn") }, "learn.html");
 await render("quiz.ejs", { meta: metaFor(staticPages.quiz, "quiz") }, "quiz.html");
+await render("diktat.ejs", { meta: metaFor(staticPages.diktat, "diktat") }, "diktat.html");
+await render("satzbau.ejs", { meta: metaFor(staticPages.satzbau, "satzbau") }, "satzbau.html");
+await render("pruefung.ejs", { meta: metaFor(staticPages.pruefung, "pruefung") }, "pruefung.html");
 await render("offline.ejs", { meta: metaFor(staticPages.offline, "offline") }, "offline.html");
 await render("impressum.ejs", { meta: metaFor(staticPages.impressum, "impressum") }, "impressum.html");
 await render("datenschutz.ejs", { meta: metaFor(staticPages.datenschutz, "datenschutz") }, "datenschutz.html");
@@ -74,7 +77,7 @@ writeFileSync(
 );
 writeFileSync(
   path.join(docs, "robots.txt"),
-  `User-agent: *\nAllow: /\nDisallow: /favorites.html\nDisallow: /offline.html\nDisallow: /learn.html\nDisallow: /quiz.html\nSitemap: ${SITE_URL}/sitemap.xml\n`,
+  `User-agent: *\nAllow: /\nDisallow: /favorites.html\nDisallow: /offline.html\nDisallow: /learn.html\nDisallow: /quiz.html\nDisallow: /diktat.html\nDisallow: /satzbau.html\nDisallow: /pruefung.html\nSitemap: ${SITE_URL}/sitemap.xml\n`,
 );
 writeFileSync(path.join(docs, ".nojekyll"), "");
 

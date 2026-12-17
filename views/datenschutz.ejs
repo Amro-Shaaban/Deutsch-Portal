@@ -34,14 +34,18 @@
                         den SRS-Karten (Schlüssel „dp-srs“: Wiederholungsintervalle und
                         Fälligkeiten) und eine einfache Lernstatistik
                         (Schlüssel „dp-activity“: nur Tageszählungen von Wiederholungen
-                        sowie richtigen und gesamten Quiz-Antworten, nicht die Antworten
-                        selbst) werden ausschließlich
+                        sowie richtigen und gesamten Quiz-, Diktat- und
+                        Prüfungsantworten, nicht die Antworten selbst) und Ihr
+                        bestes Ergebnis im Prüfungstraining (Schlüssel
+                        „dp-exam-best“: Punktzahl, Prozentwert, Übungseinschätzung
+                        und Datum) werden ausschließlich
                         lokal in Ihrem Browser gespeichert (localStorage) und nicht an
                         einen Server übertragen. Als installierte App (PWA) speichert
                         ein Service Worker die Seiten und Dateien der Website lokal im
                         Browser-Cache, damit sie auch offline funktionieren. Sie können
                         diese Einträge jederzeit in den Browser-Einstellungen löschen.
-                        Favoriten, Lernfortschritt und Lernstatistik können Sie auf
+                        Favoriten, Lernfortschritt, Lernstatistik und bestes
+                        Prüfungsergebnis können Sie auf
                         den Seiten „Favoriten“ und „Lernen“ als JSON-Datei exportieren und
                         wieder importieren; außerdem können Sie dort Ihre Favoriten oder
                         alle Einträge als Anki-Datei (TSV) exportieren. Diese Dateien
@@ -67,9 +71,10 @@
                     </p>
                     <h2>Sprachausgabe</h2>
                     <p>
-                        Die Aussprache-Funktion nutzt die Sprachausgabe Ihres Browsers
-                        bzw. Geräts (Web Speech API). Dabei werden keine Daten an
-                        DeutschPortal übertragen.
+                        Die Aussprache- und Diktat-Funktion nutzt die Sprachausgabe
+                        Ihres Browsers bzw. Geräts (Web Speech API). Dabei werden
+                        keine Daten an DeutschPortal übertragen; ob die Stimme
+                        offline verfügbar ist, hängt von Ihrem Gerät ab.
                     </p>
                     <h2>Ihre Rechte</h2>
                     <p>

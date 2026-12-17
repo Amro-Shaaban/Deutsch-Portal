@@ -3,12 +3,13 @@
 // (scripts/build-static.mjs), so every publish invalidates old caches
 // automatically — installed users can never get stuck on stale JS/CSS.
 // All URLs are relative to the SW scope (GitHub Pages subpath + localhost).
-const CACHE_VERSION = "326e39bab6e9";
+const CACHE_VERSION = "d15eb752567b";
 const CACHE = `deutschportal-${CACHE_VERSION}`;
 
 const PAGES = [
   "index.html", "about.html", "contact.html", "favorites.html",
   "offline.html", "impressum.html", "datenschutz.html", "learn.html", "quiz.html",
+  "diktat.html", "satzbau.html", "pruefung.html",
   "level-a.html", "level-b1.html", "level-b2.html", "level-c1.html",
   "level-c2.html", "konjunktiv.html", "nominalisierung.html", "exam.html",
   "med.html", "it.html", "eng.html", "law.html", "pol.html", "danger.html",

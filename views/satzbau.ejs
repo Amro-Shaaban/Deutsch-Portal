@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<%- include('partials/head') %>
+    <body>
+        <%- include('partials/navbar') %>
+            <div class="container page-content">
+                <header class="hero" style="min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
+                    <h1>🧩 Satzbau · <span lang="ar">بناء جملة</span></h1>
+                    <p lang="ar">رتّب كلمات الجملة المبعثرة باللمس، وخد تلميح لما تحتاجه.</p>
+                </header>
+
+                <section class="learn-panel" id="satzbauSetup" aria-labelledby="satzbauSetupTitle">
+                    <h2 id="satzbauSetupTitle">Satzbau einrichten · <span lang="ar">إعداد التدريب</span></h2>
+                    <div class="learn-controls">
+                        <label for="satzbauScope">Niveau · <span lang="ar">المستوى</span></label>
+                        <select id="satzbauScope">
+                            <option value="all" selected>Alle · الكل</option>
+                            <option value="favorites">⭐ Favoriten · المفضلة</option>
+                            <option value="A1/A2">A1/A2</option>
+                            <option value="B1">B1</option>
+                            <option value="B2">B2</option>
+                            <option value="C1">C1</option>
+                            <option value="C2">C2</option>
+                            <option value="topic">Fachsprache · لغة تخصصية</option>
+                        </select>
+                        <button type="button" id="satzbauStart" class="submit-btn">5 Sätze starten · ابدأ 5 جمل</button>
+                    </div>
+                    <p class="fav-note" id="satzbauHint" aria-live="polite"></p>
+                </section>
+
+                <section id="satzbauSession" class="learn-panel" hidden>
+                    <p class="learn-progress" id="satzbauProgress"></p>
+                    <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="satzbauProgressFill"></div></div>
+                    <article class="flashcard" id="satzbauCard"></article>
+                    <h2 class="practice-label" id="satzbauAnswerTitle">Dein Satz · <span lang="ar">جملتك</span></h2>
+                    <div id="satzbauAnswer" class="word-tray" role="group" aria-labelledby="satzbauAnswerTitle"></div>
+                    <h2 class="practice-label" id="satzbauBankTitle">Wörter · <span lang="ar">الكلمات</span></h2>
+                    <div id="satzbauBank" class="word-tray" role="group" aria-labelledby="satzbauBankTitle"></div>
+                    <div id="satzbauFeedback" aria-live="polite"></div>
+                    <div class="practice-actions">
+                        <button type="button" id="satzbauCheck" class="submit-btn">Prüfen · تحقق</button>
+                        <button type="button" id="satzbauHintBtn" class="back-btn">💡 Hinweis · تلميح</button>
+                        <button type="button" id="satzbauClear" class="back-btn">Zurücksetzen · إعادة</button>
+                        <button type="button" id="satzbauReveal" class="back-btn">Lösung zeigen · أظهر الحل</button>
+                        <button type="button" id="satzbauNext" class="submit-btn" hidden>Weiter · التالي</button>
+                    </div>
+                </section>
+                <section id="satzbauResult" class="learn-panel" hidden aria-live="polite"></section>
+                <p class="learn-note"><a href="/pruefung">Zur Prüfung · إلى الامتحان التدريبي ←</a></p>
+            </div>
+            <%- include('partials/footer') %>
+                <script src="/js/search-data.js"></script>
+                <script src="/js/script.js"></script>
+                <script src="/js/learn.js"></script>
+    </body>
+</html>

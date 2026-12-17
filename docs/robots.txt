@@ -4,4 +4,7 @@ Disallow: /favorites.html
 Disallow: /offline.html
 Disallow: /learn.html
 Disallow: /quiz.html
+Disallow: /diktat.html
+Disallow: /satzbau.html
+Disallow: /pruefung.html
 Sitemap: https://amro-shaaban.github.io/Deutsch-Portal/sitemap.xml

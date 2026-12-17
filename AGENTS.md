@@ -12,9 +12,11 @@ GitHub Pages at https://amro-shaaban.github.io/Deutsch-Portal/
   for search data. Edit content here, not in generated files.
 - `lib/site.js` — shared site metadata and page definitions.
 - `views/` — EJS templates and partials (`head`, `navbar`, `section`, …).
-- `public/js/learn.js` — SRS (simplified SM-2) + quiz logic/UI, Anki TSV
-  export and learning statistics, localStorage only (`dp-srs`, `dp-activity`
-  daily counts), loaded on learn/quiz/favorites pages.
+- `public/js/learn.js` — SRS (simplified SM-2), quiz, dictation (Diktat),
+  sentence building (Satzbau), timed mock exam (Prüfung), Anki TSV export
+  and learning statistics, localStorage only (`dp-srs`, `dp-activity` daily
+  counts, `dp-exam-best`), loaded on learn/quiz/diktat/satzbau/pruefung/
+  favorites pages. Exam estimates are training-only, never certificates.
 - Every `data/verbs.json` entry carries `principalParts`
   {praeteritum, partizipII, auxiliary}; keep them linguistically correct
   when adding content (separable/reflexive/strong verbs included).

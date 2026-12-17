@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<%- include('partials/head') %>
+    <body>
+        <%- include('partials/navbar') %>
+            <div class="container page-content">
+                <header class="hero" style="min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
+                    <h1>🎧 Diktat · <span lang="ar">إملاء واستماع</span></h1>
+                    <p lang="ar">اسمع الجملة الألمانية واكتبها، والتصحيح كلمة بكلمة من غير ما يزعلك على الحروف الكبيرة أو علامات الترقيم.</p>
+                </header>
+
+                <section class="learn-panel" id="diktatSetup" aria-labelledby="diktatSetupTitle">
+                    <h2 id="diktatSetupTitle">Diktat einrichten · <span lang="ar">إعداد الإملاء</span></h2>
+                    <div class="learn-controls">
+                        <label for="diktatScope">Niveau · <span lang="ar">المستوى</span></label>
+                        <select id="diktatScope">
+                            <option value="all" selected>Alle · الكل</option>
+                            <option value="favorites">⭐ Favoriten · المفضلة</option>
+                            <option value="A1/A2">A1/A2</option>
+                            <option value="B1">B1</option>
+                            <option value="B2">B2</option>
+                            <option value="C1">C1</option>
+                            <option value="C2">C2</option>
+                            <option value="topic">Fachsprache · لغة تخصصية</option>
+                        </select>
+                        <label for="diktatTarget">Anhören · <span lang="ar">هتسمع إيه؟</span></label>
+                        <select id="diktatTarget">
+                            <option value="example" selected>Beispielsatz · جملة مثال</option>
+                            <option value="phrase">Verb + Präposition · التركيب</option>
+                        </select>
+                        <button type="button" id="diktatStart" class="submit-btn">5 Diktate starten · ابدأ 5 جمل</button>
+                    </div>
+                    <p class="fav-note" id="diktatHint" aria-live="polite"></p>
+                    <p class="fav-note">Die Sprachausgabe kommt von deinem Gerät; offline hängt sie von den installierten Stimmen ab. <span lang="ar">النطق من جهازك نفسه، والعمل دون إنترنت يعتمد على الأصوات المثبتة عندك.</span></p>
+                </section>
+
+                <section id="diktatSession" class="learn-panel" hidden>
+                    <p class="learn-progress" id="diktatProgress"></p>
+                    <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="diktatProgressFill"></div></div>
+                    <article class="flashcard" id="diktatCard"></article>
+                    <div class="practice-actions" role="group" aria-label="Anhören · الاستماع">
+                        <button type="button" class="back-btn" data-diktat-rate="0.65">🐢 Langsam · بطيء</button>
+                        <button type="button" class="back-btn" data-diktat-rate="0.85">▶️ Normal · عادي</button>
+                        <button type="button" class="back-btn" data-diktat-rate="1.05">⚡ Schnell · سريع</button>
+                    </div>
+                    <label class="practice-label" for="diktatInput">Was hast du gehört? · <span lang="ar">اكتب اللي سمعته</span></label>
+                    <textarea id="diktatInput" class="practice-input" rows="3" lang="de" dir="ltr"
+                        autocomplete="off" autocapitalize="off" spellcheck="false"
+                        placeholder="Hier schreiben … · اكتب هنا"></textarea>
+                    <div id="diktatFeedback" aria-live="polite"></div>
+                    <div class="practice-actions">
+                        <button type="button" id="diktatCheck" class="submit-btn">Prüfen · صحّح</button>
+                        <button type="button" id="diktatReveal" class="back-btn">Lösung zeigen · أظهر الحل</button>
+                        <button type="button" id="diktatNext" class="submit-btn" hidden>Weiter · التالي</button>
+                    </div>
+                </section>
+                <section id="diktatResult" class="learn-panel" hidden aria-live="polite"></section>
+                <p class="learn-note"><a href="/satzbau">Zum Satzbau · إلى بناء الجملة ←</a></p>
+            </div>
+            <%- include('partials/footer') %>
+                <script src="/js/search-data.js"></script>
+                <script src="/js/script.js"></script>
+                <script src="/js/learn.js"></script>
+    </body>
+</html>

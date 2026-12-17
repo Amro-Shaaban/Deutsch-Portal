@@ -25,7 +25,8 @@ the first visit, including your favourites.
 - **Desktop (Chrome/Edge):** click the install icon in the address bar.
 
 Favourites (⭐), SRS learning progress, simple learning statistics (daily
-counts only) and the dark-mode choice are stored only on your device
+counts only), your best mock-exam result and the dark-mode choice are stored
+only on your device
 (`localStorage`) — no account, no tracking. Favourites, learning progress and
 statistics can be exported and imported together as one JSON file from the
 favourites or learn page, and favourites or all entries can be exported as an
@@ -52,6 +53,15 @@ Anki TSV file.
 - **Short quizzes** (`/quiz`): 10 generated questions on preposition, case or
   Arabic meaning, filterable by level, instant correction with the example
   sentence, score + mistake review (mistakes can be saved to favourites)
+- **Dictation** (`/diktat`): hear the example sentence or verb phrase via
+  German text-to-speech (slow/normal/fast replay), type what you heard, and
+  get a word-by-word correction that ignores letter case and punctuation
+- **Sentence building** (`/satzbau`): rebuild shuffled example sentences by
+  tapping the words, with hints and instant checking
+- **Mock exam** (`/pruefung`): 20 mixed questions stratified A1/A2–C2 plus
+  specialist vocabulary against a 10-minute timer, percentage score, an
+  honest training-level estimate (not a certificate), mistake review into
+  favourites/SRS, and your best result kept locally
 - Level pages (A1/A2, B1, B2, C1, C2), grammar topics and specialist sections
 - Contact form that honestly opens a public GitHub issue (no private inbox, no email collected), custom 404 page, CSP + security headers
 - Automated route/form tests with Node's built-in test runner
@@ -81,7 +91,7 @@ data/verbs.json     Single source of truth: all verbs/topics as structured data
 lib/site.js         Page metadata (SEO) + content loader
 views/              EJS pages and partials (section table generated from data)
 public/css/         Stylesheet
-public/js/          Search, dark mode, TTS, SRS + quiz (learn.js)
+public/js/          Search, dark mode, TTS, SRS/quiz/dictation/sentence/exam (learn.js)
 test/               Node test-runner tests
 scripts/            Search-index generator + static export (docs/)
 docs/               Generated GitHub Pages site (npm run build)

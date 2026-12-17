@@ -125,27 +125,35 @@ function setupTableFeatures() {
 }
 
 // === Text to speech (German voice when available, failures announced) ===
-function speakText(verb, example) {
+// Returns false when speech is unavailable so callers (Diktat) can show a
+// visible fallback instead of failing silently. `rate` lets the dictation
+// mode replay slowly/normally/fast; without an example only `verb` is read.
+function speakText(verb, example, rate) {
   if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
     announce("Sprachausgabe wird von diesem Browser nicht unterstützt. · النطق غير مدعوم في هذا المتصفح.");
-    return;
+    return false;
   }
   const synth = window.speechSynthesis;
   synth.cancel();
   const germanVoice = synth
     .getVoices()
     .find((v) => v.lang && v.lang.toLowerCase().startsWith("de"));
-  const speak = (text, rate) => {
+  const speak = (text, r) => {
     const utter = new SpeechSynthesisUtterance(text);
     utter.lang = "de-DE";
     if (germanVoice) utter.voice = germanVoice;
-    utter.rate = rate;
+    utter.rate = r;
     utter.onerror = () =>
       announce("Sprachausgabe fehlgeschlagen. · تعذّر تشغيل النطق.");
     synth.speak(utter);
   };
-  speak(verb, 0.8);
-  if (example) speak(example, 0.9);
+  if (example) {
+    speak(verb, 0.8);
+    speak(example, 0.9);
+  } else {
+    speak(verb, Number.isFinite(rate) ? rate : 0.85);
+  }
+  return true;
 }
 
 // === Search: German/Arabic normalisation, preposition/case fields, ranking ===

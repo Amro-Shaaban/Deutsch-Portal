@@ -53,6 +53,15 @@ app.get("/learn", (req, res) =>
 app.get("/quiz", (req, res) =>
   res.render("quiz", { meta: metaFor(staticPages.quiz, "quiz") }),
 );
+app.get("/diktat", (req, res) =>
+  res.render("diktat", { meta: metaFor(staticPages.diktat, "diktat") }),
+);
+app.get("/satzbau", (req, res) =>
+  res.render("satzbau", { meta: metaFor(staticPages.satzbau, "satzbau") }),
+);
+app.get("/pruefung", (req, res) =>
+  res.render("pruefung", { meta: metaFor(staticPages.pruefung, "pruefung") }),
+);
 app.get("/offline", (req, res) =>
   res.render("offline", { meta: metaFor(staticPages.offline, "offline") }),
 );
