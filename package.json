@@ -1,7 +1,7 @@
 {
   "name": "deutsch-portal",
   "version": "1.0.0",
-  "description": "German-learning reference (A1–C2, specialist vocabulary) with Arabic meanings, instant verb search, pronunciation and dark mode. Node.js + Express + EJS.",
+  "description": "German-learning reference (A1–C2, specialist vocabulary) with Arabic, English, Turkish and Ukrainian meanings, instant verb search, pronunciation and dark mode. Node.js + Express + EJS.",
   "main": "app.js",
   "scripts": {
     "start": "node app.js",

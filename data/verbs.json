@@ -1,5 +1,5 @@
 {
-  "$schema-note": "entries: id, verb, preposition, case, meaningAr, exampleDe, level/topic, tags, principalParts {praeteritum, partizipII, auxiliary}; optional: form, noun, contrastVerb, transitive, personCase. Validated by test/review-fixes.test.js and test/phase3.test.js.",
+  "$schema-note": "entries: id, verb, preposition, case, meaningAr (legacy = meanings.ar), meanings {ar,en,tr,uk}, exampleDe, level/topic, tags, principalParts {praeteritum, partizipII, auxiliary}; optional: form, noun, contrastVerb, transitive, personCase. Validated by tests incl. test/multilingual.test.js.",
   "count": 244,
   "entries": [
     {
@@ -18,6 +18,12 @@
         "praeteritum": "fing an",
         "partizipII": "angefangen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبدأ بـ",
+        "en": "to start with / begin with",
+        "tr": "-e başlamak",
+        "uk": "починати з"
       }
     },
     {
@@ -36,6 +42,12 @@
         "praeteritum": "antwortete",
         "partizipII": "geantwortet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يجيب على",
+        "en": "to answer",
+        "tr": "-e cevap vermek",
+        "uk": "відповідати на"
       }
     },
     {
@@ -54,6 +66,12 @@
         "praeteritum": "arbeitete",
         "partizipII": "gearbeitet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعمل لدى",
+        "en": "to work at/for",
+        "tr": "-de çalışmak",
+        "uk": "працювати в"
       }
     },
     {
@@ -73,6 +91,12 @@
         "praeteritum": "dankte",
         "partizipII": "gedankt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشكر على",
+        "en": "to thank for",
+        "tr": "için teşekkür etmek",
+        "uk": "дякувати за"
       }
     },
     {
@@ -91,6 +115,12 @@
         "praeteritum": "dachte",
         "partizipII": "gedacht",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفكر في",
+        "en": "to think of/about",
+        "tr": "-i düşünmek",
+        "uk": "думати про"
       }
     },
     {
@@ -109,6 +139,12 @@
         "praeteritum": "lud ein",
         "partizipII": "eingeladen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدعو إلى",
+        "en": "to invite to",
+        "tr": "-e davet etmek",
+        "uk": "запрошувати на"
       }
     },
     {
@@ -127,6 +163,12 @@
         "praeteritum": "erzählte",
         "partizipII": "erzählt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحكي عن",
+        "en": "to tell about",
+        "tr": "-den bahsetmek, anlatmak",
+        "uk": "розповідати про"
       }
     },
     {
@@ -145,6 +187,12 @@
         "praeteritum": "fragte",
         "partizipII": "gefragt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسأل عن",
+        "en": "to ask about/for",
+        "tr": "-i sormak",
+        "uk": "питати про"
       }
     },
     {
@@ -163,6 +211,12 @@
         "praeteritum": "glaubte",
         "partizipII": "geglaubt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤمن بـ",
+        "en": "to believe in",
+        "tr": "-e inanmak",
+        "uk": "вірити в"
       }
     },
     {
@@ -182,6 +236,12 @@
         "praeteritum": "half",
         "partizipII": "geholfen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يساعد في",
+        "en": "to help with",
+        "tr": "-de yardım etmek",
+        "uk": "допомагати з"
       }
     },
     {
@@ -200,6 +260,12 @@
         "praeteritum": "lachte",
         "partizipII": "gelacht",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يضحك على",
+        "en": "to laugh at/about",
+        "tr": "-e gülmek",
+        "uk": "сміятися з"
       }
     },
     {
@@ -218,6 +284,12 @@
         "praeteritum": "schrieb",
         "partizipII": "geschrieben",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يكتب لـ",
+        "en": "to write to",
+        "tr": "-e yazmak",
+        "uk": "писати (комусь)"
       }
     },
     {
@@ -236,6 +308,12 @@
         "praeteritum": "sprach",
         "partizipII": "gesprochen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتحدث مع",
+        "en": "to talk to/with",
+        "tr": "ile konuşmak",
+        "uk": "розмовляти з"
       }
     },
     {
@@ -254,6 +332,12 @@
         "praeteritum": "suchte",
         "partizipII": "gesucht",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبحث عن",
+        "en": "to look for",
+        "tr": "-i aramak",
+        "uk": "шукати"
       }
     },
     {
@@ -272,6 +356,12 @@
         "praeteritum": "telefonierte",
         "partizipII": "telefoniert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يهاتف",
+        "en": "to talk on the phone with",
+        "tr": "ile telefonda konuşmak",
+        "uk": "розмовляти телефоном з"
       }
     },
     {
@@ -290,6 +380,12 @@
         "praeteritum": "wartete",
         "partizipII": "gewartet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينتظر",
+        "en": "to wait for",
+        "tr": "-i beklemek",
+        "uk": "чекати на"
       }
     },
     {
@@ -308,6 +404,12 @@
         "praeteritum": "ärgerte sich",
         "partizipII": "sich geärgert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يغضب من",
+        "en": "to be annoyed/angry about",
+        "tr": "-e sinirlenmek, kızmak",
+        "uk": "сердитися через"
       }
     },
     {
@@ -326,6 +428,12 @@
         "praeteritum": "hörte auf",
         "partizipII": "aufgehört",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتوقف عن",
+        "en": "to stop / quit",
+        "tr": "-i bırakmak, -e son vermek",
+        "uk": "переставати (робити щось)"
       }
     },
     {
@@ -344,6 +452,12 @@
         "praeteritum": "passte auf",
         "partizipII": "aufgepasst",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينتبه لـ",
+        "en": "to look after / take care of",
+        "tr": "-e dikkat etmek",
+        "uk": "стежити за"
       }
     },
     {
@@ -362,6 +476,12 @@
         "praeteritum": "beschwerte sich",
         "partizipII": "sich beschwert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشتكي من",
+        "en": "to complain about",
+        "tr": "-den şikâyet etmek",
+        "uk": "скаржитися на"
       }
     },
     {
@@ -380,6 +500,12 @@
         "praeteritum": "bewarb sich",
         "partizipII": "sich beworben",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتقدم لـ",
+        "en": "to apply for",
+        "tr": "-e başvurmak",
+        "uk": "подаватися на (посаду)"
       }
     },
     {
@@ -398,6 +524,12 @@
         "praeteritum": "bat",
         "partizipII": "gebeten",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرجو",
+        "en": "to ask for",
+        "tr": "-i rica etmek",
+        "uk": "просити про"
       }
     },
     {
@@ -416,6 +548,12 @@
         "praeteritum": "diskutierte",
         "partizipII": "diskutiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يناقش",
+        "en": "to discuss",
+        "tr": "hakkında tartışmak",
+        "uk": "дискутувати про"
       }
     },
     {
@@ -434,6 +572,12 @@
         "praeteritum": "erinnerte sich",
         "partizipII": "sich erinnert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتذكر",
+        "en": "to remember",
+        "tr": "-i hatırlamak",
+        "uk": "згадувати про"
       }
     },
     {
@@ -452,6 +596,12 @@
         "praeteritum": "freute sich",
         "partizipII": "sich gefreut",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتطلع لـ",
+        "en": "to look forward to",
+        "tr": "-i dört gözle beklemek",
+        "uk": "з нетерпінням чекати на"
       }
     },
     {
@@ -470,6 +620,12 @@
         "praeteritum": "freute sich",
         "partizipII": "sich gefreut",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسعد بـ",
+        "en": "to be happy about",
+        "tr": "-e sevinmek",
+        "uk": "радіти (чомусь)"
       }
     },
     {
@@ -488,6 +644,12 @@
         "praeteritum": "gewöhnte sich",
         "partizipII": "sich gewöhnt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعتاد على",
+        "en": "to get used to",
+        "tr": "-e alışmak",
+        "uk": "звикати до"
       }
     },
     {
@@ -506,6 +668,12 @@
         "praeteritum": "interessierte sich",
         "partizipII": "sich interessiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يهتم بـ",
+        "en": "to be interested in",
+        "tr": "ile ilgilenmek, ilgi duymak",
+        "uk": "цікавитися"
       }
     },
     {
@@ -524,6 +692,12 @@
         "praeteritum": "kümmerte sich",
         "partizipII": "sich gekümmert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعتني بـ",
+        "en": "to take care of / look after",
+        "tr": "-e bakmak, ile ilgilenmek",
+        "uk": "піклуватися про"
       }
     },
     {
@@ -542,6 +716,12 @@
         "praeteritum": "dachte nach",
         "partizipII": "nachgedacht",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفكر ملياً",
+        "en": "to think about / reflect on",
+        "tr": "üzerinde düşünmek",
+        "uk": "розмірковувати над"
       }
     },
     {
@@ -560,6 +740,12 @@
         "praeteritum": "träumte",
         "partizipII": "geträumt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحلم بـ",
+        "en": "to dream of/about",
+        "tr": "-i hayal etmek",
+        "uk": "мріяти про"
       }
     },
     {
@@ -578,6 +764,12 @@
         "praeteritum": "unterhielt sich",
         "partizipII": "sich unterhalten",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتسامر مع",
+        "en": "to chat with",
+        "tr": "ile sohbet etmek",
+        "uk": "спілкуватися з"
       }
     },
     {
@@ -596,6 +788,12 @@
         "praeteritum": "verließ sich",
         "partizipII": "sich verlassen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعتمد على",
+        "en": "to rely on",
+        "tr": "-e güvenmek, dayanmak",
+        "uk": "покладатися на"
       }
     },
     {
@@ -614,6 +812,12 @@
         "praeteritum": "verliebte sich",
         "partizipII": "sich verliebt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقع في حب",
+        "en": "to fall in love with",
+        "tr": "-e âşık olmak",
+        "uk": "закохуватися в"
       }
     },
     {
@@ -632,6 +836,12 @@
         "praeteritum": "bereitete sich vor",
         "partizipII": "sich vorbereitet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستعد لـ",
+        "en": "to prepare for",
+        "tr": "-e hazırlanmak",
+        "uk": "готуватися до"
       }
     },
     {
@@ -650,6 +860,12 @@
         "praeteritum": "hing ab",
         "partizipII": "abgehangen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعتمد على",
+        "en": "to depend on",
+        "tr": "-e bağlı olmak",
+        "uk": "залежати від"
       }
     },
     {
@@ -668,6 +884,12 @@
         "praeteritum": "achtete",
         "partizipII": "geachtet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينتبه لـ",
+        "en": "to pay attention to",
+        "tr": "-e dikkat etmek, uymak",
+        "uk": "звертати увагу на"
       }
     },
     {
@@ -686,6 +908,12 @@
         "praeteritum": "kam an",
         "partizipII": "angekommen",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يعتمد على",
+        "en": "to depend on",
+        "tr": "-e bağlı olmak, önemli olan",
+        "uk": "залежати від"
       }
     },
     {
@@ -704,6 +932,12 @@
         "praeteritum": "befasste sich",
         "partizipII": "sich befasst",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينشغل بـ",
+        "en": "to deal with",
+        "tr": "ile ilgilenmek, ele almak",
+        "uk": "займатися"
       }
     },
     {
@@ -722,6 +956,12 @@
         "praeteritum": "trug bei",
         "partizipII": "beigetragen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يساهم في",
+        "en": "to contribute to",
+        "tr": "-e katkıda bulunmak",
+        "uk": "робити внесок у"
       }
     },
     {
@@ -740,6 +980,12 @@
         "praeteritum": "beteiligte sich",
         "partizipII": "sich beteiligt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشارك في",
+        "en": "to participate in / contribute to",
+        "tr": "-e katılmak, ortak olmak",
+        "uk": "долучатися до"
       }
     },
     {
@@ -758,6 +1004,12 @@
         "praeteritum": "bezog sich",
         "partizipII": "sich bezogen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشير إلى",
+        "en": "to refer to",
+        "tr": "-e atıfta bulunmak, değinmek",
+        "uk": "посилатися на"
       }
     },
     {
@@ -776,6 +1028,12 @@
         "praeteritum": "eignete sich",
         "partizipII": "sich geeignet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصلح لـ",
+        "en": "to be suitable for",
+        "tr": "-e uygun olmak",
+        "uk": "підходити для"
       }
     },
     {
@@ -794,6 +1052,12 @@
         "praeteritum": "setzte sich ein",
         "partizipII": "sich eingesetzt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدافع عن",
+        "en": "to stand up for / campaign for",
+        "tr": "için çaba göstermek, savunmak",
+        "uk": "захищати"
       }
     },
     {
@@ -812,6 +1076,12 @@
         "praeteritum": "entschied sich",
         "partizipII": "sich entschieden",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقرر لـ",
+        "en": "to decide on / choose",
+        "tr": "-i seçmek, -e karar vermek",
+        "uk": "вирішувати на користь"
       }
     },
     {
@@ -830,6 +1100,12 @@
         "praeteritum": "erholte sich",
         "partizipII": "sich erholt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتعافى من",
+        "en": "to recover from",
+        "tr": "-den iyileşmek, toparlanmak",
+        "uk": "відновлюватися після"
       }
     },
     {
@@ -848,6 +1124,12 @@
         "praeteritum": "erkannte",
         "partizipII": "erkannt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتعرف من خلال",
+        "en": "to recognize by",
+        "tr": "-den tanımak",
+        "uk": "впізнавати за"
       }
     },
     {
@@ -866,6 +1148,12 @@
         "praeteritum": "erkundigte sich",
         "partizipII": "sich erkundigt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستفسر عن",
+        "en": "to inquire about / ask about",
+        "tr": "-i sormak, hakkında bilgi almak",
+        "uk": "дізнаватися про"
       }
     },
     {
@@ -884,6 +1172,12 @@
         "praeteritum": "gehörte",
         "partizipII": "gehört",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينتمي لـ",
+        "en": "to belong to / be part of",
+        "tr": "-e ait olmak",
+        "uk": "належати до"
       }
     },
     {
@@ -902,6 +1196,12 @@
         "praeteritum": "litt",
         "partizipII": "gelitten",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعاني من (ظروف مزعجة)",
+        "en": "to suffer from (unpleasant conditions)",
+        "tr": "-den muzdarip olmak",
+        "uk": "страждати від"
       }
     },
     {
@@ -920,6 +1220,12 @@
         "praeteritum": "rechnete",
         "partizipII": "gerechnet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتوقع",
+        "en": "to expect / count on",
+        "tr": "-i beklemek, hesaba katmak",
+        "uk": "очікувати"
       }
     },
     {
@@ -938,6 +1244,12 @@
         "praeteritum": "staunte",
         "partizipII": "gestaunt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يندهش من",
+        "en": "to be amazed at",
+        "tr": "-e şaşırmak, hayret etmek",
+        "uk": "дивуватися"
       }
     },
     {
@@ -956,6 +1268,12 @@
         "praeteritum": "nahm teil",
         "partizipII": "teilgenommen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشارك في",
+        "en": "to take part in",
+        "tr": "-e katılmak",
+        "uk": "брати участь у"
       }
     },
     {
@@ -974,6 +1292,12 @@
         "praeteritum": "überzeugte",
         "partizipII": "überzeugt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقنع بـ",
+        "en": "to convince of",
+        "tr": "-e ikna etmek",
+        "uk": "переконувати в"
       }
     },
     {
@@ -992,6 +1316,12 @@
         "praeteritum": "verfügte",
         "partizipII": "verfügt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يمتلك",
+        "en": "to have / possess",
+        "tr": "-e sahip olmak",
+        "uk": "мати"
       }
     },
     {
@@ -1010,6 +1340,12 @@
         "praeteritum": "verzichtete",
         "partizipII": "verzichtet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتنازل عن",
+        "en": "to do without / give up",
+        "tr": "-den vazgeçmek",
+        "uk": "відмовлятися від"
       }
     },
     {
@@ -1028,6 +1364,12 @@
         "praeteritum": "warnte",
         "partizipII": "gewarnt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحذر من",
+        "en": "to warn about/against",
+        "tr": "-e karşı uyarmak",
+        "uk": "застерігати від"
       }
     },
     {
@@ -1046,6 +1388,12 @@
         "praeteritum": "zweifelte",
         "partizipII": "gezweifelt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشك في",
+        "en": "to doubt",
+        "tr": "-den şüphe etmek",
+        "uk": "сумніватися в"
       }
     },
     {
@@ -1064,6 +1412,12 @@
         "praeteritum": "sah ab",
         "partizipII": "abgesehen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يغض النظر عن",
+        "en": "to disregard; apart from",
+        "tr": "-i bir kenara bırakmak, hariç tutmak",
+        "uk": "не враховувати"
       }
     },
     {
@@ -1082,6 +1436,12 @@
         "praeteritum": "knüpfte an",
         "partizipII": "angeknüpft",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يربط بـ",
+        "en": "to build on / follow up on",
+        "tr": "-e bağlamak, kaldığı yerden devam etmek",
+        "uk": "спиратися на"
       }
     },
     {
@@ -1100,6 +1460,12 @@
         "praeteritum": "appellierte",
         "partizipII": "appelliert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يناشد",
+        "en": "to appeal to",
+        "tr": "-e çağrıda bulunmak, seslenmek",
+        "uk": "апелювати до"
       }
     },
     {
@@ -1118,6 +1484,12 @@
         "praeteritum": "basierte",
         "partizipII": "basiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرتكز على",
+        "en": "to be based on",
+        "tr": "-e dayanmak",
+        "uk": "ґрунтуватися на"
       }
     },
     {
@@ -1136,6 +1508,12 @@
         "praeteritum": "beharrte",
         "partizipII": "beharrt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصر على",
+        "en": "to insist on",
+        "tr": "-de ısrar etmek",
+        "uk": "наполягати на"
       }
     },
     {
@@ -1154,6 +1532,12 @@
         "praeteritum": "beschränkte sich",
         "partizipII": "sich beschränkt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقتصر على",
+        "en": "to limit oneself to",
+        "tr": "ile sınırlı kalmak",
+        "uk": "обмежуватися"
       }
     },
     {
@@ -1172,6 +1556,12 @@
         "praeteritum": "drängte",
         "partizipII": "gedrängt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلح في",
+        "en": "to push for / urge",
+        "tr": "-de ısrarla istemek, baskı yapmak",
+        "uk": "вимагати"
       }
     },
     {
@@ -1190,6 +1580,12 @@
         "praeteritum": "ging ein",
         "partizipII": "eingegangen",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يتطرق لـ",
+        "en": "to address / go into",
+        "tr": "-e değinmek, ele almak",
+        "uk": "торкатися (теми)"
       }
     },
     {
@@ -1208,6 +1604,12 @@
         "praeteritum": "folgerte",
         "partizipII": "gefolgert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستنتج من",
+        "en": "to conclude from",
+        "tr": "-den sonuç çıkarmak",
+        "uk": "робити висновок з"
       }
     },
     {
@@ -1226,6 +1628,12 @@
         "praeteritum": "ging hervor",
         "partizipII": "hervorgegangen",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يتضح من",
+        "en": "to emerge from / be clear from",
+        "tr": "-den anlaşılmak, ortaya çıkmak",
+        "uk": "випливати з"
       }
     },
     {
@@ -1244,6 +1652,12 @@
         "praeteritum": "mangelte",
         "partizipII": "gemangelt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفتقر إلى",
+        "en": "to lack",
+        "tr": "-den yoksun olmak, eksikliği olmak",
+        "uk": "бракувати"
       }
     },
     {
@@ -1262,6 +1676,12 @@
         "praeteritum": "neigte",
         "partizipII": "geneigt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يميل إلى",
+        "en": "to tend to / be prone to",
+        "tr": "-e eğilimli olmak",
+        "uk": "бути схильним до"
       }
     },
     {
@@ -1280,6 +1700,12 @@
         "praeteritum": "resultierte",
         "partizipII": "resultiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينتج عن",
+        "en": "to result from",
+        "tr": "-den kaynaklanmak",
+        "uk": "бути наслідком"
       }
     },
     {
@@ -1298,6 +1724,12 @@
         "praeteritum": "richtete sich",
         "partizipII": "sich gerichtet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينقاد لـ",
+        "en": "to be determined by",
+        "tr": "-e göre belirlenmek, uymak",
+        "uk": "орієнтуватися на"
       }
     },
     {
@@ -1316,6 +1748,12 @@
         "praeteritum": "stimmte überein",
         "partizipII": "übereingestimmt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتطابق مع",
+        "en": "to agree / coincide with",
+        "tr": "ile örtüşmek, uyuşmak",
+        "uk": "збігатися з"
       }
     },
     {
@@ -1334,6 +1772,12 @@
         "praeteritum": "führte zurück",
         "partizipII": "zurückgeführt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعزو إلى",
+        "en": "to attribute to / trace back to",
+        "tr": "-e bağlamak, dayandırmak",
+        "uk": "пояснювати (чимсь)"
       }
     },
     {
@@ -1352,6 +1796,12 @@
         "praeteritum": "hing zusammen",
         "partizipII": "zusammengehangen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرتبط بـ",
+        "en": "to be related to / connected with",
+        "tr": "ile bağlantılı olmak",
+        "uk": "бути пов’язаним з"
       }
     },
     {
@@ -1370,6 +1820,12 @@
         "praeteritum": "wich ab",
         "partizipII": "abgewichen",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "ينحرف عن",
+        "en": "to deviate from / differ from",
+        "tr": "-den sapmak, farklı olmak",
+        "uk": "відхилятися від"
       }
     },
     {
@@ -1388,6 +1844,12 @@
         "praeteritum": "wirkte sich aus",
         "partizipII": "sich ausgewirkt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤثر على",
+        "en": "to affect / have an effect on",
+        "tr": "-i etkilemek",
+        "uk": "впливати на"
       }
     },
     {
@@ -1406,6 +1868,12 @@
         "praeteritum": "deutete hin",
         "partizipII": "hingedeutet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدل على",
+        "en": "to point to / indicate",
+        "tr": "-e işaret etmek",
+        "uk": "вказувати на"
       }
     },
     {
@@ -1424,6 +1892,12 @@
         "praeteritum": "entstand",
         "partizipII": "entstanden",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "ينشأ من",
+        "en": "to arise from / result from",
+        "tr": "-den ortaya çıkmak, doğmak",
+        "uk": "виникати з"
       }
     },
     {
@@ -1443,6 +1917,12 @@
         "praeteritum": "bejahte",
         "partizipII": "bejaht",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤكد",
+        "en": "to affirm / say yes to",
+        "tr": "onaylamak, evet demek",
+        "uk": "стверджувати"
       }
     },
     {
@@ -1462,6 +1942,12 @@
         "praeteritum": "verneinte",
         "partizipII": "verneint",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينفي",
+        "en": "to deny / say no to",
+        "tr": "inkâr etmek, reddetmek",
+        "uk": "заперечувати"
       }
     },
     {
@@ -1481,6 +1967,12 @@
         "praeteritum": "nahm an",
         "partizipII": "angenommen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفترض",
+        "en": "to assume",
+        "tr": "varsaymak, doğru kabul etmek",
+        "uk": "припускати"
       }
     },
     {
@@ -1500,6 +1992,12 @@
         "praeteritum": "sagte",
         "partizipII": "gesagt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقول",
+        "en": "to say",
+        "tr": "söylemek, demek",
+        "uk": "казати"
       }
     },
     {
@@ -1519,6 +2017,12 @@
         "praeteritum": "wollte",
         "partizipII": "gewollt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدّعي",
+        "en": "to claim",
+        "tr": "iddia etmek",
+        "uk": "стверджувати, що"
       }
     },
     {
@@ -1538,6 +2042,12 @@
         "praeteritum": "entschied",
         "partizipII": "entschieden",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "القرار",
+        "en": "the decision",
+        "tr": "karar",
+        "uk": "рішення"
       }
     },
     {
@@ -1557,6 +2067,12 @@
         "praeteritum": "diskutierte",
         "partizipII": "diskutiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "المناقشة",
+        "en": "the discussion",
+        "tr": "tartışma",
+        "uk": "дискусія"
       }
     },
     {
@@ -1576,6 +2092,12 @@
         "praeteritum": "prüfte",
         "partizipII": "geprüft",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "الفحص / الامتحان",
+        "en": "the exam / test",
+        "tr": "sınav, inceleme",
+        "uk": "іспит"
       }
     },
     {
@@ -1594,6 +2116,12 @@
         "praeteritum": "stellte dar",
         "partizipII": "dargestellt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصف / يوضح (C2)",
+        "en": "to describe / present",
+        "tr": "betimlemek, göstermek",
+        "uk": "показувати"
       }
     },
     {
@@ -1612,6 +2140,12 @@
         "praeteritum": "bewertete",
         "partizipII": "bewertet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقيم / يحلل",
+        "en": "to evaluate / assess",
+        "tr": "değerlendirmek",
+        "uk": "оцінювати"
       }
     },
     {
@@ -1630,6 +2164,12 @@
         "praeteritum": "erörterte",
         "partizipII": "erörtert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يناقش (C2)",
+        "en": "to discuss in depth",
+        "tr": "tartışmak, ele almak",
+        "uk": "обговорювати"
       }
     },
     {
@@ -1648,6 +2188,12 @@
         "praeteritum": "behandelte",
         "partizipII": "behandelt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعالج بـ",
+        "en": "to treat with",
+        "tr": "ile tedavi etmek",
+        "uk": "лікувати (чимсь)"
       }
     },
     {
@@ -1666,6 +2212,12 @@
         "praeteritum": "erkrankte",
         "partizipII": "erkrankt",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يصاب بـ",
+        "en": "to fall ill with / contract",
+        "tr": "-e yakalanmak",
+        "uk": "захворіти на"
       }
     },
     {
@@ -1684,6 +2236,12 @@
         "praeteritum": "litt",
         "partizipII": "gelitten",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعاني من (مرض)",
+        "en": "to suffer from (illness)",
+        "tr": "-den muzdarip olmak",
+        "uk": "хворіти на"
       }
     },
     {
@@ -1702,6 +2260,12 @@
         "praeteritum": "impfte",
         "partizipII": "geimpft",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يطعم ضد",
+        "en": "to vaccinate against",
+        "tr": "-e karşı aşılamak",
+        "uk": "вакцинувати проти"
       }
     },
     {
@@ -1720,6 +2284,12 @@
         "praeteritum": "operierte",
         "partizipII": "operiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يجري جراحة",
+        "en": "to operate on",
+        "tr": "-den ameliyat etmek",
+        "uk": "оперувати"
       }
     },
     {
@@ -1738,6 +2308,12 @@
         "praeteritum": "untersuchte",
         "partizipII": "untersucht",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفحص",
+        "en": "to test for / examine for",
+        "tr": "açısından incelemek",
+        "uk": "перевіряти на"
       }
     },
     {
@@ -1756,6 +2332,12 @@
         "praeteritum": "wirkte",
         "partizipII": "gewirkt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "فعال ضد",
+        "en": "to be effective against",
+        "tr": "-e iyi gelmek, karşı etkili olmak",
+        "uk": "допомагати від"
       }
     },
     {
@@ -1774,6 +2356,12 @@
         "praeteritum": "stimmte ab",
         "partizipII": "abgestimmt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يضبط لـ",
+        "en": "to tailor to / adjust to",
+        "tr": "-e göre ayarlamak",
+        "uk": "підбирати під"
       }
     },
     {
@@ -1792,6 +2380,12 @@
         "praeteritum": "versorgte",
         "partizipII": "versorgt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يضمّد / يزوّد طبيًا بـ",
+        "en": "to treat / dress with",
+        "tr": "ile pansuman yapmak, sağlamak",
+        "uk": "перев’язувати / забезпечувати"
       }
     },
     {
@@ -1810,6 +2404,12 @@
         "praeteritum": "übertrug",
         "partizipII": "übertragen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينقل العدوى",
+        "en": "to transmit to",
+        "tr": "-e bulaştırmak, aktarmak",
+        "uk": "передавати (інфекцію)"
       }
     },
     {
@@ -1828,6 +2428,12 @@
         "praeteritum": "klickte",
         "partizipII": "geklickt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينقر على",
+        "en": "to click on",
+        "tr": "-e tıklamak",
+        "uk": "клацати на"
       }
     },
     {
@@ -1846,6 +2452,12 @@
         "praeteritum": "griff zu",
         "partizipII": "zugegriffen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصل لـ",
+        "en": "to access",
+        "tr": "-e erişmek",
+        "uk": "отримувати доступ до"
       }
     },
     {
@@ -1864,6 +2476,12 @@
         "praeteritum": "speicherte",
         "partizipII": "gespeichert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحفظ في",
+        "en": "to save on / store on",
+        "tr": "-e kaydetmek",
+        "uk": "зберігати на"
       }
     },
     {
@@ -1882,6 +2500,12 @@
         "praeteritum": "verlinkte",
         "partizipII": "verlinkt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يربط بـ",
+        "en": "to link with/to",
+        "tr": "ile bağlantılı olmak, link vermek",
+        "uk": "пов’язувати з"
       }
     },
     {
@@ -1900,6 +2524,12 @@
         "praeteritum": "programmierte",
         "partizipII": "programmiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبرمج بـ",
+        "en": "to program in",
+        "tr": "-de programlamak",
+        "uk": "програмувати (мовою)"
       }
     },
     {
@@ -1918,6 +2548,12 @@
         "praeteritum": "loggte sich ein",
         "partizipII": "sich eingeloggt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسجل دخول",
+        "en": "to log into",
+        "tr": "-e giriş yapmak",
+        "uk": "входити в (систему)"
       }
     },
     {
@@ -1936,6 +2572,12 @@
         "praeteritum": "sandte",
         "partizipII": "gesandt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرسل لـ",
+        "en": "to send to",
+        "tr": "-e göndermek",
+        "uk": "надсилати (комусь)"
       }
     },
     {
@@ -1954,6 +2596,12 @@
         "praeteritum": "integrierte",
         "partizipII": "integriert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدمج في",
+        "en": "to integrate into",
+        "tr": "-e entegre etmek, dahil etmek",
+        "uk": "інтегрувати в"
       }
     },
     {
@@ -1972,6 +2620,12 @@
         "praeteritum": "konfigurierte",
         "partizipII": "konfiguriert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يهيئ لـ",
+        "en": "to configure for",
+        "tr": "için yapılandırmak",
+        "uk": "налаштовувати для"
       }
     },
     {
@@ -1990,6 +2644,12 @@
         "praeteritum": "rief ab",
         "partizipII": "abgerufen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستدعي من",
+        "en": "to retrieve from",
+        "tr": "-den almak, çağırmak",
+        "uk": "отримувати з"
       }
     },
     {
@@ -2008,6 +2668,12 @@
         "praeteritum": "bestand",
         "partizipII": "bestanden",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتكون من",
+        "en": "to consist of",
+        "tr": "-den oluşmak",
+        "uk": "складатися з"
       }
     },
     {
@@ -2026,6 +2692,12 @@
         "praeteritum": "versorgte",
         "partizipII": "versorgt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يزوّد بـ (طاقة أو إمداد)",
+        "en": "to supply with",
+        "tr": "ile beslemek, sağlamak",
+        "uk": "забезпечувати"
       }
     },
     {
@@ -2044,6 +2716,12 @@
         "praeteritum": "stellte um",
         "partizipII": "umgestellt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يغير لـ",
+        "en": "to switch over to / convert to",
+        "tr": "-e geçmek, dönüştürmek",
+        "uk": "переводити на"
       }
     },
     {
@@ -2062,6 +2740,12 @@
         "praeteritum": "montierte",
         "partizipII": "montiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يثبت في",
+        "en": "to mount on / install on",
+        "tr": "-e monte etmek, takmak",
+        "uk": "монтувати на"
       }
     },
     {
@@ -2080,6 +2764,12 @@
         "praeteritum": "wandte an",
         "partizipII": "angewandt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يطبق على",
+        "en": "to apply to",
+        "tr": "-e uygulamak",
+        "uk": "застосовувати до"
       }
     },
     {
@@ -2098,6 +2788,12 @@
         "praeteritum": "wandelte um",
         "partizipII": "umgewandelt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحول إلى",
+        "en": "to convert into",
+        "tr": "-e dönüştürmek",
+        "uk": "перетворювати на"
       }
     },
     {
@@ -2116,6 +2812,12 @@
         "praeteritum": "konstruierte",
         "partizipII": "konstruiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يبني من",
+        "en": "to build / construct from",
+        "tr": "-den inşa etmek, tasarlamak",
+        "uk": "конструювати з"
       }
     },
     {
@@ -2134,6 +2836,12 @@
         "praeteritum": "koppelte",
         "partizipII": "gekoppelt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقرن بـ",
+        "en": "to couple with / connect to",
+        "tr": "ile bağlamak, eşleştirmek",
+        "uk": "з’єднувати з"
       }
     },
     {
@@ -2152,6 +2860,12 @@
         "praeteritum": "investierte",
         "partizipII": "investiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستثمر في",
+        "en": "to invest in",
+        "tr": "-e yatırım yapmak",
+        "uk": "інвестувати в"
       }
     },
     {
@@ -2170,6 +2884,12 @@
         "praeteritum": "überwies",
         "partizipII": "überwiesen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحول لـ",
+        "en": "to transfer to",
+        "tr": "-e havale etmek",
+        "uk": "переказувати на"
       }
     },
     {
@@ -2188,6 +2908,12 @@
         "praeteritum": "haftete",
         "partizipII": "gehaftet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "مسؤول عن",
+        "en": "to be liable for",
+        "tr": "-den sorumlu olmak",
+        "uk": "нести відповідальність за"
       }
     },
     {
@@ -2206,6 +2932,12 @@
         "praeteritum": "verklagte",
         "partizipII": "verklagt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرفع دعوى",
+        "en": "to sue for",
+        "tr": "için dava açmak",
+        "uk": "подавати позов про"
       }
     },
     {
@@ -2224,6 +2956,12 @@
         "praeteritum": "kündigte",
         "partizipII": "gekündigt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يفصل",
+        "en": "to dismiss / terminate because of",
+        "tr": "nedeniyle işten çıkarmak, feshetmek",
+        "uk": "звільняти через"
       }
     },
     {
@@ -2242,6 +2980,12 @@
         "praeteritum": "mahnte",
         "partizipII": "gemahnt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُطالب رسميًا بـ",
+        "en": "to officially demand / urge to pay",
+        "tr": "ödemeye çağırmak, ihtar etmek",
+        "uk": "офіційно вимагати"
       }
     },
     {
@@ -2260,6 +3004,12 @@
         "praeteritum": "einigte sich",
         "partizipII": "sich geeinigt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتفق على",
+        "en": "to agree on",
+        "tr": "üzerinde anlaşmak",
+        "uk": "домовлятися про"
       }
     },
     {
@@ -2278,6 +3028,12 @@
         "praeteritum": "stieg aus",
         "partizipII": "ausgestiegen",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "ينسحب من",
+        "en": "to withdraw from / opt out of",
+        "tr": "-den çekilmek, ayrılmak",
+        "uk": "виходити з (договору)"
       }
     },
     {
@@ -2296,6 +3052,12 @@
         "praeteritum": "koalierte",
         "partizipII": "koaliert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتحالف مع",
+        "en": "to form a coalition with",
+        "tr": "ile koalisyon kurmak",
+        "uk": "створювати коаліцію з"
       }
     },
     {
@@ -2314,6 +3076,12 @@
         "praeteritum": "rief auf",
         "partizipII": "aufgerufen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدعو لـ",
+        "en": "to call for",
+        "tr": "-e çağrı yapmak",
+        "uk": "закликати до"
       }
     },
     {
@@ -2332,6 +3100,12 @@
         "praeteritum": "engagierte sich",
         "partizipII": "sich engagiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينشط لـ",
+        "en": "to get involved in / campaign for",
+        "tr": "için aktif olmak, çaba göstermek",
+        "uk": "активно виступати за"
       }
     },
     {
@@ -2350,6 +3124,12 @@
         "praeteritum": "verhandelte",
         "partizipII": "verhandelt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتفاوض مع",
+        "en": "to negotiate with",
+        "tr": "ile müzakere etmek",
+        "uk": "вести переговори з"
       }
     },
     {
@@ -2368,6 +3148,12 @@
         "praeteritum": "trat aus",
         "partizipII": "ausgetreten",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "ينسحب من",
+        "en": "to leave / withdraw from",
+        "tr": "-den ayrılmak, çıkmak",
+        "uk": "виходити з"
       }
     },
     {
@@ -2387,6 +3173,12 @@
         "praeteritum": "sorgte",
         "partizipII": "gesorgt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعتني بـ — أما sich sorgen um: يقلق بشأن",
+        "en": "to take care of — but sich sorgen um: to worry about",
+        "tr": "-e bakmak (sich sorgen um: için endişelenmek)",
+        "uk": "піклуватися про — на відміну від sich sorgen um: хвилюватися за"
       }
     },
     {
@@ -2406,6 +3198,12 @@
         "praeteritum": "bestand",
         "partizipII": "bestanden",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتكوّن من — أما bestehen auf: يصرّ على",
+        "en": "to consist of — but bestehen auf: to insist on",
+        "tr": "-den oluşmak (bestehen auf: -de ısrar etmek)",
+        "uk": "складатися з — на відміну від bestehen auf: наполягати на"
       }
     },
     {
@@ -2425,6 +3223,12 @@
         "praeteritum": "schrieb",
         "partizipII": "geschrieben",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يكتب إلى — أما schreiben über: يكتب عن",
+        "en": "to write to — but schreiben über: to write about",
+        "tr": "-e yazmak (schreiben über: hakkında yazmak)",
+        "uk": "писати (комусь) — на відміну від schreiben über: писати про"
       }
     },
     {
@@ -2443,6 +3247,12 @@
         "praeteritum": "wohnte",
         "partizipII": "gewohnt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسكن في",
+        "en": "to live in",
+        "tr": "-de oturmak, yaşamak",
+        "uk": "жити в"
       }
     },
     {
@@ -2461,6 +3271,12 @@
         "praeteritum": "kam",
         "partizipII": "gekommen",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يأتي من",
+        "en": "to come from",
+        "tr": "-den gelmek",
+        "uk": "бути родом з"
       }
     },
     {
@@ -2479,6 +3295,12 @@
         "praeteritum": "fuhr",
         "partizipII": "gefahren",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يسافر بـ / يركب",
+        "en": "to travel by / ride",
+        "tr": "ile seyahat etmek, binmek",
+        "uk": "їхати (чимсь)"
       }
     },
     {
@@ -2497,6 +3319,12 @@
         "praeteritum": "sprach",
         "partizipII": "gesprochen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتحدث عن",
+        "en": "to talk about",
+        "tr": "hakkında konuşmak",
+        "uk": "говорити про"
       }
     },
     {
@@ -2515,6 +3343,12 @@
         "praeteritum": "lernte",
         "partizipII": "gelernt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يذاكر من أجل",
+        "en": "to study for",
+        "tr": "için çalışmak",
+        "uk": "готуватися до"
       }
     },
     {
@@ -2533,6 +3367,12 @@
         "praeteritum": "spielte",
         "partizipII": "gespielt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلعب مع",
+        "en": "to play with",
+        "tr": "ile oynamak",
+        "uk": "гратися з"
       }
     },
     {
@@ -2551,6 +3391,12 @@
         "praeteritum": "ging",
         "partizipII": "gegangen",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يذهب إلى",
+        "en": "to go to",
+        "tr": "-e gitmek",
+        "uk": "іти до"
       }
     },
     {
@@ -2570,6 +3416,12 @@
         "praeteritum": "gratulierte",
         "partizipII": "gratuliert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يهنئ على",
+        "en": "to congratulate on",
+        "tr": "için tebrik etmek",
+        "uk": "вітати з"
       }
     },
     {
@@ -2588,6 +3440,12 @@
         "praeteritum": "bedankte sich",
         "partizipII": "sich bedankt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشكر على",
+        "en": "to thank for",
+        "tr": "için teşekkür etmek",
+        "uk": "дякувати за"
       }
     },
     {
@@ -2606,6 +3464,12 @@
         "praeteritum": "traf sich",
         "partizipII": "sich getroffen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلتقي بـ",
+        "en": "to meet (with)",
+        "tr": "ile buluşmak",
+        "uk": "зустрічатися з"
       }
     },
     {
@@ -2624,6 +3488,12 @@
         "praeteritum": "passte",
         "partizipII": "gepasst",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يناسب / يليق بـ",
+        "en": "to go with / suit",
+        "tr": "-e uymak, yakışmak",
+        "uk": "пасувати до"
       }
     },
     {
@@ -2642,6 +3512,12 @@
         "praeteritum": "roch",
         "partizipII": "gerochen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "تفوح رائحته بـ",
+        "en": "to smell of",
+        "tr": "kokmak",
+        "uk": "пахнути"
       }
     },
     {
@@ -2660,6 +3536,12 @@
         "praeteritum": "hoffte",
         "partizipII": "gehofft",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يأمل في",
+        "en": "to hope for",
+        "tr": "-i ummak, ümit etmek",
+        "uk": "сподіватися на"
       }
     },
     {
@@ -2678,6 +3560,12 @@
         "praeteritum": "sorgte sich",
         "partizipII": "sich gesorgt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقلق على",
+        "en": "to worry about",
+        "tr": "için endişelenmek",
+        "uk": "хвилюватися за"
       }
     },
     {
@@ -2696,6 +3584,12 @@
         "praeteritum": "wunderte sich",
         "partizipII": "sich gewundert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتعجب من",
+        "en": "to be surprised at",
+        "tr": "-e şaşırmak",
+        "uk": "дивуватися"
       }
     },
     {
@@ -2714,6 +3608,12 @@
         "praeteritum": "konzentrierte sich",
         "partizipII": "sich konzentriert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يركز على",
+        "en": "to concentrate on",
+        "tr": "-e odaklanmak, konsantre olmak",
+        "uk": "зосереджуватися на"
       }
     },
     {
@@ -2732,6 +3632,12 @@
         "praeteritum": "entschuldigte sich",
         "partizipII": "sich entschuldigt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعتذر عن",
+        "en": "to apologize for",
+        "tr": "için özür dilemek",
+        "uk": "вибачатися за"
       }
     },
     {
@@ -2750,6 +3656,12 @@
         "praeteritum": "meldete sich an",
         "partizipII": "sich angemeldet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسجل في",
+        "en": "to register for / sign up for",
+        "tr": "-e kayıt olmak",
+        "uk": "записуватися на"
       }
     },
     {
@@ -2768,6 +3680,12 @@
         "praeteritum": "hatte Angst",
         "partizipII": "Angst gehabt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يخاف من",
+        "en": "to be afraid of",
+        "tr": "-den korkmak",
+        "uk": "боятися"
       }
     },
     {
@@ -2786,6 +3704,12 @@
         "praeteritum": "protestierte",
         "partizipII": "protestiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحتج على",
+        "en": "to protest against",
+        "tr": "-e karşı protesto etmek",
+        "uk": "протестувати проти"
       }
     },
     {
@@ -2804,6 +3728,12 @@
         "praeteritum": "verabschiedete sich",
         "partizipII": "sich verabschiedet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يودّع",
+        "en": "to say goodbye to",
+        "tr": "ile vedalaşmak",
+        "uk": "прощатися з"
       }
     },
     {
@@ -2822,6 +3752,12 @@
         "praeteritum": "bestand",
         "partizipII": "bestanden",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصرّ على",
+        "en": "to insist on",
+        "tr": "-de ısrar etmek",
+        "uk": "наполягати на"
       }
     },
     {
@@ -2840,6 +3776,12 @@
         "praeteritum": "schützte sich",
         "partizipII": "sich geschützt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحمي نفسه من",
+        "en": "to protect oneself from",
+        "tr": "-den korunmak",
+        "uk": "захищатися від"
       }
     },
     {
@@ -2858,6 +3800,12 @@
         "praeteritum": "regte sich auf",
         "partizipII": "sich aufgeregt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينفعل / يغضب بسبب",
+        "en": "to get upset about",
+        "tr": "-e sinirlenmek, öfkelenmek",
+        "uk": "обурюватися через"
       }
     },
     {
@@ -2876,6 +3824,12 @@
         "praeteritum": "fand sich ab",
         "partizipII": "sich abgefunden",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتقبّل / يتصالح مع",
+        "en": "to come to terms with / accept",
+        "tr": "ile barışmak, kabullenmek",
+        "uk": "змирятися з"
       }
     },
     {
@@ -2894,6 +3848,12 @@
         "praeteritum": "beharrte",
         "partizipII": "beharrt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصرّ على",
+        "en": "to insist on",
+        "tr": "-de ısrar etmek",
+        "uk": "наполягати на"
       }
     },
     {
@@ -2912,6 +3872,12 @@
         "praeteritum": "berief sich",
         "partizipII": "sich berufen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستند إلى / يحتجّ بـ",
+        "en": "to invoke / rely on",
+        "tr": "-e dayanmak, atıfta bulunmak",
+        "uk": "посилатися на"
       }
     },
     {
@@ -2930,6 +3896,12 @@
         "praeteritum": "willigte ein",
         "partizipII": "eingewilligt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يوافق على",
+        "en": "to consent to / agree to",
+        "tr": "-e onay vermek, razı olmak",
+        "uk": "погоджуватися на"
       }
     },
     {
@@ -2948,6 +3920,12 @@
         "praeteritum": "plädierte",
         "partizipII": "plädiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدافع عن / ينادي بـ",
+        "en": "to advocate for / argue for",
+        "tr": "için savunmak, lehine konuşmak",
+        "uk": "виступати за"
       }
     },
     {
@@ -2966,6 +3944,12 @@
         "praeteritum": "verzichtete",
         "partizipII": "verzichtet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتنازل عن / يستغني عن",
+        "en": "to give up / do without",
+        "tr": "-den vazgeçmek",
+        "uk": "відмовлятися від"
       }
     },
     {
@@ -2984,6 +3968,12 @@
         "praeteritum": "arbeitete",
         "partizipII": "gearbeitet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعمل على",
+        "en": "to work on",
+        "tr": "üzerinde çalışmak",
+        "uk": "працювати над"
       }
     },
     {
@@ -3002,6 +3992,12 @@
         "praeteritum": "bedankte sich",
         "partizipII": "sich bedankt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشكر شخصًا",
+        "en": "to thank (someone)",
+        "tr": "-e teşekkür etmek",
+        "uk": "дякувати (комусь)"
       }
     },
     {
@@ -3020,6 +4016,12 @@
         "praeteritum": "entschuldigte sich",
         "partizipII": "sich entschuldigt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعتذر لشخص",
+        "en": "to apologize to (someone)",
+        "tr": "-den özür dilemek",
+        "uk": "вибачатися перед"
       }
     },
     {
@@ -3038,6 +4040,12 @@
         "praeteritum": "dachte",
         "partizipII": "gedacht",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرى رأيًا في / يفكر بشأن",
+        "en": "to think about / have an opinion on",
+        "tr": "hakkında düşünmek, görüşü olmak",
+        "uk": "думати про (оцінка)"
       }
     },
     {
@@ -3056,6 +4064,12 @@
         "praeteritum": "wohnte",
         "partizipII": "gewohnt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسكن لدى",
+        "en": "to live with / at someone's place",
+        "tr": "yanında oturmak, -de kalmak",
+        "uk": "жити у (когось)"
       }
     },
     {
@@ -3074,6 +4088,12 @@
         "praeteritum": "meldete sich an",
         "partizipII": "sich angemeldet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسجّل في",
+        "en": "to register for / sign up for",
+        "tr": "-e kayıt olmak",
+        "uk": "записуватися на"
       }
     },
     {
@@ -3092,6 +4112,12 @@
         "praeteritum": "bewarb sich",
         "partizipII": "sich beworben",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتقدم بطلب لدى جهة",
+        "en": "to apply to (an employer)",
+        "tr": "-e başvurmak",
+        "uk": "подаватися до (компанії)"
       }
     },
     {
@@ -3110,6 +4136,12 @@
         "praeteritum": "meldete sich",
         "partizipII": "sich gemeldet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتواصل مع / يُبلغ لدى",
+        "en": "to report to / get in touch with",
+        "tr": "ile iletişime geçmek, -e başvurmak",
+        "uk": "звертатися до"
       }
     },
     {
@@ -3128,6 +4160,12 @@
         "praeteritum": "beschwerte sich",
         "partizipII": "sich beschwert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشتكي لدى",
+        "en": "to complain to",
+        "tr": "-e şikâyet etmek",
+        "uk": "скаржитися до"
       }
     },
     {
@@ -3146,6 +4184,12 @@
         "praeteritum": "stritt sich",
         "partizipII": "sich gestritten",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتشاجر مع",
+        "en": "to argue with",
+        "tr": "ile tartışmak, kavga etmek",
+        "uk": "сваритися з"
       }
     },
     {
@@ -3164,6 +4208,12 @@
         "praeteritum": "trennte sich",
         "partizipII": "sich getrennt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينفصل عن",
+        "en": "to split up with / separate from",
+        "tr": "-den ayrılmak",
+        "uk": "розставатися з"
       }
     },
     {
@@ -3182,6 +4232,12 @@
         "praeteritum": "verabredete sich",
         "partizipII": "sich verabredet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتفق على لقاء مع",
+        "en": "to arrange to meet with",
+        "tr": "ile buluşmak üzere sözleşmek",
+        "uk": "домовлятися про зустріч з"
       }
     },
     {
@@ -3200,6 +4256,12 @@
         "praeteritum": "kannte sich aus",
         "partizipII": "sich ausgekannt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعرف جيدًا / متمكن من",
+        "en": "to know a lot about / be familiar with",
+        "tr": "-den iyi anlamak, bilgili olmak",
+        "uk": "добре розбиратися в"
       }
     },
     {
@@ -3218,6 +4280,12 @@
         "praeteritum": "beschäftigte sich",
         "partizipII": "sich beschäftigt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتناول / ينشغل بـ",
+        "en": "to deal with / be concerned with",
+        "tr": "ile ilgilenmek, ele almak",
+        "uk": "розглядати / займатися"
       }
     },
     {
@@ -3236,6 +4304,12 @@
         "praeteritum": "setzte sich auseinander",
         "partizipII": "sich auseinandergesetzt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتناول نقديًا / يتعامل مع",
+        "en": "to critically examine / deal with",
+        "tr": "ile eleştirel olarak ilgilenmek, yüzleşmek",
+        "uk": "критично розглядати"
       }
     },
     {
@@ -3254,6 +4328,12 @@
         "praeteritum": "entschied sich",
         "partizipII": "sich entschieden",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقرر ضد",
+        "en": "to decide against",
+        "tr": "-e karşı karar vermek, reddetmek",
+        "uk": "вирішувати проти"
       }
     },
     {
@@ -3272,6 +4352,12 @@
         "praeteritum": "entschloss sich",
         "partizipII": "sich entschlossen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعزم على / يقرر",
+        "en": "to decide to / resolve to",
+        "tr": "-e karar vermek, niyetlenmek",
+        "uk": "зважуватися на"
       }
     },
     {
@@ -3290,6 +4376,12 @@
         "praeteritum": "hielt sich",
         "partizipII": "sich gehalten",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلتزم بـ",
+        "en": "to stick to / comply with",
+        "tr": "-e uymak",
+        "uk": "дотримуватися"
       }
     },
     {
@@ -3308,6 +4400,12 @@
         "praeteritum": "wandte sich",
         "partizipII": "sich gewandt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتوجه إلى",
+        "en": "to contact / turn to",
+        "tr": "-e başvurmak, yönelmek",
+        "uk": "звертатися до"
       }
     },
     {
@@ -3327,6 +4425,12 @@
         "praeteritum": "riet ab",
         "partizipII": "abgeraten",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينصح بعدم",
+        "en": "to advise against",
+        "tr": "-den vazgeçmeyi tavsiye etmek, önermemek",
+        "uk": "відраджувати від"
       }
     },
     {
@@ -3345,6 +4449,12 @@
         "praeteritum": "ging aus",
         "partizipII": "ausgegangen",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "ينطلق من / يفترض",
+        "en": "to assume / start from",
+        "tr": "-den yola çıkmak, varsaymak",
+        "uk": "виходити з (припущення)"
       }
     },
     {
@@ -3363,6 +4473,12 @@
         "praeteritum": "berichtete",
         "partizipII": "berichtet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُعدّ تقريرًا عن",
+        "en": "to report on",
+        "tr": "hakkında haber yapmak",
+        "uk": "повідомляти про"
       }
     },
     {
@@ -3381,6 +4497,12 @@
         "praeteritum": "trat ein",
         "partizipII": "eingetreten",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يدافع عن / يؤيد",
+        "en": "to stand up for / advocate",
+        "tr": "için savunmak, desteklemek",
+        "uk": "виступати за"
       }
     },
     {
@@ -3399,6 +4521,12 @@
         "praeteritum": "führte",
         "partizipII": "geführt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤدي إلى",
+        "en": "to lead to",
+        "tr": "-e yol açmak",
+        "uk": "призводити до"
       }
     },
     {
@@ -3417,6 +4545,12 @@
         "praeteritum": "galt",
         "partizipII": "gegolten",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يسري على",
+        "en": "to apply to",
+        "tr": "için geçerli olmak",
+        "uk": "діяти для"
       }
     },
     {
@@ -3435,6 +4569,12 @@
         "praeteritum": "handelte",
         "partizipII": "gehandelt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يدور حول / يتناول",
+        "en": "to be about / deal with",
+        "tr": "hakkında olmak, konusunu ele almak",
+        "uk": "бути про"
       }
     },
     {
@@ -3453,6 +4593,12 @@
         "praeteritum": "profitierte",
         "partizipII": "profitiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستفيد من",
+        "en": "to benefit from",
+        "tr": "-den yararlanmak",
+        "uk": "отримувати вигоду від"
       }
     },
     {
@@ -3471,6 +4617,12 @@
         "praeteritum": "reagierte",
         "partizipII": "reagiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يردّ / يتفاعل مع",
+        "en": "to react to",
+        "tr": "-e tepki vermek",
+        "uk": "реагувати на"
       }
     },
     {
@@ -3489,6 +4641,12 @@
         "praeteritum": "ging um",
         "partizipII": "umgegangen",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يتعامل مع",
+        "en": "to handle / deal with",
+        "tr": "ile başa çıkmak, idare etmek",
+        "uk": "справлятися з"
       }
     },
     {
@@ -3507,6 +4665,12 @@
         "praeteritum": "unterschied",
         "partizipII": "unterschieden",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يميّز بين",
+        "en": "to distinguish between",
+        "tr": "arasında ayrım yapmak",
+        "uk": "розрізняти між"
       }
     },
     {
@@ -3525,6 +4689,12 @@
         "praeteritum": "leitete ab",
         "partizipII": "abgeleitet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستنتج من",
+        "en": "to derive / deduce from",
+        "tr": "-den çıkarmak, türetmek",
+        "uk": "виводити з"
       }
     },
     {
@@ -3543,6 +4713,12 @@
         "praeteritum": "zielte ab",
         "partizipII": "abgezielt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستهدف",
+        "en": "to aim at / target",
+        "tr": "-i hedeflemek",
+        "uk": "бути спрямованим на"
       }
     },
     {
@@ -3561,6 +4737,12 @@
         "praeteritum": "spielte an",
         "partizipII": "angespielt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلمّح إلى",
+        "en": "to allude to",
+        "tr": "-e gönderme yapmak, ima etmek",
+        "uk": "натякати на"
       }
     },
     {
@@ -3579,6 +4761,12 @@
         "praeteritum": "beruhte",
         "partizipII": "beruht",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقوم على / يستند إلى",
+        "en": "to be based on",
+        "tr": "-e dayanmak",
+        "uk": "ґрунтуватися на"
       }
     },
     {
@@ -3597,6 +4785,12 @@
         "praeteritum": "bestand",
         "partizipII": "bestanden",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يكمن في",
+        "en": "to lie in / consist in",
+        "tr": "-de yatmak, -den ibaret olmak",
+        "uk": "полягати в"
       }
     },
     {
@@ -3615,6 +4809,12 @@
         "praeteritum": "ging einher",
         "partizipII": "einhergegangen",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يترافق مع",
+        "en": "to go hand in hand with",
+        "tr": "ile birlikte gelmek, eşlik etmek",
+        "uk": "супроводжуватися"
       }
     },
     {
@@ -3633,6 +4833,12 @@
         "praeteritum": "ergab sich",
         "partizipII": "sich ergeben",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينتج عن",
+        "en": "to result from / emerge from",
+        "tr": "-den ortaya çıkmak, sonuçlanmak",
+        "uk": "випливати з"
       }
     },
     {
@@ -3651,6 +4857,12 @@
         "praeteritum": "konfrontierte",
         "partizipII": "konfrontiert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يواجه بـ",
+        "en": "to confront with",
+        "tr": "ile yüzleştirmek",
+        "uk": "ставити перед (фактами)"
       }
     },
     {
@@ -3669,6 +4881,12 @@
         "praeteritum": "korrelierte",
         "partizipII": "korreliert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرتبط إحصائيًا بـ",
+        "en": "to correlate with",
+        "tr": "ile ilişkili olmak",
+        "uk": "корелювати з"
       }
     },
     {
@@ -3687,6 +4905,12 @@
         "praeteritum": "mündete",
         "partizipII": "gemündet",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "ينتهي إلى",
+        "en": "to lead to / culminate in",
+        "tr": "ile sonuçlanmak, -e varmak",
+        "uk": "завершуватися (чимсь)"
       }
     },
     {
@@ -3705,6 +4929,12 @@
         "praeteritum": "reduzierte",
         "partizipII": "reduziert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يختزل إلى",
+        "en": "to reduce to",
+        "tr": "-e indirgemek",
+        "uk": "зводити до"
       }
     },
     {
@@ -3723,6 +4953,12 @@
         "praeteritum": "schloss",
         "partizipII": "geschlossen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستنتج من",
+        "en": "to conclude from",
+        "tr": "-den sonuç çıkarmak",
+        "uk": "робити висновок з"
       }
     },
     {
@@ -3741,6 +4977,12 @@
         "praeteritum": "stützte sich",
         "partizipII": "sich gestützt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستند إلى",
+        "en": "to be based on / rely on",
+        "tr": "-e dayanmak",
+        "uk": "спиратися на"
       }
     },
     {
@@ -3759,6 +5001,12 @@
         "praeteritum": "verwies",
         "partizipII": "verwiesen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحيل إلى / يشير إلى",
+        "en": "to refer to / point to",
+        "tr": "-e işaret etmek, atıfta bulunmak",
+        "uk": "посилатися на"
       }
     },
     {
@@ -3777,6 +5025,12 @@
         "praeteritum": "grenzte sich ab",
         "partizipII": "sich abgegrenzt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينأى بنفسه عن / يتمايز عن",
+        "en": "to distance oneself from / set oneself apart from",
+        "tr": "-den kendini ayırmak, mesafe koymak",
+        "uk": "відмежовуватися від"
       }
     },
     {
@@ -3795,6 +5049,12 @@
         "praeteritum": "ließ sich aus",
         "partizipII": "sich ausgelassen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتحدث مطولًا عن",
+        "en": "to talk at length about / expound on",
+        "tr": "hakkında uzun uzun konuşmak",
+        "uk": "докладно висловлюватися про"
       }
     },
     {
@@ -3813,6 +5073,12 @@
         "praeteritum": "besann sich",
         "partizipII": "sich besonnen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعود بذاكرته إلى / يستحضر",
+        "en": "to draw on / remember",
+        "tr": "-i anımsamak, farkına varmak",
+        "uk": "згадувати про (свої сили)"
       }
     },
     {
@@ -3831,6 +5097,12 @@
         "praeteritum": "stand ein",
         "partizipII": "eingestanden",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتحمل مسؤولية / يدافع عن",
+        "en": "to take responsibility for / stand up for",
+        "tr": "için sorumluluk üstlenmek, arkasında durmak",
+        "uk": "відповідати за"
       }
     },
     {
@@ -3849,6 +5121,12 @@
         "praeteritum": "gipfelte",
         "partizipII": "gegipfelt",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يبلغ ذروته في",
+        "en": "to culminate in",
+        "tr": "ile doruğa ulaşmak",
+        "uk": "досягати кульмінації в"
       }
     },
     {
@@ -3867,6 +5145,12 @@
         "praeteritum": "pochte",
         "partizipII": "gepocht",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصرّ على حقّه في",
+        "en": "to insist on (one's right)",
+        "tr": "-de ısrar etmek",
+        "uk": "наполягати на (своєму праві)"
       }
     },
     {
@@ -3885,6 +5169,12 @@
         "praeteritum": "rekurrierte",
         "partizipII": "rekurriert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرجع إلى مرجع",
+        "en": "to refer back to",
+        "tr": "-e başvurmak, atıfta bulunmak",
+        "uk": "звертатися до (джерела)"
       }
     },
     {
@@ -3903,6 +5193,12 @@
         "praeteritum": "verwahrte sich",
         "partizipII": "sich verwahrt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحتج رسميًا على",
+        "en": "to formally protest against / reject",
+        "tr": "-e resmen karşı çıkmak, reddetmek",
+        "uk": "офіційно заперечувати проти"
       }
     },
     {
@@ -3922,6 +5218,12 @@
         "praeteritum": "war",
         "partizipII": "gewesen",
         "auxiliary": "sein"
+      },
+      "meanings": {
+        "ar": "يكون",
+        "en": "to be",
+        "tr": "olmak",
+        "uk": "бути"
       }
     },
     {
@@ -3941,6 +5243,12 @@
         "praeteritum": "hatte",
         "partizipII": "gehabt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "لديه / يملك",
+        "en": "to have",
+        "tr": "sahip olmak",
+        "uk": "мати"
       }
     },
     {
@@ -3960,6 +5268,12 @@
         "praeteritum": "konnte",
         "partizipII": "gekonnt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يستطيع",
+        "en": "to be able to / can",
+        "tr": "-ebilmek, yapabilmek",
+        "uk": "могти"
       }
     },
     {
@@ -3979,6 +5293,12 @@
         "praeteritum": "entwickelte",
         "partizipII": "entwickelt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "التطوير",
+        "en": "the development",
+        "tr": "gelişim, geliştirme",
+        "uk": "розвиток"
       }
     },
     {
@@ -3998,6 +5318,12 @@
         "praeteritum": "wandte an",
         "partizipII": "angewandt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "التطبيق",
+        "en": "the application",
+        "tr": "uygulama",
+        "uk": "застосування"
       }
     },
     {
@@ -4017,6 +5343,12 @@
         "praeteritum": "verbesserte",
         "partizipII": "verbessert",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "التحسين",
+        "en": "the improvement",
+        "tr": "iyileştirme",
+        "uk": "покращення"
       }
     },
     {
@@ -4036,6 +5368,12 @@
         "praeteritum": "verglich",
         "partizipII": "verglichen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "المقارنة",
+        "en": "the comparison",
+        "tr": "karşılaştırma",
+        "uk": "порівняння"
       }
     },
     {
@@ -4054,6 +5392,12 @@
         "praeteritum": "fasste zusammen",
         "partizipII": "zusammengefasst",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلخّص",
+        "en": "to summarize",
+        "tr": "özetlemek",
+        "uk": "стисло викладати"
       }
     },
     {
@@ -4072,6 +5416,12 @@
         "praeteritum": "verglich",
         "partizipII": "verglichen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يقارن بـ",
+        "en": "to compare with",
+        "tr": "ile karşılaştırmak",
+        "uk": "порівнювати з"
       }
     },
     {
@@ -4090,6 +5440,12 @@
         "praeteritum": "begründete",
         "partizipII": "begründet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يعلّل / يبرّر",
+        "en": "to justify / give reasons for",
+        "tr": "gerekçelendirmek",
+        "uk": "обґрунтовувати"
       }
     },
     {
@@ -4108,6 +5464,12 @@
         "praeteritum": "nahm Stellung",
         "partizipII": "Stellung genommen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتخذ موقفًا",
+        "en": "to take a stance / comment",
+        "tr": "hakkında görüş bildirmek, tavır almak",
+        "uk": "висловлювати позицію щодо"
       }
     },
     {
@@ -4126,6 +5488,12 @@
         "praeteritum": "steckte sich an",
         "partizipII": "sich angesteckt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يُصاب بعدوى",
+        "en": "to catch / become infected with",
+        "tr": "-e yakalanmak, bulaşmak",
+        "uk": "заражатися"
       }
     },
     {
@@ -4144,6 +5512,12 @@
         "praeteritum": "klagte",
         "partizipII": "geklagt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يشتكي من أعراض",
+        "en": "to complain of (symptoms)",
+        "tr": "-den şikâyet etmek",
+        "uk": "скаржитися на (симптоми)"
       }
     },
     {
@@ -4162,6 +5536,12 @@
         "praeteritum": "schützte",
         "partizipII": "geschützt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يحمي من",
+        "en": "to protect from/against",
+        "tr": "-den korumak",
+        "uk": "захищати від"
       }
     },
     {
@@ -4180,6 +5560,12 @@
         "praeteritum": "verband sich",
         "partizipII": "sich verbunden",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتصل بـ",
+        "en": "to connect to/with",
+        "tr": "ile bağlanmak",
+        "uk": "підключатися до"
       }
     },
     {
@@ -4198,6 +5584,12 @@
         "praeteritum": "lud herunter",
         "partizipII": "heruntergeladen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "ينزّل من",
+        "en": "to download from",
+        "tr": "-den indirmek",
+        "uk": "завантажувати з"
       }
     },
     {
@@ -4216,6 +5608,12 @@
         "praeteritum": "lud hoch",
         "partizipII": "hochgeladen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرفع إلى",
+        "en": "to upload to",
+        "tr": "-e yüklemek",
+        "uk": "завантажувати на"
       }
     },
     {
@@ -4234,6 +5632,12 @@
         "praeteritum": "setzte sich zusammen",
         "partizipII": "sich zusammengesetzt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتكوّن من",
+        "en": "to be composed of / consist of",
+        "tr": "-den oluşmak",
+        "uk": "складатися з"
       }
     },
     {
@@ -4252,6 +5656,12 @@
         "praeteritum": "wirkte ein",
         "partizipII": "eingewirkt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤثر فيزيائيًا على",
+        "en": "to act on / affect (physically)",
+        "tr": "-i etkilemek",
+        "uk": "діяти на"
       }
     },
     {
@@ -4270,6 +5680,12 @@
         "praeteritum": "legte aus",
         "partizipII": "ausgelegt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "مصمَّم لـ",
+        "en": "to be designed for",
+        "tr": "için tasarlanmış olmak",
+        "uk": "бути розрахованим на"
       }
     },
     {
@@ -4288,6 +5704,12 @@
         "praeteritum": "hatte Anspruch",
         "partizipII": "Anspruch gehabt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "له حق في",
+        "en": "to be entitled to / have a right to",
+        "tr": "-e hakkı olmak",
+        "uk": "мати право на"
       }
     },
     {
@@ -4306,6 +5728,12 @@
         "praeteritum": "klagte",
         "partizipII": "geklagt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يرفع دعوى ضد",
+        "en": "to sue / take legal action against",
+        "tr": "-e karşı dava açmak",
+        "uk": "подавати позов проти"
       }
     },
     {
@@ -4324,6 +5752,12 @@
         "praeteritum": "verpflichtete sich",
         "partizipII": "sich verpflichtet",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يلتزم بـ",
+        "en": "to commit to / undertake to",
+        "tr": "-e taahhüt etmek, yükümlenmek",
+        "uk": "зобов’язуватися"
       }
     },
     {
@@ -4342,6 +5776,12 @@
         "praeteritum": "stimmte",
         "partizipII": "gestimmt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصوّت لصالح",
+        "en": "to vote for",
+        "tr": "lehine oy vermek",
+        "uk": "голосувати за"
       }
     },
     {
@@ -4360,6 +5800,12 @@
         "praeteritum": "stimmte",
         "partizipII": "gestimmt",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يصوّت ضد",
+        "en": "to vote against",
+        "tr": "aleyhine oy vermek",
+        "uk": "голосувати проти"
       }
     },
     {
@@ -4378,6 +5824,12 @@
         "praeteritum": "sprach sich aus",
         "partizipII": "sich ausgesprochen",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يؤيد علنًا",
+        "en": "to speak out in favour of / support publicly",
+        "tr": "lehine açıkça konuşmak, desteklemek",
+        "uk": "висловлюватися за"
       }
     },
     {
@@ -4397,6 +5849,12 @@
         "praeteritum": "freute sich",
         "partizipII": "sich gefreut",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتشوّق لشيء قادم — أما sich freuen über: يسعد بشيء حدث",
+        "en": "to look forward to something upcoming — but sich freuen über: to be happy about something that has happened",
+        "tr": "gelecek bir şeye sevinmek, dört gözle beklemek (sich freuen über: olmuş bir şeye sevinmek)",
+        "uk": "з нетерпінням чекати на майбутнє — на відміну від sich freuen über: радіти тому, що вже сталося"
       }
     },
     {
@@ -4416,6 +5874,12 @@
         "praeteritum": "bewarb sich",
         "partizipII": "sich beworben",
         "auxiliary": "haben"
+      },
+      "meanings": {
+        "ar": "يتقدم لشغل وظيفة — أما sich bewerben bei: يتقدم لدى جهة",
+        "en": "to apply for a job — but sich bewerben bei: to apply to an organisation/employer",
+        "tr": "bir işe başvurmak (sich bewerben bei: bir kuruma başvurmak)",
+        "uk": "подаватися на посаду — на відміну від sich bewerben bei: подаватися до організації"
       }
     }
   ]

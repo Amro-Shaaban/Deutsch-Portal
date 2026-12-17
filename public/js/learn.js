@@ -192,12 +192,12 @@ function learningStats(activity, now = Date.now()) {
 function ankiField(value) {
   return String(value || "").replace(/[\t\r\n]+/g, " ").trim();
 }
-function buildAnkiTsv(list) {
+function buildAnkiTsv(list, lang = getLang()) {
   const lines = ["#separator:tab", "#html:false", "#tags column:3"];
   for (const entry of list) {
     const front = entryPhrase(entry);
     const back = [
-      entry.meaning,
+      meaningOf(entry, lang),
       formatPrincipalParts(entry) ? `Stammformen: ${formatPrincipalParts(entry)}` : "",
       entry.example ? `Beispiel: ${entry.example}` : "",
       [entry.level, entry.topic].filter(Boolean).join(" · "),
@@ -205,7 +205,7 @@ function buildAnkiTsv(list) {
     const tag = (entry.level || (entry.topic ? `Fachsprache ${entry.topic}` : ""))
       .replace(/[^\p{L}\p{N}_-]+/gu, "_");
     lines.push([ankiField(front), ankiField(back),
-      ankiField(`DeutschPortal ${tag}`.trim())].join("\t"));
+      ankiField(`DeutschPortal ${lang} ${tag}`.trim())].join("\t"));
   }
   return lines.join("\n") + "\n";
 }
@@ -290,17 +290,20 @@ function shuffle(list, rng = Math.random) {
   return arr;
 }
 
-function pickDistractors(data, entry, field, count, rng) {
-  const answer = entry[field];
+function fieldValue(entry, field, lang) {
+  return field === "meaning" ? meaningOf(entry, lang) : entry[field];
+}
+function pickDistractors(data, entry, field, count, rng, lang = getLang()) {
+  const answer = fieldValue(entry, field, lang);
   const seen = new Set([normalizeText(answer)]);
   const sameGroup = data.filter(
-    (e) => e.id !== entry.id && e[field] &&
+    (e) => e.id !== entry.id && fieldValue(e, field, lang) &&
       ((entry.level && e.level === entry.level) || (entry.topic && e.topic === entry.topic)),
   );
-  const rest = data.filter((e) => e.id !== entry.id && e[field]);
+  const rest = data.filter((e) => e.id !== entry.id && fieldValue(e, field, lang));
   const out = [];
   for (const candidate of [...shuffle(sameGroup, rng), ...shuffle(rest, rng)]) {
-    const value = candidate[field];
+    const value = fieldValue(candidate, field, lang);
     const key = normalizeText(value);
     if (seen.has(key)) continue;
     seen.add(key);
@@ -310,17 +313,17 @@ function pickDistractors(data, entry, field, count, rng) {
   return out;
 }
 
-function makeQuestion(data, entry, type, rng) {
+function makeQuestion(data, entry, type, rng, lang = getLang()) {
   if (type === "case") {
     const options = shuffle(["Dativ", "Akkusativ", "Genitiv"], rng);
     return { entryId: entry.id, type, answer: entry.case, options };
   }
   const field = type === "preposition" ? "preposition" : "meaning";
-  const distractors = pickDistractors(data, entry, field, 3, rng);
+  const distractors = pickDistractors(data, entry, field, 3, rng, lang);
   if (distractors.length < 2) return null;
   return {
-    entryId: entry.id, type, answer: entry[field],
-    options: shuffle([entry[field], ...distractors], rng),
+    entryId: entry.id, type, answer: fieldValue(entry, field, lang),
+    options: shuffle([fieldValue(entry, field, lang), ...distractors], rng),
   };
 }
 
@@ -332,7 +335,7 @@ function questionTypesFor(entry, wanted) {
   return possible;
 }
 
-function makeQuiz(data, { scope = "all", type = "mixed", count = 10, favorites = [], rng = Math.random } = {}) {
+function makeQuiz(data, { scope = "all", type = "mixed", count = 10, favorites = [], rng = Math.random, lang = getLang() } = {}) {
   const pool = shuffle(entriesInScope(data, scope, favorites), rng)
     .filter((e) => questionTypesFor(e, type).length);
   const questions = [];
@@ -340,7 +343,7 @@ function makeQuiz(data, { scope = "all", type = "mixed", count = 10, favorites =
     if (questions.length >= count) break;
     const types = questionTypesFor(entry, type);
     const chosen = types[Math.floor(rng() * types.length)];
-    const question = makeQuestion(data, entry, chosen, rng);
+    const question = makeQuestion(data, entry, chosen, rng, lang);
     if (question) questions.push(question);
   }
   return questions;
@@ -440,7 +443,7 @@ function checkSentenceOrder(selected, expectedText) {
 const EXAM_PLAN = [
   ["A1/A2", 3], ["B1", 4], ["B2", 5], ["C1", 5], ["C2", 2], ["topic", 1],
 ];
-function makeExam(data, { count = 20, rng = Math.random } = {}) {
+function makeExam(data, { count = 20, rng = Math.random, lang = getLang() } = {}) {
   const types = shuffle(["preposition", "case", "meaning"], rng);
   const questions = [];
   const used = new Set();
@@ -452,7 +455,7 @@ function makeExam(data, { count = 20, rng = Math.random } = {}) {
       if (!possible.length) continue;
       const preferred = types[questions.length % types.length];
       const type = possible.includes(preferred) ? preferred : possible[0];
-      const question = makeQuestion(data, entry, type, rng);
+      const question = makeQuestion(data, entry, type, rng, lang);
       if (!question) continue;
       used.add(entry.id);
       questions.push({ ...question, level: entry.level || "Fachsprache" });
@@ -563,15 +566,15 @@ function answerBlock(entry) {
   const box = el("div", "flashcard-answer");
   const phrase = el("p", "flashcard-phrase", entryPhrase(entry));
   phrase.lang = "de"; phrase.dir = "ltr";
-  const meaning = el("p", "flashcard-meaning", entry.meaning);
-  meaning.lang = "ar"; meaning.dir = "rtl";
+  const meaning = el("p", "flashcard-meaning", meaningOf(entry));
+  meaning.lang = getLang(); meaning.dir = langDir(getLang());
   const principal = el("p", "flashcard-principal", formatPrincipalParts(entry));
   principal.lang = "de"; principal.dir = "ltr";
   const example = el("p", "example", entry.example || "");
   example.lang = "de"; example.dir = "ltr";
   const actions = el("div", "fav-actions");
   actions.append(speakButton(entry), favButton(entry.id, entry.verb));
-  const open = el("a", "", "Ansehen · عرض");
+  const open = el("a", "", DP_UI[getLang()].view);
   open.href = targetUrl(entry);
   actions.appendChild(open);
   box.append(phrase, meaning, principal, example, actions);
@@ -775,7 +778,12 @@ function initLearnPage() {
 const QUIZ_PROMPTS = {
   preposition: (e) => `Welche Präposition gehört zu „${e.verb}“? · ما حرف الجر مع هذا الفعل؟`,
   case: (e) => `Welcher Kasus folgt auf „${entryPhrase(e).replace(` ${e.case}`, "")}“? · ما الحالة بعد حرف الجر؟`,
-  meaning: (e) => `Was bedeutet „${entryPhrase(e)}“ auf Arabisch? · ما معنى هذا الفعل بالعربي؟`,
+  meaning: (e) => ({
+    ar: `Was bedeutet „${entryPhrase(e)}“ auf Arabisch? · ما معنى هذا الفعل بالعربي؟`,
+    en: `Was bedeutet „${entryPhrase(e)}“ auf Englisch? · What does this verb mean in English?`,
+    tr: `Was bedeutet „${entryPhrase(e)}“ auf Türkisch? · Bu fiilin Türkçe anlamı nedir?`,
+    uk: `Was bedeutet „${entryPhrase(e)}“ auf Ukrainisch? · Що означає це дієслово українською?`,
+  })[getLang()],
 };
 
 function initQuizPage() {
@@ -825,8 +833,8 @@ function initQuizPage() {
       ...question.options.map((option) => {
         const button = el("button", "quiz-option", option);
         button.type = "button";
-        button.lang = question.type === "meaning" ? "ar" : "de";
-        button.dir = question.type === "meaning" ? "rtl" : "ltr";
+        button.lang = question.type === "meaning" ? getLang() : "de";
+        button.dir = question.type === "meaning" ? langDir(getLang()) : "ltr";
         button.addEventListener("click", () => answer(button, option));
         return button;
       }),
@@ -878,8 +886,8 @@ function initQuizPage() {
           el("h3", "", entryPhrase(entry)),
           el("p", "", `Deine Antwort: ${chosen} · Richtig: ${question.answer}`),
         );
-        const meaning = el("p", "", entry.meaning);
-        meaning.lang = "ar"; meaning.dir = "rtl";
+        const meaning = el("p", "", meaningOf(entry));
+        meaning.lang = getLang(); meaning.dir = langDir(getLang());
         const example = el("p", "example", entry.example || "");
         example.lang = "de"; example.dir = "ltr";
         meaning.className = "meaning-ar";
@@ -1154,8 +1162,8 @@ function initSatzbauPage() {
     result.hidden = true;
     progressLabel.textContent = `Satz ${index + 1} von ${round.length} · جملة ${index + 1} من ${round.length}`;
     progressFill.style.width = `${Math.round((index / round.length) * 100)}%`;
-    const meaning = el("p", "flashcard-meaning", entry.meaning);
-    meaning.lang = "ar"; meaning.dir = "rtl";
+    const meaning = el("p", "flashcard-meaning", meaningOf(entry));
+    meaning.lang = getLang(); meaning.dir = langDir(getLang());
     cardBox.replaceChildren(
       el("p", "fav-meta", [entry.level, entry.topic].filter(Boolean).join(" · ")),
       el("h2", "flashcard-verb", entry.verb),
@@ -1315,8 +1323,8 @@ function initExamPage() {
       ...question.options.map((option) => {
         const button = el("button", "quiz-option", option);
         button.type = "button";
-        button.lang = question.type === "meaning" ? "ar" : "de";
-        button.dir = question.type === "meaning" ? "rtl" : "ltr";
+        button.lang = question.type === "meaning" ? getLang() : "de";
+        button.dir = question.type === "meaning" ? langDir(getLang()) : "ltr";
         button.addEventListener("click", () => answer(option));
         return button;
       }),
@@ -1366,8 +1374,8 @@ function initExamPage() {
           el("h3", "", entryPhrase(entry)),
           el("p", "", `Deine Antwort: ${chosen || "—"} · Richtig: ${question.answer}`),
         );
-        const meaning = el("p", "", entry.meaning);
-        meaning.lang = "ar"; meaning.dir = "rtl";
+        const meaning = el("p", "", meaningOf(entry));
+        meaning.lang = getLang(); meaning.dir = langDir(getLang());
         const example = el("p", "example", entry.example || "");
         example.lang = "de"; example.dir = "ltr";
         meaning.className = "meaning-ar";

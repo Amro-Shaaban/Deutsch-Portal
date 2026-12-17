@@ -6,7 +6,7 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self' https://github.com">
     <script>try{var t=localStorage.getItem('theme');if(t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.classList.add('dark-mode')}catch(e){}</script>
     <title>Deutsche Verben C1 mit Präpositionen | DeutschPortal</title>
-    <meta name="description" content="Anspruchsvolle deutsche Verben auf C1-Niveau mit Präposition, Kasus, arabischer Bedeutung, Beispielen und Aussprache.">
+    <meta name="description" content="Anspruchsvolle deutsche Verben auf C1-Niveau mit Präposition, Kasus, Bedeutungen auf Arabisch, Englisch, Türkisch und Ukrainisch, Beispielen und Aussprache.">
     <link rel="canonical" href="https://amro-shaaban.github.io/Deutsch-Portal/level-c1.html">
     <meta name="theme-color" content="#2563eb">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -20,15 +20,15 @@
     <meta property="og:site_name" content="DeutschPortal">
     <meta property="og:locale" content="de_DE">
     <meta property="og:title" content="Deutsche Verben C1 mit Präpositionen | DeutschPortal">
-    <meta property="og:description" content="Anspruchsvolle deutsche Verben auf C1-Niveau mit Präposition, Kasus, arabischer Bedeutung, Beispielen und Aussprache.">
+    <meta property="og:description" content="Anspruchsvolle deutsche Verben auf C1-Niveau mit Präposition, Kasus, Bedeutungen auf Arabisch, Englisch, Türkisch und Ukrainisch, Beispielen und Aussprache.">
     <meta property="og:url" content="https://amro-shaaban.github.io/Deutsch-Portal/level-c1.html">
     <meta property="og:image" content="https://amro-shaaban.github.io/Deutsch-Portal/og-image.png">
     
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Deutsche Verben C1 mit Präpositionen | DeutschPortal">
-    <meta name="twitter:description" content="Anspruchsvolle deutsche Verben auf C1-Niveau mit Präposition, Kasus, arabischer Bedeutung, Beispielen und Aussprache.">
+    <meta name="twitter:description" content="Anspruchsvolle deutsche Verben auf C1-Niveau mit Präposition, Kasus, Bedeutungen auf Arabisch, Englisch, Türkisch und Ukrainisch, Beispielen und Aussprache.">
     <meta name="twitter:image" content="https://amro-shaaban.github.io/Deutsch-Portal/og-image.png">
-    <link rel="stylesheet" href="css/style.css?v=92c8b92a21ae">
+    <link rel="stylesheet" href="css/style.css?v=5ff0e8988c67">
 </head>
 
 
@@ -42,6 +42,13 @@
         </a>
 
         <div class="nav-actions">
+            <label class="visually-hidden" for="langSelect">Sprache / Language</label>
+            <select class="lang-select" id="langSelect" aria-label="Sprache / Language">
+                <option value="ar">عربي</option>
+                <option value="en">EN</option>
+                <option value="tr">TR</option>
+                <option value="uk">UA</option>
+            </select>
             <button class="theme-btn" id="themeToggle" type="button" aria-label="Dark mode umschalten"
                 aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
 </button>
@@ -53,43 +60,43 @@
         <div class="nav-links" id="navLinks">
             <a href="index.html" class="nav-link ">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1Z"/></svg>
-<span>Startseite</span>
+<span data-i18n="home">Startseite</span>
             </a>
             <a href="learn.html" class="nav-link">
-                <span aria-hidden="true">🧠</span><span>Lernen · تعلّم</span>
+                <span aria-hidden="true">🧠</span><span data-i18n="learn">Lernen · تعلّم</span>
             </a>
             <a href="quiz.html" class="nav-link">
-                <span aria-hidden="true">✏️</span><span>Quiz · اختبار</span>
+                <span aria-hidden="true">✏️</span><span data-i18n="quiz">Quiz · اختبار</span>
             </a>
             <a href="diktat.html" class="nav-link">
-                <span aria-hidden="true">🎧</span><span>Diktat · إملاء</span>
+                <span aria-hidden="true">🎧</span><span data-i18n="diktat">Diktat · إملاء</span>
             </a>
             <a href="satzbau.html" class="nav-link">
-                <span aria-hidden="true">🧩</span><span>Satzbau · بناء جملة</span>
+                <span aria-hidden="true">🧩</span><span data-i18n="satzbau">Satzbau · بناء جملة</span>
             </a>
             <a href="pruefung.html" class="nav-link">
-                <span aria-hidden="true">🏁</span><span>Prüfung · امتحان</span>
+                <span aria-hidden="true">🏁</span><span data-i18n="pruefung">Prüfung · امتحان</span>
             </a>
             <a href="favorites.html" class="nav-link">
-                <span aria-hidden="true">⭐</span><span>Favoriten · المفضلة</span>
+                <span aria-hidden="true">⭐</span><span data-i18n="favorites">Favoriten · المفضلة</span>
             </a>
             <button class="nav-link install-btn" id="installBtn" type="button" hidden>
-                <span aria-hidden="true">📲</span><span>App installieren · ثبّت التطبيق</span>
+                <span aria-hidden="true">📲</span><span data-i18n="install">App installieren · ثبّت التطبيق</span>
             </button>
             <button class="nav-link install-btn" id="iosInstallBtn" type="button" hidden>
-                <span aria-hidden="true">📲</span><span>App installieren · ثبّت التطبيق</span>
+                <span aria-hidden="true">📲</span><span data-i18n="install">App installieren · ثبّت التطبيق</span>
             </button>
             <a href="about.html" class="nav-link">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
-<span>Über uns</span>
+<span data-i18n="about">Über uns</span>
             </a>
             <a href="contact.html" class="nav-link">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-<span>Kontakt</span>
+<span data-i18n="contact">Kontakt</span>
             </a>
             <a href="level-a.html" class="nav-link nav-cta">
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 4 14 8-14 8Z"/></svg>
-<span>Kurs starten</span>
+<span data-i18n="start">Kurs starten</span>
             </a>
         </div>
     </div>
@@ -471,7 +478,7 @@
  DeutschPortal
             </div>
             <p class="footer-desc">
-                Ein wachsendes Lernprojekt: deutsche Verben mit Präpositionen und arabischen Bedeutungen, von A1 bis C2 plus Fachsprache.
+                Ein wachsendes Lernprojekt: deutsche Verben mit Präpositionen und Bedeutungen auf Arabisch, Englisch, Türkisch und Ukrainisch, von A1 bis C2 plus Fachsprache.
             </p>
             <div class="social-links">
                 <a href="https://github.com/Amro-Shaaban" aria-label="GitHub"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 19c-4 1.2-4-2-6-2.5M15 21v-3.5c0-.8.3-1.3.6-1.6C17.8 15.6 21 14 21 9.5c0-1.6-.6-2.9-1.5-3.9.2-.4.7-2-.1-4.1 0 0-1.2-.4-4 1.5a13.6 13.6 0 0 0-7 0C5.6.7 4.4 1.1 4.4 1.1c-.8 2.1-.3 3.7-.1 4.1C3.4 6.6 2.8 7.9 2.8 9.5c0 4.5 3.2 6.1 5.4 6.4.3.3.6.9.6 1.7V21"/></svg>
@@ -518,8 +525,8 @@
         <p class="footer-legal"><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
     </div>
 </footer>
-                <script src="js/search-data.js?v=0d2007d46e7a"></script>
-                <script src="js/script.js?v=21e48cb0df9b"></script>
+                <script src="js/search-data.js?v=1898386981b9"></script>
+                <script src="js/script.js?v=9b4d7e9afb80"></script>
     </body>
 
 </html>

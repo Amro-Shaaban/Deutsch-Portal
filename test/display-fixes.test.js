@@ -24,11 +24,11 @@ test("BiDi: German examples are LTR-isolated, Arabic meanings RTL-isolated", () 
 
   for (const js of ["public/js/script.js", "public/js/learn.js"]) {
     const src = read(js);
-    assert.match(src, /meaning\.dir = "rtl"/, js);
+    assert.match(src, /meaning\.dir = langDir\(getLang\(\)\)/, js);
     assert.match(src, /example\.dir = "ltr"/, js);
   }
   const learn = read("public/js/learn.js");
-  assert.match(learn, /button\.dir = question\.type === "meaning" \? "rtl" : "ltr"/);
+  assert.match(learn, /button\.dir = question\.type === "meaning" \? langDir\(getLang\(\)\) : "ltr"/);
 });
 
 test("footer has no decorative wave that could overlap content", () => {

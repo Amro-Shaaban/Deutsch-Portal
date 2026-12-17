@@ -6,6 +6,13 @@
         </a>
 
         <div class="nav-actions">
+            <label class="visually-hidden" for="langSelect">Sprache / Language</label>
+            <select class="lang-select" id="langSelect" aria-label="Sprache / Language">
+                <option value="ar">عربي</option>
+                <option value="en">EN</option>
+                <option value="tr">TR</option>
+                <option value="uk">UA</option>
+            </select>
             <button class="theme-btn" id="themeToggle" type="button" aria-label="Dark mode umschalten"
                 aria-pressed="false"><%- include('icon', { name: 'moon' }) %></button>
             <button class="menu-btn" id="menuToggle" type="button" aria-label="Menü öffnen" aria-expanded="false"
@@ -14,40 +21,40 @@
 
         <div class="nav-links" id="navLinks">
             <a href="/" class="nav-link <%= typeof page !== 'undefined' && page === 'home' ? 'active' : '' %>">
-                <%- include('icon', { name: 'home' }) %><span>Startseite</span>
+                <%- include('icon', { name: 'home' }) %><span data-i18n="home">Startseite</span>
             </a>
             <a href="/learn" class="nav-link">
-                <span aria-hidden="true">🧠</span><span>Lernen · تعلّم</span>
+                <span aria-hidden="true">🧠</span><span data-i18n="learn">Lernen · تعلّم</span>
             </a>
             <a href="/quiz" class="nav-link">
-                <span aria-hidden="true">✏️</span><span>Quiz · اختبار</span>
+                <span aria-hidden="true">✏️</span><span data-i18n="quiz">Quiz · اختبار</span>
             </a>
             <a href="/diktat" class="nav-link">
-                <span aria-hidden="true">🎧</span><span>Diktat · إملاء</span>
+                <span aria-hidden="true">🎧</span><span data-i18n="diktat">Diktat · إملاء</span>
             </a>
             <a href="/satzbau" class="nav-link">
-                <span aria-hidden="true">🧩</span><span>Satzbau · بناء جملة</span>
+                <span aria-hidden="true">🧩</span><span data-i18n="satzbau">Satzbau · بناء جملة</span>
             </a>
             <a href="/pruefung" class="nav-link">
-                <span aria-hidden="true">🏁</span><span>Prüfung · امتحان</span>
+                <span aria-hidden="true">🏁</span><span data-i18n="pruefung">Prüfung · امتحان</span>
             </a>
             <a href="/favorites" class="nav-link">
-                <span aria-hidden="true">⭐</span><span>Favoriten · المفضلة</span>
+                <span aria-hidden="true">⭐</span><span data-i18n="favorites">Favoriten · المفضلة</span>
             </a>
             <button class="nav-link install-btn" id="installBtn" type="button" hidden>
-                <span aria-hidden="true">📲</span><span>App installieren · ثبّت التطبيق</span>
+                <span aria-hidden="true">📲</span><span data-i18n="install">App installieren · ثبّت التطبيق</span>
             </button>
             <button class="nav-link install-btn" id="iosInstallBtn" type="button" hidden>
-                <span aria-hidden="true">📲</span><span>App installieren · ثبّت التطبيق</span>
+                <span aria-hidden="true">📲</span><span data-i18n="install">App installieren · ثبّت التطبيق</span>
             </button>
             <a href="/about" class="nav-link">
-                <%- include('icon', { name: 'info' }) %><span>Über uns</span>
+                <%- include('icon', { name: 'info' }) %><span data-i18n="about">Über uns</span>
             </a>
             <a href="/contact" class="nav-link">
-                <%- include('icon', { name: 'envelope' }) %><span>Kontakt</span>
+                <%- include('icon', { name: 'envelope' }) %><span data-i18n="contact">Kontakt</span>
             </a>
             <a href="/level-a" class="nav-link nav-cta">
-                <%- include('icon', { name: 'play' }) %><span>Kurs starten</span>
+                <%- include('icon', { name: 'play' }) %><span data-i18n="start">Kurs starten</span>
             </a>
         </div>
     </div>

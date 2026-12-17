@@ -1179,3 +1179,16 @@ html.dark-mode .exam-timer.urgent { color: #f87171; }
   .main-footer { margin-top: 40px; }
   .footer-content { padding: 28px 16px; }
 }
+
+/* Language switcher + multilingual meanings (ar/en/tr/uk) */
+.lang-select {
+  min-height: 44px; padding: 6px 8px; border-radius: 999px;
+  border: 1px solid var(--border-color); background: var(--bg-card);
+  color: var(--text-main); font: inherit; font-weight: 700; cursor: pointer;
+}
+.meaning-ar[dir="ltr"], .flashcard-meaning[dir="ltr"],
+.suggestion-meaning[dir="ltr"], .fav-card .meaning-ar[dir="ltr"] {
+  direction: ltr; text-align: left;
+}
+.quiz-option[dir="ltr"] { direction: ltr; text-align: left; }
+@media (max-width: 640px) { .nav-actions { gap: 6px; } .lang-select { padding: 6px 4px; } }

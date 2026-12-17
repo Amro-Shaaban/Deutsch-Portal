@@ -24,6 +24,7 @@ const index = entries.map((e) => ({
   verb: e.preposition && e.topic === "Achtung" ? `${e.verb} ${e.preposition}` : e.verb,
   principalParts: e.principalParts || null,
   meaning: e.meaningAr,
+  meanings: e.meanings,
   example: e.exampleDe,
   route: `/${e.tags[0]}`,
   sectionId: e.tags[0],

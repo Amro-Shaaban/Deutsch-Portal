@@ -33,7 +33,67 @@ function announce(message) {
   announce.timer = setTimeout(() => { toast.hidden = true; }, 4500);
 }
 
+
+// === Interface + meaning language (ar/en/tr/uk, extensible) =============
+// German stays the target language; the chosen language only changes the
+// meanings and key interface labels. Add a language by adding its code to
+// DP_LANGS, its meanings in data/verbs.json and its labels in DP_UI.
+const DP_LANGS = ["ar", "en", "tr", "uk"];
+const DP_LANG_KEY = "dp-lang";
+const DP_UI = {
+  ar: { learnTitle:"تعلّم", quizTitle:"اختبار قصير", diktatTitle:"إملاء واستماع", satzbauTitle:"بناء جملة", pruefungTitle:"امتحان تدريبي", home:"Startseite · الرئيسية", learn:"Lernen · تعلّم", quiz:"Quiz · اختبار", diktat:"Diktat · إملاء", satzbau:"Satzbau · بناء جملة", pruefung:"Prüfung · امتحان", favorites:"Favoriten · المفضلة", install:"App installieren · ثبّت التطبيق", about:"Über uns · عن المشروع", contact:"Kontakt · تواصل", start:"Kurs starten · ابدأ", meaning:"المعنى العربي", view:"Ansehen · عرض", language:"اللغة" },
+  en: { learnTitle:"Learn", quizTitle:"Quiz", diktatTitle:"Dictation", satzbauTitle:"Sentence building", pruefungTitle:"Mock exam", home:"Startseite · Home", learn:"Lernen · Learn", quiz:"Quiz · Quiz", diktat:"Diktat · Dictation", satzbau:"Satzbau · Sentence building", pruefung:"Prüfung · Mock exam", favorites:"Favoriten · Favorites", install:"App installieren · Install app", about:"Über uns · About", contact:"Kontakt · Contact", start:"Kurs starten · Start course", meaning:"English meaning", view:"Ansehen · View", language:"Language" },
+  tr: { learnTitle:"Öğren", quizTitle:"Test", diktatTitle:"Dikte", satzbauTitle:"Cümle kurma", pruefungTitle:"Deneme sınavı", home:"Startseite · Ana sayfa", learn:"Lernen · Öğren", quiz:"Quiz · Test", diktat:"Diktat · Dikte", satzbau:"Satzbau · Cümle kurma", pruefung:"Prüfung · Deneme sınavı", favorites:"Favoriten · Favoriler", install:"App installieren · Uygulamayı yükle", about:"Über uns · Hakkında", contact:"Kontakt · İletişim", start:"Kurs starten · Kursa başla", meaning:"Türkçe anlam", view:"Ansehen · Görüntüle", language:"Dil" },
+  uk: { learnTitle:"Навчання", quizTitle:"Тест", diktatTitle:"Диктант", satzbauTitle:"Побудова речень", pruefungTitle:"Пробний іспит", home:"Startseite · Головна", learn:"Lernen · Навчання", quiz:"Quiz · Тест", diktat:"Diktat · Диктант", satzbau:"Satzbau · Побудова речень", pruefung:"Prüfung · Пробний іспит", favorites:"Favoriten · Обране", install:"App installieren · Встановити застосунок", about:"Über uns · Про проєкт", contact:"Kontakt · Контакт", start:"Kurs starten · Почати курс", meaning:"Українське значення", view:"Ansehen · Переглянути", language:"Мова" },
+};
+function getLang() {
+  try {
+    const saved = localStorage.getItem(DP_LANG_KEY);
+    if (DP_LANGS.includes(saved)) return saved;
+  } catch { /* storage unavailable */ }
+  return "ar";
+}
+function langDir(lang) { return lang === "ar" ? "rtl" : "ltr"; }
+function meaningOf(entry, lang = getLang()) {
+  if (!entry) return "";
+  return (entry.meanings && entry.meanings[lang]) || entry.meaning || entry.meaningAr || "";
+}
+function allMeanings(entry) {
+  return entry && entry.meanings ? Object.values(entry.meanings) : [entry?.meaning || ""];
+}
+function applyLanguage(lang = getLang()) {
+  document.documentElement.dataset.uiLang = lang;
+  const select = document.getElementById("langSelect");
+  if (select) { select.value = lang; select.setAttribute("aria-label", DP_UI[lang].language); }
+  document.querySelectorAll("[data-i18n]").forEach((node) => {
+    const text = DP_UI[lang][node.dataset.i18n];
+    if (text) node.textContent = text;
+  });
+  // Static level/topic tables: swap the meaning cell from SEARCH_DATA.
+  const data = Array.isArray(window.SEARCH_DATA) ? window.SEARCH_DATA : [];
+  const byId = new Map(data.map((e) => [e.id, e]));
+  document.querySelectorAll("tbody tr[data-entry-id] .meaning-ar").forEach((node) => {
+    const entry = byId.get(node.closest("tr")?.dataset.entryId);
+    if (!entry) return;
+    node.textContent = meaningOf(entry, lang);
+    node.lang = lang;
+    node.dir = langDir(lang);
+    node.classList.toggle("meaning-rtl", lang === "ar");
+  });
+}
+function initLanguage() {
+  const select = document.getElementById("langSelect");
+  applyLanguage();
+  select?.addEventListener("change", () => {
+    const lang = DP_LANGS.includes(select.value) ? select.value : "ar";
+    try { localStorage.setItem(DP_LANG_KEY, lang); } catch { /* ignore */ }
+    applyLanguage(lang);
+    document.dispatchEvent(new CustomEvent("dp-lang-changed", { detail: { lang } }));
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  initLanguage();
   initTheme();
   initMenu();
   setupTableFeatures();
@@ -197,7 +257,8 @@ function searchEntries(data, rawQuery, limit = 8) {
   const scored = [];
   for (const item of data) {
     const verb = normalizeText(item.verb);
-    const meaning = normalizeText(item.meaning);
+    const meanings = allMeanings(item).map(normalizeText);
+    const meaning = meanings.join(" ");
     const prep = normalizeText(item.preposition);
     const caseName = normalizeText(item.case);
     const meta = normalizeText(`${item.level || ""} ${item.topic || ""}`);
@@ -212,7 +273,7 @@ function searchEntries(data, rawQuery, limit = 8) {
     else if (principal && principal.includes(query)) score = 62;
     else if (prep && prep === query) score = 60;
     else if (caseName && (caseName === query || caseName[0] === query)) score = 55;
-    else if (meaning.startsWith(query)) score = 50;
+    else if (meanings.some((m) => m.startsWith(query))) score = 50;
     else if (meaning.includes(query)) score = 45;
     else if (prep && prep.includes(query)) score = 40;
     else if (meta.includes(query)) score = 30;
@@ -331,9 +392,9 @@ function initSearch() {
       }
       const meaningSpan = document.createElement("span");
       meaningSpan.className = "suggestion-meaning";
-      meaningSpan.lang = "ar";
-      meaningSpan.dir = "rtl";
-      meaningSpan.appendChild(highlighted((entry.meaning || "").slice(0, 40), raw));
+      meaningSpan.lang = getLang();
+      meaningSpan.dir = langDir(getLang());
+      meaningSpan.appendChild(highlighted(meaningOf(entry).slice(0, 40), raw));
       main.append(verbSpan, meaningSpan);
       main.addEventListener("click", () => go(entry));
       const speak = document.createElement("button");
@@ -500,7 +561,7 @@ function initFavoritesPage() {
       (e) =>
         !query ||
         normalizeText(e.verb).includes(query) ||
-        normalizeText(e.meaning).includes(query) ||
+        allMeanings(e).some((m) => normalizeText(m).includes(query)) ||
         normalizeText(e.preposition).includes(query) ||
         normalizeText(formatPrincipalParts(e)).includes(query),
     );
@@ -526,9 +587,9 @@ function initFavoritesPage() {
       principal.textContent = formatPrincipalParts(entry);
       const meaning = document.createElement("p");
       meaning.className = "meaning-ar";
-      meaning.lang = "ar";
-      meaning.dir = "rtl";
-      meaning.textContent = entry.meaning;
+      meaning.lang = getLang();
+      meaning.dir = langDir(getLang());
+      meaning.textContent = meaningOf(entry);
       const example = document.createElement("p");
       example.className = "example";
       example.lang = "de";
@@ -549,7 +610,7 @@ function initFavoritesPage() {
       );
       const open = document.createElement("a");
       open.href = targetUrl(entry);
-      open.textContent = "Ansehen · عرض";
+      open.textContent = DP_UI[getLang()].view;
       actions.append(speak, favButton(entry.id, entry.verb), open);
       card.append(title, meta, principal, meaning, example, actions);
       list.appendChild(card);
@@ -557,6 +618,7 @@ function initFavoritesPage() {
   };
   search?.addEventListener("input", render);
   document.addEventListener("dp-favorites-changed", render);
+  document.addEventListener("dp-lang-changed", render);
 
   // Export / import so favorites survive a device or browser change.
   // Export/import includes SRS progress when learn.js is loaded (it is on

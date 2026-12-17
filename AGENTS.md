@@ -1,6 +1,6 @@
 # DeutschPortal — agent guide
 
-German-learning reference for Arabic speakers: A1–C2 and specialist
+German-learning reference with meanings in Arabic, English, Turkish and Ukrainian (switchable in the header, `dp-lang` in localStorage; every entry carries `meanings {ar,en,tr,uk}`): A1–C2 and specialist
 vocabulary, instant verb search, pronunciation, and dark mode. The Express
 app is the source; `docs/` is the generated static site published by
 GitHub Pages at https://amro-shaaban.github.io/Deutsch-Portal/

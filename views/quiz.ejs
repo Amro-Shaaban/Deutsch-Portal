@@ -5,7 +5,7 @@
         <%- include('partials/navbar') %>
             <div class="container page-content">
                 <header class="hero" style="min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
-                    <h1>✏️ Quiz · <span lang="ar">اختبار قصير</span></h1>
+                    <h1>✏️ Quiz · <span data-i18n="quizTitle">اختبار قصير</span></h1>
                     <p lang="ar">أسئلة سريعة في حرف الجر والحالة والمعنى، بتصحيح فوري ومثال — يعمل دون إنترنت.</p>
                 </header>
 
@@ -28,7 +28,7 @@
                             <option value="mixed" selected>Gemischt · مختلط</option>
                             <option value="preposition">Präposition · حرف الجر</option>
                             <option value="case">Kasus · الحالة</option>
-                            <option value="meaning">Bedeutung · المعنى العربي</option>
+                            <option value="meaning" data-i18n="meaning">Bedeutung · المعنى العربي</option>
                         </select>
                         <button type="button" id="quizStart" class="submit-btn">10 Fragen starten · ابدأ 10 أسئلة</button>
                     </div>

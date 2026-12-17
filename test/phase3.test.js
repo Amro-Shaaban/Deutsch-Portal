@@ -131,7 +131,7 @@ test("anki export: importable TSV, 3 fields, escaped, tagged", () => {
   assert.ok(freuen, "front = verb + preposition + case");
   assert.match(freuen, /Stammformen: freute sich · hat sich gefreut/);
   assert.match(freuen, /Beispiel: /);
-  assert.match(freuen, /\tDeutschPortal B1$/);
+  assert.match(freuen, /\tDeutschPortal ar B1$/);
   // Tabs/newlines inside content can never break the column structure.
   const dirty = context.buildAnkiTsv([{
     verb: "testen", preposition: "mit", case: "Dativ",

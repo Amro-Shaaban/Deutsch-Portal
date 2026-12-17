@@ -5,7 +5,7 @@ created by a German learner, for German learners. It collects verbs with
 prepositions and cases (Akkusativ/Dativ), growing level content from **A1 to C2**,
 grammar topics such as Konjunktiv and Nominalisierung, exam preparation, and
 specialist vocabulary (Fachsprache) for medicine, IT, engineering, law and
-politics — with Arabic meanings and German example sentences.
+politics — with meanings in **Arabic, English, Turkish and Ukrainian** (switchable in the header, saved on your device) and German example sentences.
 
 ## Live demo
 
@@ -24,7 +24,7 @@ the first visit, including your favourites.
   Screen”**, then **Add**.
 - **Desktop (Chrome/Edge):** click the install icon in the address bar.
 
-Favourites (⭐), SRS learning progress, simple learning statistics (daily
+Your chosen meaning language, favourites (⭐), SRS learning progress, simple learning statistics (daily
 counts only), your best mock-exam result and the dark-mode choice are stored
 only on your device
 (`localStorage`) — no account, no tracking. Favourites, learning progress and
