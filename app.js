@@ -2,92 +2,103 @@ import express from "express";
 import path from "path";
 import { fileURLToPath } from "url";
 
-// تعريف __dirname يدوياً
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const app = express();
-// ... أكمل باقي الكود كما هو
-// إعداد EJS
+app.disable("x-powered-by");
+
+// Basic security headers (no extra dependency needed)
+app.use((req, res, next) => {
+  res.set({
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+  });
+  next();
+});
+
+// View engine
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "views"));
 
-// إعداد الملفات الاستاتيكية (CSS, JS)
+// Static files (CSS, JS) and form bodies
 app.use(express.static(path.join(__dirname, "public")));
+app.use(express.urlencoded({ extended: false, limit: "10kb" }));
 
-// --- الصفحات الأساسية ---
-app.get("/", (req, res) => {
-  res.render("index");
+// --- Main pages ---
+app.get("/", (req, res) => res.render("index"));
+app.get("/about", (req, res) => res.render("about"));
+app.get("/contact", (req, res) =>
+  res.render("contact", { status: null, form: {} }),
+);
+
+// Contact form: validate on the server. This portfolio build does not send
+// or store messages yet, and the page says so honestly after submitting.
+app.post("/contact", (req, res) => {
+  const name = String(req.body.name || "").trim();
+  const email = String(req.body.email || "").trim();
+  const message = String(req.body.message || "").trim();
+  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+  if (!name || !emailOk || message.length < 10) {
+    return res.status(400).render("contact", {
+      status: {
+        type: "error",
+        text: "Bitte füllen Sie alle Felder korrekt aus (Nachricht mindestens 10 Zeichen).",
+      },
+      form: { name, email, message },
+    });
+  }
+
+  return res.render("contact", {
+    status: {
+      type: "success",
+      text: `Vielen Dank, ${name}! Ihre Eingaben sind gültig. Hinweis: Diese Portfolio-Version versendet und speichert noch keine Nachrichten.`,
+    },
+    form: {},
+  });
 });
 
-app.get("/about", (req, res) => {
-  res.render("about");
+// --- Level and topic pages (one route table instead of repetition) ---
+const detailPages = {
+  "/level-a": "levels/level-a",
+  "/level-b1": "levels/level-b1",
+  "/level-b2": "levels/level-b2",
+  "/level-c1": "levels/level-c1",
+  "/level-c2": "levels/level-c2",
+  "/konjunktiv": "levels/konjunktiv",
+  "/nominalisierung": "levels/nominalisierung",
+  "/exam": "levels/exam",
+  "/med": "topics/med",
+  "/it": "topics/it",
+  "/eng": "topics/eng",
+  "/law": "topics/law",
+  "/pol": "topics/pol",
+  "/danger": "topics/danger",
+};
+
+for (const [route, partialPath] of Object.entries(detailPages)) {
+  app.get(route, (req, res) => res.render("details", { partialPath }));
+}
+
+// --- 404 + error handling ---
+app.use((req, res) => res.status(404).render("404"));
+
+// eslint-disable-next-line no-unused-vars
+app.use((err, req, res, next) => {
+  console.error(err);
+  res.status(500).render("404", {
+    heading: "500 – Serverfehler",
+    text: "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut.",
+  });
 });
 
-app.get("/contact", (req, res) => {
-  res.render("contact");
-});
-
-// --- مسارات المستويات (Levels) ---
-app.get("/level-a", (req, res) => {
-  res.render("details", { partialPath: "levels/level-a" });
-});
-
-app.get("/level-b1", (req, res) => {
-  res.render("details", { partialPath: "levels/level-b1" });
-});
-
-app.get("/level-b2", (req, res) => {
-  res.render("details", { partialPath: "levels/level-b2" });
-});
-
-app.get("/level-c1", (req, res) => {
-  res.render("details", { partialPath: "levels/level-c1" });
-});
-
-app.get("/level-c2", (req, res) => {
-  res.render("details", { partialPath: "levels/level-c2" });
-});
-
-app.get("/konjunktiv", (req, res) => {
-  res.render("details", { partialPath: "levels/konjunktiv" });
-});
-
-app.get("/nominalisierung", (req, res) => {
-  res.render("details", { partialPath: "levels/nominalisierung" });
-});
-
-app.get("/exam", (req, res) => {
-  res.render("details", { partialPath: "levels/exam" });
-});
-
-// --- مسارات التخصصات (Topics) ---
-app.get("/med", (req, res) => {
-  res.render("details", { partialPath: "topics/med" });
-});
-
-app.get("/it", (req, res) => {
-  res.render("details", { partialPath: "topics/it" });
-});
-
-app.get("/eng", (req, res) => {
-  res.render("details", { partialPath: "topics/eng" });
-});
-
-app.get("/law", (req, res) => {
-  res.render("details", { partialPath: "topics/law" });
-});
-
-app.get("/pol", (req, res) => {
-  res.render("details", { partialPath: "topics/pol" });
-});
-
-app.get("/danger", (req, res) => {
-  res.render("details", { partialPath: "topics/danger" });
-});
-
-// تشغيل السيرفر
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log(`Server running on http://localhost:${PORT}`);
-});
+if (process.argv[1] === __filename) {
+  app.listen(PORT, () => {
+    console.log(`Server running on http://localhost:${PORT}`);
+  });
+}
+
+export default app;

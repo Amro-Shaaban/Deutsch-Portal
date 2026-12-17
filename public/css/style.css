@@ -864,3 +864,8 @@ body:not(.dark-mode) .dev-signature {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
+
+/* Contact form status */
+.form-status{padding:12px 16px;border-radius:8px;margin-bottom:16px}
+.form-status-success{background:#e6f7ec;color:#146c2e}
+.form-status-error{background:#fdecec;color:#9b1c1c}
